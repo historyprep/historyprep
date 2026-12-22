@@ -1,5 +1,20 @@
 import { useState, useEffect } from 'react';
 import './App.css';
+import unit1McqsRaw from './data/unit1_mcqs.json';
+
+const unit1Mcqs = unit1McqsRaw.map((q) => ({
+  id: q.id,
+  unitId: 'french-revolution',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 const historianQuotes = [
   {
@@ -159,117 +174,8 @@ const modernWorldUnits = [
 
 const sampleQuestions = [
   {
-    id: 'q1',
-    unitId: 'french-revolution',
-    difficulty: 'low',
-    exams: ['UGC NET', 'UPSC', 'JKPSC'],
-    question:
-      'Which event on 14 July 1789 is widely regarded as the symbolic beginning of the French Revolution?',
-    options: [
-      {
-        id: 'A',
-        text: 'Storming of the Bastille',
-        explanation:
-          'Correct. Parisians stormed the Bastille fortress-prison on 14 July 1789 in search of gunpowder, symbolizing the collapse of absolute royal authority.',
-      },
-      {
-        id: 'B',
-        text: 'Tennis Court Oath',
-        explanation:
-          'This occurred earlier on 20 June 1789, when the Third Estate vowed not to disband until a constitution was drafted for France.',
-      },
-      {
-        id: 'C',
-        text: 'Execution of Louis XVI',
-        explanation:
-          'Louis XVI was guillotined later, on 21 January 1793, during the radical phase of the Revolution after the monarchy had already been abolished.',
-      },
-      {
-        id: 'D',
-        text: 'Coup of 18 Brumaire',
-        explanation:
-          'This took place on 9 November 1799, when Napoleon Bonaparte overthrew the Directory, effectively ending the French Revolution.',
-      },
-    ],
-    correctAnswer: 'A',
-    historicalConnection:
-      'Bastille Day is still celebrated annually in France on 14 July. Historians note that although only seven prisoners were inside the fortress, its fall shattered the psychological legitimacy of the Ancien Régime.',
-  },
-  {
-    id: 'q2',
-    unitId: 'french-revolution',
-    difficulty: 'medium',
-    exams: ['UGC NET', 'SET'],
-    question:
-      'Which decree passed by the National Assembly on 4 August 1789 formally abolished feudal privileges in France?',
-    options: [
-      {
-        id: 'A',
-        text: 'Civil Constitution of the Clergy',
-        explanation:
-          'Passed in July 1790, this law reorganized the French Catholic Church under state control and required clergy to take a civil oath.',
-      },
-      {
-        id: 'B',
-        text: 'The August Decrees',
-        explanation:
-          'Correct. Following the Great Fear in the countryside, the National Assembly passed nineteen decrees on 4–11 August 1789 abolishing seigneurial dues, tithes, and noble tax exemptions.',
-      },
-      {
-        id: 'C',
-        text: 'Le Chapelier Law',
-        explanation:
-          'Enacted in June 1791, this law banned guilds, trade unions, and workers’ strikes in the name of laissez-faire economic liberty.',
-      },
-      {
-        id: 'D',
-        text: 'Law of Suspects',
-        explanation:
-          'Passed in September 1793 during the Reign of Terror, this law authorized the arrest of anyone suspected of opposing the Revolution.',
-      },
-    ],
-    correctAnswer: 'B',
-    historicalConnection:
-      'The August Decrees dismantled the legal foundation of the Three Estates, clearing the way for the Declaration of the Rights of Man and of the Citizen later that same month (26 August 1789).',
-  },
-  {
-    id: 'q3',
-    unitId: 'french-revolution',
-    difficulty: 'advanced',
-    exams: ['UGC NET', 'UPSC Optional'],
-    question:
-      'Which historian is most closely associated with the "revisionist" critique challenging the classic Marxist interpretation of the French Revolution as a bourgeois revolution?',
-    options: [
-      {
-        id: 'A',
-        text: 'Georges Lefebvre',
-        explanation:
-          'Lefebvre was a leading Marxist historian of the French Revolution, famous for his concept of four overlapping revolutions and his study of the Great Fear.',
-      },
-      {
-        id: 'B',
-        text: 'Albert Soboul',
-        explanation:
-          'Soboul succeeded Lefebvre in defending the orthodox Marxist view, emphasizing class conflict and the role of the Parisian sans-culottes.',
-      },
-      {
-        id: 'C',
-        text: 'Alfred Cobban',
-        explanation:
-          'Correct. In "The Social Interpretation of the French Revolution" (1964), Cobban argued that the revolutionaries were mostly office-holders and lawyers rather than a capitalist bourgeoisie.',
-      },
-      {
-        id: 'D',
-        text: 'George Rudé',
-        explanation:
-          'Rudé worked within the "history from below" Marxist tradition, analyzing the composition and rational motives of revolutionary crowds.',
-      },
-    ],
-    correctAnswer: 'C',
-    historicalConnection:
-      'Cobban’s lecture and book sparked decades of historiographical debate between Marxist historians (Soboul, Lefebvre) and revisionist scholars (François Furet, William Doyle) over whether 1789 was driven by class or political culture.',
-  },
-  {
+  ...unit1Mcqs,
+
     id: 'q4',
     unitId: 'world-war-1',
     difficulty: 'medium',

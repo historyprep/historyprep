@@ -1,0 +1,212 @@
+[
+  {
+    "id": "mwh-u1-001",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Low",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Which fiscal reformist finance minister under Louis XVI published the 'Compte rendu au roi' (1781) to make the royal budget public for the first time?",
+    "options": [
+      { "id": "A", "text": "Anne-Robert-Jacques Turgot" },
+      { "id": "B", "text": "Jacques Necker" },
+      { "id": "C", "text": "Charles Alexandre de Calonne" },
+      { "id": "D", "text": "Étienne Charles de Loménie de Brienne" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Turgot served as Controller-General of Finances (1774–1776) and tried to abolish the corvée and guild restrictions, but he was dismissed before publishing a public royal account.",
+      "B": "Correct. Jacques Necker published the 'Compte rendu au roi' in 1781, claiming a small budget surplus by excluding extraordinary war expenses (such as French aid to the American Revolution), which made him wildly popular.",
+      "C": "Calonne succeeded Necker later (1783–1787) and proposed a universal land tax to the Assembly of Notables in 1787, which sparked the aristocratic revolt.",
+      "D": "Loménie de Brienne replaced Calonne in 1787 and attempted to push tax reforms through the Parlement of Paris, ultimately leading to the summoning of the Estates-General."
+    },
+    "connection": "Connects to the pre-revolutionary fiscal crisis of the Ancien Régime and the political impact of public opinion."
+  },
+  {
+    "id": "mwh-u1-002",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Low",
+    "exams": ["UPSC", "JKPSC"],
+    "question": "On 20 June 1789, the deputies of the Third Estate swore the Tennis Court Oath (Serment du Jeu de Paume) pledging not to separate until what was achieved?",
+    "options": [
+      { "id": "A", "text": "The execution of King Louis XVI" },
+      { "id": "B", "text": "The drafting of a written constitution for France" },
+      { "id": "C", "text": "The immediate abolition of the monarchy" },
+      { "id": "D", "text": "The capture of the Bastille fortress" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Louis XVI was not executed until January 1793; in June 1789, the deputies still favored a constitutional monarchy.",
+      "B": "Correct. Locked out of their meeting hall, the National Assembly gathered in an indoor tennis court at Versailles and swore to remain assembled until a constitution for France was established.",
+      "C": "France did not become a republic until September 1792 under the National Convention.",
+      "D": "The storming of the Bastille occurred later on 14 July 1789 as a popular Parisian insurrection."
+    },
+    "connection": "Marks the formal transfer of sovereignty from the absolute monarch to the nation's elected representatives."
+  },
+  {
+    "id": "mwh-u1-003",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Low",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Which famous pamphlet authored by Abbé Sieyès in January 1789 declared that the Third Estate constituted the entire nation?",
+    "options": [
+      { "id": "A", "text": "The Social Contract" },
+      { "id": "B", "text": "What Is the Third Estate?" },
+      { "id": "C", "text": "Reflections on the Revolution in France" },
+      { "id": "D", "text": "Rights of Man" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "'The Social Contract' (1762) was written by Jean-Jacques Rousseau and laid out the concept of the General Will.",
+      "B": "Correct. Emmanuel-Joseph Sieyès asked three famous questions in 'Qu'est-ce que le Tiers-État?': What is the Third Estate? Everything. What has it been hitherto? Nothing. What does it desire to be? Something.",
+      "C": "Edmund Burke wrote 'Reflections on the Revolution in France' (1790) as a conservative critique of the Revolution.",
+      "D": "Thomas Paine wrote 'Rights of Man' (1791) in defense of the French Revolution against Burke's critique."
+    },
+    "connection": "Key primary text of Enlightenment political theory translated directly into revolutionary mobilization."
+  },
+  {
+    "id": "mwh-u1-004",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "The August Decrees (4–11 August 1789) passed by the National Constituent Assembly were triggered primarily by which event?",
+    "options": [
+      { "id": "A", "text": "The Flight to Varennes" },
+      { "id": "B", "text": "The Great Fear (La Grande Peur) in the countryside" },
+      { "id": "C", "text": "The Women's March on Versailles" },
+      { "id": "D", "text": "The Declaration of Pillnitz" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Flight to Varennes occurred in June 1791, nearly two years after the August Decrees.",
+      "B": "Correct. Widespread rural panic and peasant attacks on aristocratic châteaux and manorial records (the Great Fear) pressured the Assembly to dismantle feudalism.",
+      "C": "The Women's March on Versailles happened in October 1789, forcing the royal family to relocate to Paris.",
+      "D": "The Declaration of Pillnitz was issued by Austria and Prussia in August 1791, warning France against harming the royal family."
+    },
+    "connection": "Demonstrates how rural peasant agency accelerated bourgeois legislative reform."
+  },
+  {
+    "id": "mwh-u1-005",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "JKPSC"],
+    "question": "What was the main financial objective of the Civil Constitution of the Clergy (July 1790) and the confiscation of Church lands?",
+    "options": [
+      { "id": "A", "text": "To abolish Christianity throughout France" },
+      { "id": "B", "text": "To back the 'assignats' paper currency and pay off the national debt" },
+      { "id": "C", "text": "To distribute free land to urban sans-culottes" },
+      { "id": "D", "text": "To finance the Napoleonic invasion of Egypt" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Dechristianization campaigns began much later during the radical phase (1793–1794), not in 1790.",
+      "B": "Correct. Church properties (biens nationaux) were nationalized to serve as collateral for the newly issued assignats, intended to retire the state's crushing debt.",
+      "C": "Most confiscated lands were sold at auction and bought primarily by wealthy bourgeois buyers and prosperous peasants, not distributed free to urban workers.",
+      "D": "The Egyptian Campaign took place in 1798–1799 under the Directory."
+    },
+    "connection": "The resulting oath required of priests fractured the Revolution internally between 'constitutional' and 'refractory' clergy."
+  },
+  {
+    "id": "mwh-u1-006",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Under the French Constitution of 1791, what distinguished 'active citizens' from 'passive citizens'?",
+    "options": [
+      { "id": "A", "text": "Active citizens served in the National Guard; passive citizens did not" },
+      { "id": "B", "text": "Active citizens met a minimum direct tax threshold granting voting rights" },
+      { "id": "C", "text": "Active citizens belonged to the Jacobin Club; passive citizens were royalists" },
+      { "id": "D", "text": "Active citizens were literate urban dwellers; passive citizens were rural peasants" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "National Guard service was tied to active citizenship, but the legal definition itself rested on property/tax qualifications.",
+      "B": "Correct. Only males aged 25 and above who paid direct taxes equivalent to three days' labor qualified as 'active citizens' eligible to vote in primary assemblies.",
+      "C": "Club membership was never a constitutional criterion for citizenship.",
+      "D": "Literacy was not the dividing line; taxation and property ownership determined voting status."
+    },
+    "connection": "Highlights the tension between the universal language of the Declaration of the Rights of Man (1789) and bourgeois property qualifications."
+  },
+  {
+    "id": "mwh-u1-007",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Which measure introduced by the Committee of Public Safety in September 1793 fixed maximum prices on bread and essential commodities to appease the sans-culottes?",
+    "options": [
+      { "id": "A", "text": "The Law of Suspects" },
+      { "id": "B", "text": "The Law of the General Maximum" },
+      { "id": "C", "text": "The Law of 22 Prairial" },
+      { "id": "D", "text": "The Le Chapelier Law" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Law of Suspects (September 1793) authorized the arrest of anyone suspected of counter-revolutionary behavior.",
+      "B": "Correct. The Law of the General Maximum capped prices of essential goods and wages to stabilize the urban food supply during the war crisis.",
+      "C": "The Law of 22 Prairial (June 1794) stripped defendants of legal counsel and ushered in the 'Great Terror.'",
+      "D": "The Le Chapelier Law (June 1791) banned guilds, trade unions, and workers' strikes."
+    },
+    "connection": "Shows the wartime alliance between the Montagnards (Jacobins) and the Parisian sans-culottes."
+  },
+  {
+    "id": "mwh-u1-008",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Which historian pioneered the 'revisionist' critique of the classic Marxist interpretation of the French Revolution in his landmark essay 'The Myth of the French Revolution' (1955)?",
+    "options": [
+      { "id": "A", "text": "Georges Lefebvre" },
+      { "id": "B", "text": "Albert Soboul" },
+      { "id": "C", "text": "Alfred Cobban" },
+      { "id": "D", "text": "Michel Vovelle" }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Georges Lefebvre was a leading Marxist/social historian famous for 'The Coming of the French Revolution' and 'The Great Fear of 1789.'",
+      "B": "Albert Soboul was a prominent orthodox Marxist historian who wrote extensively on the Parisian sans-culottes.",
+      "C": "Correct. Alfred Cobban challenged the Marxist orthodoxy by arguing that the Third Estate leaders were mainly venal officeholders and professionals rather than capitalist industrial bourgeoisie.",
+      "D": "Michel Vovelle continued the social/mentalités tradition linked to the Annales and neo-Marxist schools."
+    },
+    "connection": "Essential historiography question for UGC NET Paper II and UPSC History Optional."
+  },
+  {
+    "id": "mwh-u1-009",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET"],
+    "question": "François Furet, in 'Interpreting the French Revolution' (1978), shifted historical analysis away from socio-economic class struggle toward which primary focus?",
+    "options": [
+      { "id": "A", "text": "Demographic shifts and grain harvest failures" },
+      { "id": "B", "text": "Political culture, ideology, and revolutionary discourse" },
+      { "id": "C", "text": "Diplomatic alliances among European absolute monarchs" },
+      { "id": "D", "text": "Technological changes in French textile manufacturing" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Harvest failures and subsistence crises were central to Ernest Labrousse and Georges Lefebvre's economic histories.",
+      "B": "Correct. Furet emphasized the 'political' and linguistic turn, arguing that Jacobin ideology and the concept of 'popular sovereignty' carried an inherent dynamic toward the Terror.",
+      "C": "Diplomatic history was not Furet's core analytical lens.",
+      "D": "Industrialization in France occurred much more slowly and was not Furet's central thesis."
+    },
+    "connection": "Represents the late-20th-century 'revisionist' / political-culture turn in French Revolutionary historiography."
+  },
+  {
+    "id": "mwh-u1-010",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "The Constitution of the Year III (1795), which established the Directory, introduced a bicameral legislature consisting of which two chambers?",
+    "options": [
+      { "id": "A", "text": "The Chamber of Deputies and the House of Peers" },
+      { "id": "B", "text": "The Council of Five Hundred and the Council of Ancients" },
+      { "id": "C", "text": "The Tribunate and the Conservative Senate" },
+      { "id": "D", "text": "The National Assembly and the Committee of Public Safety" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "That bicameral structure belonged to the Bourbon Restoration Charter of 1814.",
+      "B": "Correct. Under the Directory (1795–1799), the Council of Five Hundred proposed laws and the Council of Ancients (250 members) approved or rejected them, balancing power under a five-member executive Directory.",
+      "C": "The Tribunate, Legislative Body, and Conservative Senate were created later under Napoleon's Constitution of the Year VIII (1799).",
+      "D": "The Committee of Public Safety was an executive committee of the National Convention (1793–1794), not a legislative chamber of the Directory."
+    },
+    "connection": "Illustrates how the Thermidorian Reaction sought to prevent both royalist restoration and another Jacobin dictatorship before Brumaire (1799)."
+  }
+]

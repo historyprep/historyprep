@@ -1,0 +1,254 @@
+[
+  {
+    "id": "mwh-u2-001",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Which immediate event in June 1914 triggered the July Crisis and the outbreak of World War I?",
+    "options": [
+      { "id": "A", "text": "The sinking of the RMS Lusitania" },
+      { "id": "B", "text": "The assassination of Archduke Franz Ferdinand in Sarajevo" },
+      { "id": "C", "text": "The German invasion of neutral Belgium" },
+      { "id": "D", "text": "The signing of the Zimmermann Telegram" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The RMS Lusitania was sunk by a German U-boat in May 1915, nearly a year after the war began.",
+      "B": "Correct. On 28 June 1914, Gavrilo Princip of the Bosnian Serb nationalist group Young Bosnia assassinated Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, sparking the diplomatic crisis that led to war.",
+      "C": "Germany invaded Belgium on 4 August 1914, after Austria-Hungary, Serbia, Russia, Germany, and France were already at war.",
+      "D": "The Zimmermann Telegram was intercepted in January 1917 and contributed to the U.S. entry into the war."
+    },
+    "connection": "Illustrates how a regional Balkan conflict escalated into a global war through rigid alliance commitments and mobilization timetables."
+  },
+  {
+    "id": "mwh-u2-002",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["UPSC", "JKPSC"],
+    "question": "Which three countries formed the original Triple Alliance of 1882?",
+    "options": [
+      { "id": "A", "text": "Britain, France, and Russia" },
+      { "id": "B", "text": "Germany, Austria-Hungary, and Italy" },
+      { "id": "C", "text": "Germany, Ottoman Empire, and Bulgaria" },
+      { "id": "D", "text": "France, Russia, and Serbia" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Britain, France, and Russia formed the rival Triple Entente by 1907.",
+      "B": "Correct. Engineered by Otto von Bismarck, the Triple Alliance bound Germany, Austria-Hungary, and Italy in a mutual defense pact—though Italy stayed neutral in 1914 and joined the Allies in 1915.",
+      "C": "The Ottoman Empire and Bulgaria joined Germany and Austria-Hungary during the war (the Central Powers), not in 1882.",
+      "D": "France and Russia formed the Franco-Russian Alliance (1894), while Serbia was informally backed by Russia."
+    },
+    "connection": "Classic exam distinction between the pre-war Triple Alliance (1882) and the wartime Central Powers (1914–1918)."
+  },
+  {
+    "id": "mwh-u2-003",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "What was the primary strategic objective of Germany's Schlieffen Plan at the start of World War I?",
+    "options": [
+      { "id": "A", "text": "To defeat Russia quickly before turning west against France" },
+      { "id": "B", "text": "To rapidly knock France out of the war by invading through Belgium, then turn east against Russia" },
+      { "id": "C", "text": "To launch a naval invasion of southern England via the North Sea" },
+      { "id": "D", "text": "To capture the Suez Canal and cut off British India" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The plan reversed that order, assuming Russia would mobilize slowly while France could be defeated within six weeks.",
+      "B": "Correct. To avoid a prolonged two-front war, Germany planned a sweeping right-wing advance through Belgium to encircle Paris before Russian forces could fully mobilize.",
+      "C": "Germany's High Seas Fleet avoided a direct invasion of Britain.",
+      "D": "The Ottoman Empire later attacked the Suez Canal in early 1915, which was not part of the Schlieffen Plan."
+    },
+    "connection": "Its failure at the First Battle of the Marne (September 1914) locked the Western Front into four years of stalemate and trench warfare."
+  },
+  {
+    "id": "mwh-u2-004",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Which treaty, signed on 3 March 1918, formally ended Russia's participation in World War I?",
+    "options": [
+      { "id": "A", "text": "Treaty of Trianon" },
+      { "id": "B", "text": "Treaty of Brest-Litovsk" },
+      { "id": "C", "text": "Treaty of Saint-Germain" },
+      { "id": "D", "text": "Treaty of Sevres" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Treaty of Trianon (1920) was signed between the Allies and Hungary.",
+      "B": "Correct. Signed by the Bolshevik government under Lenin and Trotsky with the Central Powers, Brest-Litovsk ceded massive territories including Ukraine, Poland, and the Baltic states to secure peace.",
+      "C": "The Treaty of Saint-Germain-en-Laye (1919) dissolved the Austro-Hungarian Empire's Austrian half.",
+      "D": "The Treaty of Sèvres (1920) partitioned the Ottoman Empire."
+    },
+    "connection": "Freed hundreds of thousands of German troops for the 1918 Spring Offensive on the Western Front."
+  },
+  {
+    "id": "mwh-u2-005",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "The secret Sykes-Picot Agreement (1916) between Britain and France (with Russian assent) primarily dealt with:",
+    "options": [
+      { "id": "A", "text": "The post-war division of German colonies in East Africa" },
+      { "id": "B", "text": "The partitioning of the Ottoman Empire's Arab provinces into spheres of influence" },
+      { "id": "C", "text": "Naval disarmament in the Mediterranean Sea" },
+      { "id": "D", "text": "The creation of an independent Polish state" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "German colonies were later redistributed under the League of Nations mandate system in 1919.",
+      "B": "Correct. Negotiated by Mark Sykes and François Georges-Picot, it secretly carved up Ottoman Middle Eastern territories into British and French zones, contradicting promises made to Arab leaders in the McMahon-Hussein correspondence.",
+      "C": "Naval limitations were addressed much later at the Washington Naval Conference (1921–1922).",
+      "D": "Polish independence was championed later in Woodrow Wilson's Fourteen Points (1918)."
+    },
+    "connection": "Published by the Bolsheviks in late 1917, it became a landmark example of wartime secret diplomacy and shaped modern Middle Eastern borders."
+  },
+  {
+    "id": "mwh-u2-006",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "JKPSC"],
+    "question": "Which major 1916 battle on the Western Front was explicitly conceived by German General Erich von Falkenhayn as a strategy to 'bleed France white'?",
+    "options": [
+      { "id": "A", "text": "Battle of Passchendaele" },
+      { "id": "B", "text": "Battle of Verdun" },
+      { "id": "C", "text": "Battle of Jutland" },
+      { "id": "D", "text": "Battle of Tannenberg" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Passchendaele (Third Battle of Ypres) took place in 1917 between British/Commonwealth and German forces.",
+      "B": "Correct. Lasting from February to December 1916, Verdun became the longest battle of the war and epitomized industrial attrition, inflicting massive casualties on both sides.",
+      "C": "The Battle of Jutland (May–June 1916) was the largest naval battle of the war, fought in the North Sea.",
+      "D": "Tannenberg (August 1914) was a decisive German victory over Russia on the Eastern Front."
+    },
+    "connection": "Paired with the Battle of the Somme (1916), Verdun defines the industrial warfare of attrition in 20th-century historiography."
+  },
+  {
+    "id": "mwh-u2-007",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Why did the British Empire launch the Gallipoli Campaign (1915–1916) against the Ottoman Empire?",
+    "options": [
+      { "id": "A", "text": "To secure a sea route to Russia through the Dardanelles and knock the Ottoman Empire out of the war" },
+      { "id": "B", "text": "To stop a German invasion of Egypt through Libya" },
+      { "id": "C", "text": "To enforce a naval blockade on the Baltic Sea" },
+      { "id": "D", "text": "To protect Italian supply lines across the Adriatic" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Championed by Winston Churchill, the campaign aimed to open the Turkish Straits to supply Russia and break the Western Front deadlock, but ended in a costly Allied evacuation.",
+      "B": "The Ottoman attack on the Suez Canal occurred in Sinai, not through Libya.",
+      "C": "The Dardanelles connect the Aegean Sea to the Sea of Marmara and Black Sea, not the Baltic.",
+      "D": "Italy did not enter the war until May 1915, after the Gallipoli campaign had already begun."
+    },
+    "connection": "Major turning point in the national identities of Australia and New Zealand (ANZAC) as well as the rise of Mustafa Kemal (Atatürk)."
+  },
+  {
+    "id": "mwh-u2-008",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["UPSC", "JKPSC"],
+    "question": "Which two events directly triggered the United States' entry into World War I in April 1917?",
+    "options": [
+      { "id": "A", "text": "The Battle of Tannenberg and the Russian Revolution" },
+      { "id": "B", "text": "Germany's resumption of unrestricted submarine warfare and the Zimmermann Telegram" },
+      { "id": "C", "text": "The signing of the Treaty of Brest-Litovsk and the Balfour Declaration" },
+      { "id": "D", "text": "The assassination of Archduke Franz Ferdinand and the invasion of Belgium" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Russian Revolution happened in 1917, but it did not directly provoke the U.S. declaration of war against Germany.",
+      "B": "Correct. Germany resumed unrestricted U-boat attacks in February 1917, and British intelligence revealed the Zimmermann Telegram proposing a German-Mexican alliance against the U.S., tipping American opinion toward war.",
+      "C": "The Balfour Declaration was issued in November 1917 and Brest-Litovsk was signed in March 1918—both after U.S. entry.",
+      "D": "Those occurred in 1914, when President Woodrow Wilson declared U.S. neutrality."
+    },
+    "connection": "Brought fresh troops, industrial capacity, and massive financial credit to the exhausted Allied powers."
+  },
+  {
+    "id": "mwh-u2-009",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "In the historiographical debate over the origins of World War I, what was the central argument of Fritz Fischer's 'Germany's Aims in the First World War' (1961)?",
+    "options": [
+      { "id": "A", "text": "All European powers 'slithered' equally into war without deliberate intent" },
+      { "id": "B", "text": "Germany bore primary responsibility due to expansionist, annexationist war aims rooted in its domestic crisis (Septemberprogramm)" },
+      { "id": "C", "text": "Russia alone caused the war by mobilizing first" },
+      { "id": "D", "text": "The Treaty of Versailles was the sole cause of the 1914 conflict" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "That 'slithered' phrase comes from British Prime Minister David Lloyd George's memoirs, reflecting the interwar consensus Fischer challenged.",
+      "B": "Correct. Using newly opened German archives, Fischer argued that German elites consciously risked a continental war to pursue hegemonic aims in Europe and overseas colonies—sparking the famous 'Fischer Controversy.'",
+      "C": "Blaming Russia alone was a common German revisionist argument, not Fischer's thesis.",
+      "D": "The Treaty of Versailles was signed in 1919 after the war ended."
+    },
+    "connection": "High-yield UGC NET Paper II historiography question contrasting Fritz Fischer with Christopher Clark's 'The Sleepwalkers' (2012)."
+  },
+  {
+    "id": "mwh-u2-010",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Which article of the Treaty of Versailles (1919) is famously known as the 'War Guilt Clause'?",
+    "options": [
+      { "id": "A", "text": "Article 10" },
+      { "id": "B", "text": "Article 231" },
+      { "id": "C", "text": "Article 356" },
+      { "id": "D", "text": "Article 14" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Article 10 was part of the League of Nations Covenant pledging collective security among members.",
+      "B": "Correct. Article 231 required Germany and its allies to accept responsibility for all loss and damage caused by the war, providing the legal basis for demanding heavy war reparations.",
+      "C": "Article 356 is a constitutional provision in the Constitution of India, unrelated to Versailles.",
+      "D": "Article 14 is also unrelated to the War Guilt Clause."
+    },
+    "connection": "Fueled deep German resentment (the 'Diktat') that interwar nationalists exploited against the Weimar Republic."
+  },
+  {
+    "id": "mwh-u2-011",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET"],
+    "question": "Which secret pact of April 1915 promised Italy territories such as South Tyrol, Trieste, and parts of Dalmatia in exchange for leaving the Triple Alliance and joining the Allies?",
+    "options": [
+      { "id": "A", "text": "Treaty of London (1915)" },
+      { "id": "B", "text": "Treaty of Rapallo (1920)" },
+      { "id": "C", "text": "Entente Cordiale (1904)" },
+      { "id": "D", "text": "Reinsurance Treaty (1887)" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Britain, France, and Russia signed the secret Treaty of London with Italy; when Italy did not receive all promised territories in 1919, Italian nationalists coined the phrase 'mutilated victory.'",
+      "B": "The Treaty of Rapallo (1920) resolved border disputes between Italy and Yugoslavia after the war.",
+      "C": "The Entente Cordiale (1904) settled colonial disputes between Britain and France.",
+      "D": "The Reinsurance Treaty (1887) was a secret Bismarckian agreement between Germany and Russia."
+    },
+    "connection": "Connects World War I diplomacy directly to the post-war rise of Italian Fascism under Mussolini."
+  },
+  {
+    "id": "mwh-u2-012",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "In 'The Economic Consequences of the Peace' (1919), which economist strongly criticized the Treaty of Versailles reparations as a 'Carthaginian peace' that would ruin European recovery?",
+    "options": [
+      { "id": "A", "text": "John Maynard Keynes" },
+      { "id": "B", "text": "Friedrich Hayek" },
+      { "id": "C", "text": "Adam Smith" },
+      { "id": "D", "text": "Karl Polanyi" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Keynes, a member of the British Treasury delegation at Paris, resigned in protest and warned that crushing Germany economically would destabilize all of Europe.",
+      "B": "Hayek was a later 20th-century economist associated with the Austrian School, not a Versailles delegate.",
+      "C": "Adam Smith lived in the 18th century and wrote 'The Wealth of Nations' (1776).",
+      "D": "Karl Polanyi wrote 'The Great Transformation' (1944) analyzing the collapse of 19th-century market civilization."
+    },
+    "connection": "Frequently tested link between post-1919 economic history and the interwar Great Depression."
+  }
+]

@@ -115,9 +115,24 @@ const subjects = [
 ];
 
 const modernWorldUnits = [
+  {  
+    id: 'geographical-explorations',
+    title: 'Unit 1: Geographical Explorations (Causes & Impact)',
+    description: 'Fall of Constantinople, Portuguese & Spanish voyages, Treaty of Tordesillas, Columbian Exchange, and Mercantilism.',
+    exams: ['JKPSC', 'JKSSB', 'UPSC'],
+    oneLiners: [
+      '1453 — Fall of Constantinople to the Ottoman Turks pushed Europe to seek sea routes to Asia.',
+      '1488 — Bartolomeu Dias rounded the Cape of Good Hope.',
+      '1492 — Christopher Columbus reached the Americas for Spain.',
+      '1494 — Treaty of Tordesillas divided newly discovered lands between Spain and Portugal.',
+      '1498 — Vasco da Gama landed at Calicut, India.',
+      '1519–1522 — Ferdinand Magellan’s expedition completed the first circumnavigation of the globe.',
+    ],
+    },
   {
     id: 'french-revolution',
-    title: 'Unit 1: The French Revolution (1789–1799)',
+    title: 'Unit 3: The French Revolution (1789–1799)',
+
     description: 'Causes, Estates-General, Reign of Terror, Directory, and historiography.',
     exams: ['UGC NET', 'UPSC', 'JKPSC'],
     notes: [

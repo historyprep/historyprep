@@ -1148,18 +1148,3 @@ export default function App() {
     </div>
   );
 }
-import unit3McqsRaw from './data/unit3_mcqs.json';
-
-const unit3Mcqs = unit3McqsRaw.map((q) => ({
-  id: q.id,
-  unitId: 'industrial-revolution',
-  difficulty: q.difficulty.toLowerCase(),
-  exams: q.exams,
-  question: q.question,
-  options: q.options.map((opt) => ({
-    ...opt,
-    explanation: q.explanations[opt.id],
-  })),
-  correctAnswer: q.correctOption,
-  historicalConnection: q.connection,
-}));

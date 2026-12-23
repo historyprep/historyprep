@@ -133,8 +133,25 @@ const modernWorldUnits = [
   {  
     id: 'geographical-explorations',
     title: 'Unit 1: Geographical Explorations (Causes & Impact)',
-    description: 'Fall of Constantinople, Portuguese & Spanish voyages, Treaty of Tordesillas, Columbian Exchange, and Mercantilism.',
+    description: 'Causes, major voyages, treaties, and global impact.',
     exams: ['JKPSC', 'JKSSB', 'UPSC'],
+    notes: [
+      {
+        heading: 'Causes of Overseas Explorations',
+        content:
+          'The Fall of Constantinople (1453) disrupted overland spice routes controlled by the Ottoman Turks and Venetian merchants, pushing Atlantic powers—Portugal and Spain—to find direct sea routes to Asia. Navigational tools like the magnetic compass, astrolabe, improved maps, and the caravel ship made open-ocean voyages possible.',
+      },
+      {
+        heading: 'Major Voyages and Treaties',
+        content:
+          'Bartolomeu Dias rounded the Cape of Good Hope (1488), Christopher Columbus reached the Americas (1492), Vasco da Gama landed at Calicut, India (1498), and Ferdinand Magellan’s expedition completed the first circumnavigation of the globe (1519–1522). The Treaty of Tordesillas (1494) divided newly discovered lands between Spain and Portugal.',
+      },
+      {
+        heading: 'Global and Indian Impact',
+        content:
+          'The Age of Discovery triggered the Columbian Exchange (transfer of crops, animals, people, and diseases between the Old and New Worlds), the Commercial Revolution, Mercantilism, and the Transatlantic Slave Trade. In India, the Portuguese introduced crops like potato, chilli, tomato, and tobacco, along with the printing press at Goa (1556).',
+      },
+    ],
     oneLiners: [
       '1453 — Fall of Constantinople to the Ottoman Turks pushed Europe to seek sea routes to Asia.',
       '1488 — Bartolomeu Dias rounded the Cape of Good Hope.',

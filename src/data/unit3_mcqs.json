@@ -251,4 +251,257 @@
     },
     "connection": "Links Britain's industrial prosperity directly to the economic critique of British colonialism in India."
   }
+    {
+    "id": "mwh-u3-013",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who invented the 'Flying Shuttle' in 1733, which doubled the speed of weaving cloth?",
+    "options": [
+      { "id": "A", "text": "John Kay" },
+      { "id": "B", "text": "James Hargreaves" },
+      { "id": "C", "text": "Richard Arkwright" },
+      { "id": "D", "text": "George Stephenson" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. John Kay's Flying Shuttle sped up weaving, creating a shortage of yarn that pushed inventors to develop spinning machines.",
+      "B": "James Hargreaves invented the Spinning Jenny (1764).",
+      "C": "Richard Arkwright invented the Water Frame (1769).",
+      "D": "George Stephenson developed the steam locomotive 'Rocket'."
+    },
+    "connection": "First major mechanical breakthrough that started the chain reaction of textile inventions."
+  },
+  {
+    "id": "mwh-u3-014",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who invented the 'Power Loom' in 1785, bringing weaving into large steam-powered factories?",
+    "options": [
+      { "id": "A", "text": "Samuel Crompton" },
+      { "id": "B", "text": "Edmund Cartwright" },
+      { "id": "C", "text": "Eli Whitney" },
+      { "id": "D", "text": "Humphry Davy" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Samuel Crompton invented the Spinning Mule (1779).",
+      "B": "Correct. Edmund Cartwright mechanized weaving with the Power Loom, completing the factory transition in cotton textiles.",
+      "C": "Eli Whitney invented the Cotton Gin (1793).",
+      "D": "Humphry Davy invented the miners' safety lamp (1815)."
+    },
+    "connection": "Completes the core textile invention sequence commonly tested in JKSSB/JKPSC."
+  },
+  {
+    "id": "mwh-u3-015",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Who invented the 'Safety Lamp' in 1815 to prevent gas explosions in coal mines?",
+    "options": [
+      { "id": "A", "text": "Michael Faraday" },
+      { "id": "B", "text": "Humphry Davy" },
+      { "id": "C", "text": "James Watt" },
+      { "id": "D", "text": "Henry Bessemer" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Michael Faraday discovered electromagnetic induction (1831).",
+      "B": "Correct. The Davy Lamp enclosed the flame inside a wire gauze, allowing coal miners to work safely in methane-filled shafts.",
+      "C": "James Watt improved the steam engine (1769).",
+      "D": "Henry Bessemer developed the steel-making process (1856)."
+    },
+    "connection": "Classic one-liner on Industrial Revolution mining safety."
+  },
+  {
+    "id": "mwh-u3-016",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who invented the 'Cotton Gin' in 1793, which dramatically sped up the separation of cotton seeds from fibers?",
+    "options": [
+      { "id": "A", "text": "Eli Whitney" },
+      { "id": "B", "text": "Robert Fulton" },
+      { "id": "C", "text": "Samuel Morse" },
+      { "id": "D", "text": "Alexander Graham Bell" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Eli Whitney's Cotton Gin made raw cotton vastly cheaper and boosted production in the southern United States to feed British mills.",
+      "B": "Robert Fulton developed the first commercially successful steamboat.",
+      "C": "Samuel Morse developed the electric telegraph and Morse code.",
+      "D": "Alexander Graham Bell patented the telephone (1876)."
+    },
+    "connection": "Shows the global supply chain linking American raw cotton to British textile factories."
+  },
+  {
+    "id": "mwh-u3-017",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who developed the electric telegraph and the dot-dash coding system used for rapid long-distance communication?",
+    "options": [
+      { "id": "A", "text": "Guglielmo Marconi" },
+      { "id": "B", "text": "Samuel Morse" },
+      { "id": "C", "text": "Thomas Alva Edison" },
+      { "id": "D", "text": "Nikola Tesla" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Guglielmo Marconi pioneered wireless radio transmission.",
+      "B": "Correct. Samuel Morse developed the single-wire telegraph and Morse code, revolutionizing business, railways, and news.",
+      "C": "Thomas Edison invented the practical light bulb and phonograph.",
+      "D": "Nikola Tesla pioneered alternating current (AC) electrical systems."
+    },
+    "connection": "The telegraph later reached India in 1853–1854 under Lord Dalhousie."
+  },
+  {
+    "id": "mwh-u3-018",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which British reform act of 1833 limited child labour in textile factories and introduced factory inspectors?",
+    "options": [
+      { "id": "A", "text": "Factory Act of 1833" },
+      { "id": "B", "text": "Poor Law Amendment Act of 1834" },
+      { "id": "C", "text": "Corn Laws Repeal of 1846" },
+      { "id": "D", "text": "Combination Acts of 1799" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Factory Act of 1833 banned employment of children under age 9 in most textile mills, restricted hours for older children, and appointed inspectors to enforce the rules.",
+      "B": "The Poor Law Amendment Act (1834) reorganized parish relief around workhouses.",
+      "C": "The repeal of the Corn Laws (1846) ended tariffs on imported grain to promote free trade.",
+      "D": "The Combination Acts (1799–1800) banned trade unions in Britain."
+    },
+    "connection": "Early milestone in labour legislation responding to industrial factory abuses."
+  },
+  {
+    "id": "mwh-u3-019",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "In which year was the first successful modern cotton textile mill in India established at Bombay?",
+    "options": [
+      { "id": "A", "text": "1854" },
+      { "id": "B", "text": "1818" },
+      { "id": "C", "text": "1875" },
+      { "id": "D", "text": "1907" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Bombay Spinning and Weaving Company, founded by Cowasjee Nanabhai Davar in 1854, is widely regarded as India's first successful modern cotton mill.",
+      "B": "An early cotton mill opened at Fort Gloster near Calcutta in 1818, but it did not achieve lasting commercial success.",
+      "C": "1875 was after Bombay already had dozens of operating mills.",
+      "D": "1907 is the year TISCO (steel) was founded at Jamshedpur."
+    },
+    "connection": "High-yield India–Industrial Revolution crossover question."
+  },
+  {
+    "id": "mwh-u3-020",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "In which year was the Tata Iron and Steel Company (TISCO) established at Sakchi (Jamshedpur)?",
+    "options": [
+      { "id": "A", "text": "1895" },
+      { "id": "B", "text": "1907" },
+      { "id": "C", "text": "1919" },
+      { "id": "D", "text": "1929" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "1895 is before Jamsetji Tata's iron and steel venture was formally incorporated.",
+      "B": "Correct. Founded by Jamsetji Tata and Dorabji Tata in 1907, TISCO marked the beginning of India's modern large-scale steel industry.",
+      "C": "By 1919, TISCO was already supplying steel rails used during World War I.",
+      "D": "1929 marks the onset of the Great Depression."
+    },
+    "connection": "Standard factual question on modern Indian industrialization."
+  },
+  {
+    "id": "mwh-u3-021",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which major engineering project opened in 1869 dramatically reduced the sea journey between Britain and India?",
+    "options": [
+      { "id": "A", "text": "Panama Canal" },
+      { "id": "B", "text": "Suez Canal" },
+      { "id": "C", "text": "Kiel Canal" },
+      { "id": "D", "text": "Erie Canal" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Panama Canal opened in 1914, linking the Atlantic and Pacific Oceans.",
+      "B": "Correct. The Suez Canal connected the Mediterranean Sea to the Red Sea, cutting the sea route between Europe and India by thousands of miles.",
+      "C": "The Kiel Canal connects the North Sea to the Baltic Sea in Germany.",
+      "D": "The Erie Canal is in New York State, USA."
+    },
+    "connection": "Accelerated British exports to India and raw material shipments back to Europe."
+  },
+  {
+    "id": "mwh-u3-022",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What was the 'Enclosure Movement' in 18th-century Britain?",
+    "options": [
+      { "id": "A", "text": "Fencing and consolidating common lands into larger private farms, pushing displaced villagers toward cities" },
+      { "id": "B", "text": "Building walls around British port cities to stop imports" },
+      { "id": "C", "text": "Closing down coal mines to protect forests" },
+      { "id": "D", "text": "Restricting factory work only to nobles" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Enclosures improved agricultural productivity while displacing small farmers, creating a large urban workforce for the new factories.",
+      "B": "It concerned rural farmland, not port defenses.",
+      "C": "Coal mining expanded rapidly during the Industrial Revolution.",
+      "D": "Factory labour came from working-class families, not the nobility."
+    },
+    "connection": "Direct link between the Agricultural Revolution and the labour supply for industrialization."
+  },
+  {
+    "id": "mwh-u3-023",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Who co-authored 'The Communist Manifesto' (1848) in response to the inequalities of industrial capitalism?",
+    "options": [
+      { "id": "A", "text": "Adam Smith and David Ricardo" },
+      { "id": "B", "text": "Karl Marx and Friedrich Engels" },
+      { "id": "C", "text": "Voltaire and Rousseau" },
+      { "id": "D", "text": "John Locke and Thomas Hobbes" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Smith and Ricardo were classical economists who defended free-market capitalism.",
+      "B": "Correct. Karl Marx and Friedrich Engels called on the industrial working class (proletariat) to unite against capitalist exploitation.",
+      "C": "Voltaire and Rousseau were 18th-century Enlightenment thinkers associated with the French Revolution.",
+      "D": "Locke and Hobbes were 17th-century social contract philosophers."
+    },
+    "connection": "Shows the major ideological reaction generated by the Industrial Revolution."
+  },
+  {
+    "id": "mwh-u3-024",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What major change in labour and working conditions defined the 'Factory System' compared to the earlier 'Domestic (Cottage) System'?",
+    "options": [
+      { "id": "A", "text": "Workers produced goods at home using simple hand tools on flexible schedules" },
+      { "id": "B", "text": "Workers gathered in a central building operating power-driven machines under fixed hours and strict supervision" },
+      { "id": "C", "text": "Guilds completely controlled prices and prohibited machinery" },
+      { "id": "D", "text": "Only agricultural goods were produced" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "That describes the earlier domestic (putting-out/cottage) system.",
+      "B": "Correct. The factory system centralized production around steam or water-powered machines, enforcing strict schedules, division of labour, and wage work.",
+      "C": "The rise of the factory system weakened traditional guilds.",
+      "D": "Factories focused on manufactured goods such as textiles, iron, and machinery."
+    },
+    "connection": "Core conceptual contrast often tested in JKPSC short-note and MCQ sections."
+  }
 ]
+

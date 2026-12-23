@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "mwh-ge-001",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Which major event in 1453 disrupted the traditional overland trade routes between Europe and Asia, compelling Europeans to search for sea routes?",
+    "options": [
+      { "id": "A", "text": "The Fall of Constantinople to the Ottoman Turks" },
+      { "id": "B", "text": "The signing of the Treaty of Tordesillas" },
+      { "id": "C", "text": "The discovery of the Cape of Good Hope" },
+      { "id": "D", "text": "The defeat of the Spanish Armada" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. When Sultan Mehmed II captured Constantinople in 1453, Ottoman control and heavy taxes over Eastern Mediterranean trade routes pushed Portugal and Spain to find direct oceanic routes to India and the Spice Islands.",
+      "B": "The Treaty of Tordesillas was signed in 1494 to divide newly discovered lands between Spain and Portugal.",
+      "C": "Bartolomeu Dias rounded the Cape of Good Hope in 1488, after the fall of Constantinople.",
+      "D": "The Spanish Armada was defeated by England in 1588, over a century later."
+    },
+    "connection": "One of the most frequently asked direct cause questions for the Age of Discovery."
+  },
+  {
+    "id": "mwh-ge-002",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Portuguese prince is famously known as 'Henry the Navigator' for sponsoring maritime expeditions and navigation schools in the 15th century?",
+    "options": [
+      { "id": "A", "text": "Prince Henry" },
+      { "id": "B", "text": "King Ferdinand II" },
+      { "id": "C", "text": "King Philip II" },
+      { "id": "D", "text": "King Charles V" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Prince Henry of Portugal sponsored voyages down the west coast of Africa and promoted cartography and shipbuilding (such as the caravel), laying the groundwork for Portugal's maritime empire.",
+      "B": "King Ferdinand II of Spain (with Queen Isabella) sponsored Christopher Columbus in 1492.",
+      "C": "King Philip II ruled Spain in the late 16th century.",
+      "D": "Charles V was Holy Roman Emperor and King of Spain during the 16th century."
+    },
+    "connection": "Explains why Portugal took the early lead in 15th-century Atlantic exploration."
+  },
+  {
+    "id": "mwh-ge-003",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Who became the first European to reach the southern tip of Africa (Cape of Good Hope) in 1488?",
+    "options": [
+      { "id": "A", "text": "Vasco da Gama" },
+      { "id": "B", "text": "Bartolomeu Dias" },
+      { "id": "C", "text": "Ferdinand Magellan" },
+      { "id": "D", "text": "Christopher Columbus" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Vasco da Gama sailed past the Cape of Good Hope to reach Calicut, India, in 1498.",
+      "B": "Correct. Bartolomeu Dias rounded the southern tip of Africa in 1488—originally calling it the 'Cape of Storms'—proving that the Atlantic and Indian Oceans were connected.",
+      "C": "Ferdinand Magellan led the first expedition to circumnavigate the globe (1519–1522).",
+      "D": "Christopher Columbus sailed west across the Atlantic and reached the Americas in 1492."
+    },
+    "connection": "Direct precursor to Vasco da Gama's 1498 voyage to India."
+  },
+  {
+    "id": "mwh-ge-004",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "In which year did Vasco da Gama land at Calicut (Kozhikode) on the Malabar Coast of India, opening the direct sea route from Europe to India?",
+    "options": [
+      { "id": "A", "text": "1492" },
+      { "id": "B", "text": "1498" },
+      { "id": "C", "text": "1500" },
+      { "id": "D", "text": "1510" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "1492 was the year Christopher Columbus reached the Americas.",
+      "B": "Correct. Vasco da Gama arrived at Calicut in May 1498, where he was received by the local ruler, the Zamorin.",
+      "C": "In 1500, Pedro Álvares Cabral reached Brazil and later sailed to India.",
+      "D": "In 1510, Afonso de Albuquerque captured Goa from the Sultan of Bijapur."
+    },
+    "connection": "Direct bridge between World History (Geographical Explorations) and Modern Indian History (Advent of Europeans)."
+  },
+  {
+    "id": "mwh-ge-005",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which explorer, sponsored by Queen Isabella and King Ferdinand of Spain, reached the Caribbean islands in 1492 while seeking a westward route to Asia?",
+    "options": [
+      { "id": "A", "text": "Christopher Columbus" },
+      { "id": "B", "text": "Amerigo Vespucci" },
+      { "id": "C", "text": "Hernán Cortés" },
+      { "id": "D", "text": "Francisco Pizarro" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Columbus made landfall in the Bahamas in October 1492, initiating sustained European contact with the Americas.",
+      "B": "Amerigo Vespucci later realized these lands were a separate continent; the name 'America' derives from his first name.",
+      "C": "Hernán Cortés conquered the Aztec Empire in Mexico (1519–1521).",
+      "D": "Francisco Pizarro conquered the Inca Empire in Peru (1532–1533)."
+    },
+    "connection": "Triggered the Columbian Exchange between the Old World and the New World."
+  },
+  {
+    "id": "mwh-ge-006",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which expedition (1519–1522) completed the first circumnavigation of the Earth, proving that the globe could be sailed around by sea?",
+    "options": [
+      { "id": "A", "text": "Ferdinand Magellan's expedition" },
+      { "id": "B", "text": "Vasco da Gama's expedition" },
+      { "id": "C", "text": "James Cook's expedition" },
+      { "id": "D", "text": "John Cabot's expedition" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Initiated by Ferdinand Magellan in 1519 under the Spanish crown, the voyage was completed by Juan Sebastián Elcano in 1522 after Magellan was killed in the Philippines.",
+      "B": "Vasco da Gama sailed between Portugal and India around Africa.",
+      "C": "Captain James Cook explored the Pacific Ocean and Australia in the 18th century.",
+      "D": "John Cabot sailed to North America for England in 1497."
+    },
+    "connection": "Confirmed the spherical geography of the Earth and opened the Pacific Ocean to European trade."
+  },
+  {
+    "id": "mwh-ge-007",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "The Treaty of Tordesillas (1494) divided the newly discovered non-European world along a meridian between which two rival powers?",
+    "options": [
+      { "id": "A", "text": "England and France" },
+      { "id": "B", "text": "Spain and Portugal" },
+      { "id": "C", "text": "Portugal and the Netherlands" },
+      { "id": "D", "text": "Spain and England" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "England and France did not recognize the treaty and began their own colonial expansion later.",
+      "B": "Correct. Mediated by Pope Alexander VI's line of demarcation, the treaty gave Portugal lands to the east (including Brazil, Africa, and India) and Spain lands to the west (most of the Americas).",
+      "C": "The Dutch challenged Portuguese monopolies in the 17th century, well after 1494.",
+      "D": "England was not a party to the Treaty of Tordesillas."
+    },
+    "connection": "Explains why Brazil speaks Portuguese while most of Latin America speaks Spanish."
+  },
+  {
+    "id": "mwh-ge-008",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which combination of navigational instruments and ship design was most essential in enabling long-distance ocean voyages during the Age of Discovery?",
+    "options": [
+      { "id": "A", "text": "Magnetic compass, astrolabe, and caravel ship" },
+      { "id": "B", "text": "Steam engine, radar, and ironclad warship" },
+      { "id": "C", "text": "Telegraph, railway, and spinning jenny" },
+      { "id": "D", "text": "Telescope, barometer, and submarine" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The magnetic compass (direction), astrolabe (latitude), improved portolan charts, and the maneuverable caravel with lateen sails made open-ocean navigation feasible.",
+      "B": "Steam engines, ironclads, and radar belong to the 19th and 20th centuries.",
+      "C": "These are inventions of the Industrial Revolution.",
+      "D": "Telescopes and barometers came in the 17th century, and practical submarines much later."
+    },
+    "connection": "Standard technological-causes question in JKPSC and university-level history exams."
+  },
+  {
+    "id": "mwh-ge-009",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which economic policy gained prominence in Europe as a direct impact of geographical explorations, emphasizing the accumulation of gold and silver bullion and a favorable balance of trade?",
+    "options": [
+      { "id": "A", "text": "Laissez-faire" },
+      { "id": "B", "text": "Mercantilism" },
+      { "id": "C", "text": "Socialism" },
+      { "id": "D", "text": "Feudalism" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Laissez-faire (free trade) emerged later in the 18th century with Adam Smith.",
+      "B": "Correct. Mercantilism held that national wealth depended on accumulating bullion (gold and silver) and maintaining colonial monopolies for raw materials and export markets.",
+      "C": "Socialism emerged in response to the Industrial Revolution in the 19th century.",
+      "D": "Feudalism was the medieval agrarian system that declined as commercial capitalism grew."
+    },
+    "connection": "Connects the Age of Discovery directly to the rise of European chartered trading companies like the East India Company."
+  },
+  {
+    "id": "mwh-ge-010",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "What is meant by the 'Columbian Exchange' in World History?",
+    "options": [
+      { "id": "A", "text": "The exchange of prisoners between Spain and England in 1588" },
+      { "id": "B", "text": "The widespread transfer of crops, animals, people, technologies, and diseases between the Americas and the Old World after 1492" },
+      { "id": "C", "text": "The sale of Louisiana territory from France to the USA" },
+      { "id": "D", "text": "The agreement to abolish the Atlantic slave trade" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "It refers to long-term biological and cultural exchange, not a military prisoner swap.",
+      "B": "Correct. Crops like potatoes, maize, tomatoes, and tobacco moved from the Americas to Afro-Eurasia, while horses, wheat, sugarcane, and diseases like smallpox moved to the Americas.",
+      "C": "The Louisiana Purchase took place much later in 1803.",
+      "D": "The Atlantic slave trade expanded massively as a result of the Columbian Exchange."
+    },
+    "connection": "Directly explains how American crops like potatoes and chillies transformed diets and populations in Europe and India."
+  },
+  {
+    "id": "mwh-ge-011",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which crop, originally native to the Americas, was introduced to India by the Portuguese in the 16th–17th centuries?",
+    "options": [
+      { "id": "A", "text": "Potato and Chilli" },
+      { "id": "B", "text": "Rice and Barley" },
+      { "id": "C", "text": "Black Pepper and Cardamom" },
+      { "id": "D", "text": "Wheat and Cotton" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Portuguese brought New World crops—including potatoes, chillies, tomatoes, maize, and tobacco—to India, permanently transforming Indian agriculture and cuisine.",
+      "B": "Rice and barley have been cultivated in South Asia for thousands of years.",
+      "C": "Black pepper and cardamom were native spices of India that Europeans originally came seeking.",
+      "D": "Wheat and cotton were grown in the Indian subcontinent since the Indus Valley Civilization."
+    },
+    "connection": "High-yield India link showing the concrete impact of the Age of Discovery on everyday Indian life."
+  },
+  {
+    "id": "mwh-ge-012",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which devastating human trade expanded massively across the Atlantic Ocean as a direct result of European plantation colonies in the Americas?",
+    "options": [
+      { "id": "A", "text": "The Triangular / Transatlantic Slave Trade" },
+      { "id": "B", "text": "The Silk Road Caravan Trade" },
+      { "id": "C", "text": "The Hanseatic League Trade" },
+      { "id": "D", "text": "The Opium Trade with China" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Following the sharp decline of Indigenous American populations due to disease and forced labour, European powers forcibly transported millions of enslaved Africans to work on sugar, tobacco, and cotton plantations.",
+      "B": "The Silk Road was an ancient and medieval overland trade network across Eurasia.",
+      "C": "The Hanseatic League was a medieval commercial guild in northern Europe.",
+      "D": "The British opium trade with China developed later in the 18th–19th centuries."
+    },
+    "connection": "Major demographic, moral, and economic consequence of geographical explorations."
+  },
+    {
+    "id": "mwh-ge-013",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which European nation led the earliest wave of overseas geographical explorations in the 15th century?",
+    "options": [
+      { "id": "A", "text": "Portugal" },
+      { "id": "B", "text": "England" },
+      { "id": "C", "text": "France" },
+      { "id": "D", "text": "Germany" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Portugal pioneered Atlantic exploration down the West African coast under Prince Henry the Navigator.",
+      "B": "England entered overseas exploration later, starting with John Cabot in 1497.",
+      "C": "France began major voyages in the 16th century.",
+      "D": "Germany was fragmented into principalities and did not lead 15th-century ocean voyages."
+    },
+    "connection": "Explains why Portugal was the first European power to reach India by sea in 1498."
+  },
+  {
+    "id": "mwh-ge-014",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What are the famous 'Three Gs' often used to summarize the core motives behind European geographical explorations?",
+    "options": [
+      { "id": "A", "text": "Gold, God, and Glory" },
+      { "id": "B", "text": "Grain, Guns, and Guilds" },
+      { "id": "C", "text": "Glass, Gold, and Geography" },
+      { "id": "D", "text": "Governance, Growth, and Grammar" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Economic wealth (Gold), Christian missionary zeal (God), and national/personal prestige (Glory) drove early voyages.",
+      "B": "These do not represent the standard motivational triad of the Age of Discovery.",
+      "C": "Incorrect grouping of motives.",
+      "D": "Incorrect grouping of motives."
+    },
+    "connection": "Classic introductory framework for the causes of the Age of Discovery."
+  },
+  {
+    "id": "mwh-ge-015",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Who was the Venetian traveler whose late 13th-century account of China and Asia sparked immense European curiosity about Eastern wealth?",
+    "options": [
+      { "id": "A", "text": "Marco Polo" },
+      { "id": "B", "text": "Ibn Battuta" },
+      { "id": "C", "text": "Nicolò de' Conti" },
+      { "id": "D", "text": "François Bernier" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Marco Polo's 'Travels' described the riches, spices, and silks of Kublai Khan's China and inspired explorers including Columbus.",
+      "B": "Ibn Battuta was a Moroccan scholar and traveler of the 14th century.",
+      "C": "Nicolò de' Conti visited the Vijayanagara Empire in the 15th century.",
+      "D": "François Bernier visited Mughal India in the 17th century."
+    },
+    "connection": "A key literary cause behind Europe's desire to reach Asia."
+  },
+  {
+    "id": "mwh-ge-016",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Italian city-states held a near-monopoly over the Mediterranean spice trade before the discovery of the Cape route?",
+    "options": [
+      { "id": "A", "text": "Venice and Genoa" },
+      { "id": "B", "text": "Lisbon and Madrid" },
+      { "id": "C", "text": "London and Bristol" },
+      { "id": "D", "text": "Paris and Marseille" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Venice and Genoa dominated Eastern Mediterranean trade, forcing Atlantic powers like Portugal and Spain to seek alternative ocean routes.",
+      "B": "Lisbon and Madrid were Iberian capitals, not Mediterranean trade monopolists.",
+      "C": "English ports grew important later with Atlantic trade.",
+      "D": "French cities did not control the medieval Eastern spice monopoly."
+    },
+    "connection": "Explains the economic rivalry that broke Venice's spice monopoly after 1498."
+  },
+  {
+    "id": "mwh-ge-017",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which navigational instrument was used by 15th-century sailors to determine latitude by measuring the altitude of the sun or North Star?",
+    "options": [
+      { "id": "A", "text": "Astrolabe" },
+      { "id": "B", "text": "Barometer" },
+      { "id": "C", "text": "Thermometer" },
+      { "id": "D", "text": "Hygrometer" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The astrolabe allowed mariners to calculate their north-south position (latitude) on the open ocean.",
+      "B": "A barometer measures atmospheric pressure.",
+      "C": "A thermometer measures temperature.",
+      "D": "A hygrometer measures humidity."
+    },
+    "connection": "Frequently paired with the magnetic compass in technological-causes MCQs."
+  },
+  {
+    "id": "mwh-ge-018",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which small, fast, and highly maneuverable ship with triangular lateen sails enabled explorers to sail against the wind?",
+    "options": [
+      { "id": "A", "text": "Caravel" },
+      { "id": "B", "text": "Trireme" },
+      { "id": "C", "text": "Ironclad" },
+      { "id": "D", "text": "Submarine" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Developed by the Portuguese, the caravel combined square and lateen sails to navigate unpredictable Atlantic winds and shallow coasts.",
+      "B": "A trireme was an ancient Greek oared warship.",
+      "C": "Ironclads were 19th-century steam-powered armored warships.",
+      "D": "Submarines belong to modern naval warfare."
+    },
+    "connection": "Essential shipbuilding breakthrough of the Age of Discovery."
+  },
+  {
+    "id": "mwh-ge-019",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What was the original name given by Bartolomeu Dias to the southern tip of Africa in 1488 before King John II renamed it?",
+    "options": [
+      { "id": "A", "text": "Cape of Storms" },
+      { "id": "B", "text": "Cape Verde" },
+      { "id": "C", "text": "Cape Horn" },
+      { "id": "D", "text": "Cape Finisterre" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Dias named it the 'Cape of Storms' due to rough seas, while King John II renamed it the 'Cape of Good Hope' because it promised a route to India.",
+      "B": "Cape Verde is off the coast of West Africa.",
+      "C": "Cape Horn is at the southern tip of South America.",
+      "D": "Cape Finisterre is in northwestern Spain."
+    },
+    "connection": "Popular factual detail in JKSSB and JKPSC prelims."
+  },
+  {
+    "id": "mwh-ge-020",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who was the local ruler of Calicut (Kozhikode) who welcomed Vasco da Gama in May 1498?",
+    "options": [
+      { "id": "A", "text": "Zamorin (Samudri)" },
+      { "id": "B", "text": "Raja of Travancore" },
+      { "id": "C", "text": "Sultan of Bijapur" },
+      { "id": "D", "text": "Nizam of Hyderabad" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The hereditary Hindu ruler of Calicut, known as the Zamorin, initially received Vasco da Gama.",
+      "B": "Travancore rose to prominence later in the 18th century.",
+      "C": "The Sultan of Bijapur ruled Goa, which the Portuguese captured in 1510.",
+      "D": "The Nizam of Hyderabad emerged in the 18th century."
+    },
+    "connection": "Direct link to the advent of Europeans in Modern Indian History."
+  },
+  {
+    "id": "mwh-ge-021",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which experienced Gujarati pilot is traditionally credited with guiding Vasco da Gama's fleet across the Indian Ocean from Malindi to Calicut?",
+    "options": [
+      { "id": "A", "text": "Abdul Majid" },
+      { "id": "B", "text": "Ibn Battuta" },
+      { "id": "C", "text": "Sulaiman" },
+      { "id": "D", "text": "Al-Masudi" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Indian navigator Abdul Majid helped Vasco da Gama navigate the monsoon winds from East Africa to the Malabar Coast.",
+      "B": "Ibn Battuta traveled in the 14th century.",
+      "C": "Sulaiman was a 9th-century Arab merchant.",
+      "D": "Al-Masudi was a 10th-century Arab historian and geographer."
+    },
+    "connection": "Highlights existing Indian Ocean maritime expertise prior to European arrival."
+  },
+  {
+    "id": "mwh-ge-022",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "In which year did the Portuguese commander Pedro Álvares Cabral accidentally reach Brazil while sailing toward India?",
+    "options": [
+      { "id": "A", "text": "1500" },
+      { "id": "B", "text": "1492" },
+      { "id": "C", "text": "1505" },
+      { "id": "D", "text": "1519" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Cabral swung wide into the Atlantic in 1500, claiming Brazil for Portugal under the Treaty of Tordesillas.",
+      "B": "1492 was Columbus's first voyage.",
+      "C": "In 1505, Francisco de Almeida became the first Portuguese Viceroy in India.",
+      "D": "1519 marked the start of Magellan's expedition."
+    },
+    "connection": "Explains Portugal's colonial claim over Brazil."
+  },
+  {
+    "id": "mwh-ge-023",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "After whom were the continents of North and South America named?",
+    "options": [
+      { "id": "A", "text": "Amerigo Vespucci" },
+      { "id": "B", "text": "Christopher Columbus" },
+      { "id": "C", "text": "Vasco Núñez de Balboa" },
+      { "id": "D", "text": "Hernán Cortés" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Italian navigator Amerigo Vespucci argued that the lands Columbus reached were a 'New World' separate from Asia; mapmaker Martin Waldseemüller named it 'America' in 1507.",
+      "B": "Columbus believed he had reached the outskirts of Asia.",
+      "C": "Balboa was the first European to see the Pacific Ocean from the Americas (1513).",
+      "D": "Cortés conquered the Aztec Empire in Mexico."
+    },
+    "connection": "Classic static GK and World History question."
+  },
+  {
+    "id": "mwh-ge-024",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who became the first European to cross the Isthmus of Panama and sight the Pacific Ocean (which he called the 'South Sea') in 1513?",
+    "options": [
+      { "id": "A", "text": "Vasco Núñez de Balboa" },
+      { "id": "B", "text": "Ferdinand Magellan" },
+      { "id": "C", "text": "Francisco Pizarro" },
+      { "id": "D", "text": "Juan Ponce de León" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Balboa crossed Panama in 1513 and claimed the Pacific Ocean for Spain.",
+      "B": "Magellan named it the 'Pacific' (peaceful) Ocean in 1520.",
+      "C": "Pizarro conquered the Inca Empire in the 1530s.",
+      "D": "Ponce de León explored Florida in 1513."
+    },
+    "connection": "Proved the Americas were a separate landmass blocking the route to Asia."
+  },
+  {
+    "id": "mwh-ge-025",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Spanish navigator completed the first circumnavigation of the globe in 1522 after Ferdinand Magellan was killed in the Philippines?",
+    "options": [
+      { "id": "A", "text": "Juan Sebastián Elcano" },
+      { "id": "B", "text": "Bartolomeu Dias" },
+      { "id": "C", "text": "Francis Drake" },
+      { "id": "D", "text": "Henry Hudson" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Elcano piloted the sole surviving ship, the 'Victoria,' back to Spain in 1522.",
+      "B": "Dias sailed around the Cape of Good Hope in 1488.",
+      "C": "Sir Francis Drake became the second person (first Englishman) to circumnavigate the globe (1577–1580).",
+      "D": "Henry Hudson explored North America's Hudson River and Bay in the early 17th century."
+    },
+    "connection": "Common trap question in JKPSC exams."
+  },
+  {
+    "id": "mwh-ge-026",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who was the first Englishman to complete a circumnavigation of the Earth (1577–1580)?",
+    "options": [
+      { "id": "A", "text": "Sir Francis Drake" },
+      { "id": "B", "text": "John Cabot" },
+      { "id": "C", "text": "Walter Raleigh" },
+      { "id": "D", "text": "James Cook" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Sir Francis Drake circumnavigated the globe in the 'Golden Hind,' challenging Spanish maritime supremacy.",
+      "B": "John Cabot reached Newfoundland in 1497.",
+      "C": "Sir Walter Raleigh promoted early English colonization in North America.",
+      "D": "Captain James Cook explored the Pacific in the 18th century."
+    },
+    "connection": "Marks England's rising naval power in the late 16th century."
+  },
+  {
+    "id": "mwh-ge-027",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Italian explorer, sailing under the flag of King Henry VII of England, reached Newfoundland in North America in 1497?",
+    "options": [
+      { "id": "A", "text": "John Cabot (Giovanni Caboto)" },
+      { "id": "B", "text": "Jacques Cartier" },
+      { "id": "C", "text": "Christopher Columbus" },
+      { "id": "D", "text": "Samuel de Champlain" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. John Cabot's 1497 voyage laid the foundation for England's later claims in North America.",
+      "B": "Jacques Cartier explored the St. Lawrence River for France in 1534.",
+      "C": "Columbus sailed for Spain.",
+      "D": "Samuel de Champlain founded Quebec City for France in 1608."
+    },
+    "connection": "Initiated England's search for a Northwest Passage to Asia."
+  },
+  {
+    "id": "mwh-ge-028",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Spanish conquistador conquered the powerful Aztec Empire in Mexico between 1519 and 1521?",
+    "options": [
+      { "id": "A", "text": "Hernán Cortés" },
+      { "id": "B", "text": "Francisco Pizarro" },
+      { "id": "C", "text": "Hernando de Soto" },
+      { "id": "D", "text": "Ponce de León" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Cortés, aided by indigenous allies and smallpox, defeated Aztec Emperor Montezuma II and captured Tenochtitlán.",
+      "B": "Pizarro conquered the Inca Empire in Peru.",
+      "C": "De Soto explored the southeastern United States.",
+      "D": "Ponce de León explored Florida."
+    },
+    "connection": "Began Spain's vast American silver empire."
+  },
+  {
+    "id": "mwh-ge-029",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Spanish conquistador conquered the Inca Empire in Peru in 1532–1533?",
+    "options": [
+      { "id": "A", "text": "Francisco Pizarro" },
+      { "id": "B", "text": "Hernán Cortés" },
+      { "id": "C", "text": "Vasco Núñez de Balboa" },
+      { "id": "D", "text": "Pedro de Alvarado" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Pizarro captured Inca ruler Atahualpa and seized control of the wealthy Andean empire.",
+      "B": "Cortés conquered the Aztec Empire.",
+      "C": "Balboa crossed Panama.",
+      "D": "Alvarado was a lieutenant of Cortés in Central America."
+    },
+    "connection": "Opened massive silver mines such as Potosí to global trade."
+  },
+  {
+    "id": "mwh-ge-030",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which Pope issued the papal bull 'Inter Caetera' (1493), laying the groundwork for the Treaty of Tordesillas between Spain and Portugal?",
+    "options": [
+      { "id": "A", "text": "Pope Alexander VI" },
+      { "id": "B", "text": "Pope Leo X" },
+      { "id": "C", "text": "Pope Julius II" },
+      { "id": "D", "text": "Pope Urban II" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Pope Alexander VI drew the initial line of demarcation in the Atlantic in 1493, which Spain and Portugal adjusted slightly west in the 1494 Treaty of Tordesillas.",
+      "B": "Pope Leo X was Pope during Martin Luther's Reformation (1517).",
+      "C": "Pope Julius II commissioned Michelangelo's Sistine Chapel ceiling.",
+      "D": "Pope Urban II launched the First Crusade in 1095."
+    },
+    "connection": "Shows the role of papal diplomacy in early colonial empires."
+  },
+  {
+    "id": "mwh-ge-031",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "The Treaty of Zaragoza (1529) settled territorial disputes between Spain and Portugal in which region of the world?",
+    "options": [
+      { "id": "A", "text": "The Pacific Ocean and the Spice Islands (Moluccas)" },
+      { "id": "B", "text": "The Caribbean Sea" },
+      { "id": "C", "text": "The West African Coast" },
+      { "id": "D", "text": "The Mediterranean Sea" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Complementing the Treaty of Tordesillas, Zaragoza drew the anti-meridian in the Pacific to divide Asian spice territories.",
+      "B": "The Caribbean was already assigned to Spain under Tordesillas.",
+      "C": "West Africa fell on Portugal's side of the Tordesillas line.",
+      "D": "The Mediterranean was not divided by Zaragoza."
+    },
+    "connection": "Companion treaty to Tordesillas (1494)."
+  },
+  {
+    "id": "mwh-ge-032",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which French explorer navigated the St. Lawrence River in 1534 and claimed Canada (New France) for France?",
+    "options": [
+      { "id": "A", "text": "Jacques Cartier" },
+      { "id": "B", "text": "John Cabot" },
+      { "id": "C", "text": "Henry Hudson" },
+      { "id": "D", "text": "Robert de La Salle" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Jacques Cartier's voyages established France's early presence in Canada.",
+      "B": "John Cabot sailed for England.",
+      "C": "Henry Hudson sailed for England and the Dutch.",
+      "D": "La Salle claimed the Mississippi River basin for France much later (1682)."
+    },
+    "connection": "Marks the beginning of French colonial exploration in North America."
+  },
+  {
+    "id": "mwh-ge-033",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who founded Quebec City in 1608 and is known as the 'Father of New France'?",
+    "options": [
+      { "id": "A", "text": "Samuel de Champlain" },
+      { "id": "B", "text": "Jacques Cartier" },
+      { "id": "C", "text": "Walter Raleigh" },
+      { "id": "D", "text": "William Penn" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Samuel de Champlain established Quebec as the first permanent French settlement in North America.",
+      "B": "Cartier explored the region earlier but did not build a permanent city.",
+      "C": "Raleigh sponsored English colonies.",
+      "D": "William Penn founded Pennsylvania."
+    },
+    "connection": "Key milestone in European settlement of North America."
+  },
+  {
+    "id": "mwh-ge-034",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Dutch navigator gave his name to Tasmania and was the first European to sight New Zealand (1642)?",
+    "options": [
+      { "id": "A", "text": "Abel Tasman" },
+      { "id": "B", "text": "James Cook" },
+      { "id": "C", "text": "Willem Janszoon" },
+      { "id": "D", "text": "Vasco da Gama" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Abel Tasman explored Van Diemen's Land (later renamed Tasmania) and New Zealand for the Dutch East India Company.",
+      "B": "James Cook charted Australia's east coast and New Zealand in 1769–1770.",
+      "C": "Willem Janszoon made the first recorded European landing in Australia (1606).",
+      "D": "Vasco da Gama sailed to India."
+    },
+    "connection": "Shows the expansion of exploration into the Southern Hemisphere."
+  },
+  {
+    "id": "mwh-ge-035",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which British explorer mapped the eastern coast of Australia in 1770 and claimed it for Great Britain as New South Wales?",
+    "options": [
+      { "id": "A", "text": "Captain James Cook" },
+      { "id": "B", "text": "Sir Francis Drake" },
+      { "id": "C", "text": "Abel Tasman" },
+      { "id": "D", "text": "David Livingstone" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Captain James Cook's voyages mapped much of the Pacific Ocean, New Zealand, and eastern Australia.",
+      "B": "Drake circumnavigated the globe in the 16th century.",
+      "C": "Tasman explored earlier for the Dutch.",
+      "D": "David Livingstone explored the interior of Africa in the 19th century."
+    },
+    "connection": "Extended the Age of Discovery into the 18th-century Pacific."
+  },
+  {
+    "id": "mwh-ge-036",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Who was the first Portuguese Viceroy in India (1505) who introduced the 'Blue Water Policy' aimed at naval dominance?",
+    "options": [
+      { "id": "A", "text": "Francisco de Almeida" },
+      { "id": "B", "text": "Afonso de Albuquerque" },
+      { "id": "C", "text": "Nino da Cunha" },
+      { "id": "D", "text": "Vasco da Gama" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Almeida focused on controlling sea lanes with strong naval power rather than building large territorial empires inland.",
+      "B": "Albuquerque pursued territorial control, capturing Goa in 1510.",
+      "C": "Nino da Cunha moved the Portuguese capital from Cochin to Goa in 1530.",
+      "D": "Vasco da Gama discovered the sea route in 1498."
+    },
+    "connection": "Frequently tested in both World History and Modern Indian History."
+  },
+  {
+    "id": "mwh-ge-037",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Which Portuguese governor captured Goa from the Sultan of Bijapur in 1510 and is considered the real founder of Portuguese power in India?",
+    "options": [
+      { "id": "A", "text": "Afonso de Albuquerque" },
+      { "id": "B", "text": "Francisco de Almeida" },
+      { "id": "C", "text": "Pedro Álvares Cabral" },
+      { "id": "D", "text": "Martim Afonso de Sousa" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Albuquerque captured Goa (1510), Malacca (1511), and Hormuz (1515), securing key chokepoints of Indian Ocean trade.",
+      "B": "Almeida was the first Viceroy (1505–1509).",
+      "C": "Cabral commanded the second Portuguese expedition in 1500.",
+      "D": "De Sousa served as governor much later (1542–1545)."
+    },
+    "connection": "Cornerstone question linking Portuguese maritime exploration to Indian colonial history."
+  },
+  {
+    "id": "mwh-ge-038",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "What was the 'Cartaz System' introduced by the Portuguese in the Indian Ocean in the 16th century?",
+    "options": [
+      { "id": "A", "text": "A mandatory naval trade license/pass that Asian ships had to buy from the Portuguese" },
+      { "id": "B", "text": "A land revenue assessment system in Goa" },
+      { "id": "C", "text": "A tax on spice farming in Portugal" },
+      { "id": "D", "text": "A treaty dividing the Indian Ocean with the Mughals" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Ships sailing without a Portuguese 'cartaz' risked confiscation or attack, enforcing their maritime monopoly.",
+      "B": "It was a maritime pass, not a land tax.",
+      "C": "It applied to Asian shipping in the Indian Ocean.",
+      "D": "It was unilaterally enforced by the Portuguese navy."
+    },
+    "connection": "Shows how European explorations immediately reshaped Indian Ocean trade."
+  },
+  {
+    "id": "mwh-ge-039",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "In which year was the English East India Company granted its royal charter by Queen Elizabeth I to trade with the East?",
+    "options": [
+      { "id": "A", "text": "1600" },
+      { "id": "B", "text": "1602" },
+      { "id": "C", "text": "1664" },
+      { "id": "D", "text": "1498" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. On 31 December 1600, Queen Elizabeth I chartered the East India Company to compete with Portuguese and Dutch spice traders.",
+      "B": "1602 was the founding year of the Dutch East India Company (VOC).",
+      "C": "1664 was the founding year of the French East India Company.",
+      "D": "1498 was Vasco da Gama's arrival in Calicut."
+    },
+    "connection": "Direct institutional result of the Age of Discovery and Mercantilism."
+  },
+  {
+    "id": "mwh-ge-040",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "In which year was the Dutch East India Company (VOC) established?",
+    "options": [
+      { "id": "A", "text": "1602" },
+      { "id": "B", "text": "1600" },
+      { "id": "C", "text": "1616" },
+      { "id": "D", "text": "1664" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Dutch East India Company (VOC) was formed in 1602 and became the world's first major joint-stock multinational corporation.",
+      "B": "1600 was the English East India Company.",
+      "C": "1616 was the Danish East India Company.",
+      "D": "1664 was the French East India Company."
+    },
+    "connection": "Classic chronology question for European trading companies."
+  },
+  {
+    "id": "mwh-ge-041",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What major economic shift occurred in Europe as oceanic trade replaced Mediterranean trade after 1500?",
+    "options": [
+      { "id": "A", "text": "The Commercial Revolution" },
+      { "id": "B", "text": "The Industrial Revolution" },
+      { "id": "C", "text": "The Bolshevik Revolution" },
+      { "id": "D", "text": "The Glorious Revolution" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The expansion of overseas trade brought joint-stock companies, modern banking, insurance, and global markets—known as the Commercial Revolution.",
+      "B": "The Industrial Revolution began in the mid-18th century.",
+      "C": "The Bolshevik Revolution occurred in Russia in 1917.",
+      "D": "The Glorious Revolution took place in England in 1688."
+    },
+    "connection": "Major long-term economic impact of geographical explorations."
+  },
+  {
+    "id": "mwh-ge-042",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which European phenomenon of the 16th century was caused largely by the massive influx of gold and silver bullion from Spanish colonies in the Americas?",
+    "options": [
+      { "id": "A", "text": "The Price Revolution (sharp inflation across Europe)" },
+      { "id": "B", "text": "The Great Depression" },
+      { "id": "C", "text": "The Black Death" },
+      { "id": "D", "text": "The Hundred Years' War" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The flood of American silver increased the money supply faster than goods, driving steady inflation across Europe.",
+      "B": "The Great Depression occurred in 1929.",
+      "C": "The Black Death struck Europe in the 14th century (1347–1351).",
+      "D": "The Hundred Years' War took place from 1337 to 1453."
+    },
+    "connection": "High-yield analytical question for JKPSC Assistant Professor History."
+  },
+  {
+    "id": "mwh-ge-043",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "In the Triangular Trade across the Atlantic, what was the brutal ocean voyage carrying enslaved Africans to the Americas called?",
+    "options": [
+      { "id": "A", "text": "The Middle Passage" },
+      { "id": "B", "text": "The Spice Route" },
+      { "id": "C", "text": "The Silk Road" },
+      { "id": "D", "text": "The Northwest Passage" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Middle Passage was the second leg of the triangular trade route, marked by overcrowding and extremely high mortality.",
+      "B": "The Spice Route connected Europe to Asia.",
+      "C": "The Silk Road was the overland Eurasian trade network.",
+      "D": "The Northwest Passage was a sought-after sea route north of America."
+    },
+    "connection": "Important term linked to the demographic impact of explorations."
+  },
+  {
+    "id": "mwh-ge-044",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which disease introduced from the Old World devastated Indigenous populations of the Americas after 1492?",
+    "options": [
+      { "id": "A", "text": "Smallpox" },
+      { "id": "B", "text": "Scurvy" },
+      { "id": "C", "text": "Beri-beri" },
+      { "id": "D", "text": "Rickets" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Indigenous Americans lacked immunity to Old World diseases like smallpox, measles, and influenza, leading to massive population collapse.",
+      "B": "Scurvy is caused by vitamin C deficiency among sailors.",
+      "C": "Beri-beri is caused by vitamin B1 deficiency.",
+      "D": "Rickets is caused by vitamin D deficiency."
+    },
+    "connection": "A major biological consequence of the Columbian Exchange."
+  },
+  {
+    "id": "mwh-ge-045",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which staple crop from the Americas helped trigger rapid population growth in Europe (especially Ireland) during the 17th–18th centuries?",
+    "options": [
+      { "id": "A", "text": "Potato" },
+      { "id": "B", "text": "Barley" },
+      { "id": "C", "text": "Oats" },
+      { "id": "D", "text": "Rye" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. High-calorie, easy-to-grow potatoes from the Andes became a dietary staple across much of Europe.",
+      "B": "Barley was native to the Old World.",
+      "C": "Oats were native to the Old World.",
+      "D": "Rye was native to the Old World."
+    },
+    "connection": "Classic positive impact example of the Columbian Exchange."
+  },
+  {
+    "id": "mwh-ge-046",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which major Old World livestock animal transformed transportation, hunting, and warfare for Indigenous peoples in the Americas?",
+    "options": [
+      { "id": "A", "text": "Horse" },
+      { "id": "B", "text": "Llama" },
+      { "id": "C", "text": "Alpaca" },
+      { "id": "D", "text": "Turkey" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Horses were reintroduced to the Americas by Spanish explorers and rapidly adopted by Plains societies.",
+      "B": "Llamas were native to South America.",
+      "C": "Alpacas were native to South America.",
+      "D": "Turkeys were native to North America."
+    },
+    "connection": "Reverse flow example in the Columbian Exchange."
+  },
+  {
+    "id": "mwh-ge-047",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which port city became the dominant financial and commercial center of Europe in the 17th century following the decline of Venice and Antwerp?",
+    "options": [
+      { "id": "A", "text": "Amsterdam" },
+      { "id": "B", "text": "Florence" },
+      { "id": "C", "text": "Genoa" },
+      { "id": "D", "text": "Istanbul" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Driven by the VOC and the Bank of Amsterdam, Amsterdam became Europe's leading commercial and financial hub.",
+      "B": "Florence peaked during the earlier Italian Renaissance.",
+      "C": "Genoa declined relative to Atlantic ports.",
+      "D": "Istanbul remained a major imperial capital under the Ottomans, not Europe's Atlantic finance center."
+    },
+    "connection": "Illustrates the geographic shift of European wealth from the Mediterranean to the Atlantic."
+  },
+  {
+    "id": "mwh-ge-048",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who created the famous cylindrical world map projection (1569) that became essential for ocean navigation because lines of constant compass bearing appeared straight?",
+    "options": [
+      { "id": "A", "text": "Gerardus Mercator" },
+      { "id": "B", "text": "Ptolemy" },
+      { "id": "C", "text": "Eratosthenes" },
+      { "id": "D", "text": "Al-Idrisi" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Flemish cartographer Gerardus Mercator's projection transformed maritime charting for sailors.",
+      "B": "Ptolemy was an ancient Greco-Roman geographer.",
+      "C": "Eratosthenes was an ancient Greek mathematician who calculated Earth's circumference.",
+      "D": "Al-Idrisi was a 12th-century Arab cartographer."
+    },
+    "connection": "Key cartographic breakthrough of the Age of Discovery."
+  },
+  {
+    "id": "mwh-ge-049",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which European nation established the first permanent European colonies in Brazil and Macau?",
+    "options": [
+      { "id": "A", "text": "Portugal" },
+      { "id": "B", "text": "Spain" },
+      { "id": "C", "text": "England" },
+      { "id": "D", "text": "France" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Portugal built a global coastal empire stretching from Brazil to Africa, Goa, Malacca, and Macau (China).",
+      "B": "Spain focused primarily on the Americas and the Philippines.",
+      "C": "England colonized North America and later India.",
+      "D": "France colonized parts of Canada, the Caribbean, and India."
+    },
+    "connection": "Highlights the global reach of early Portuguese maritime exploration."
+  },
+  {
+    "id": "mwh-ge-050",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What was the name of the famous Spanish fleet defeated by the English Navy in 1588, signaling the decline of Spain's maritime dominance?",
+    "options": [
+      { "id": "A", "text": "The Spanish Armada" },
+      { "id": "B", "text": "The Grand Fleet" },
+      { "id": "C", "text": "The Imperial Fleet" },
+      { "id": "D", "text": "The Golden Flotilla" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The defeat of the Spanish Armada in 1588 opened the oceans to greater English and Dutch colonial expansion.",
+      "B": "The Grand Fleet refers to Britain's World War I navy.",
+      "C": "Incorrect term.",
+      "D": "Incorrect term."
+    },
+    "connection": "Turning point in the balance of European naval power."
+  },
+  {
+    "id": "mwh-ge-051",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "What was the 'Encomienda System' introduced by Spain in its American colonies?",
+    "options": [
+      { "id": "A", "text": "A grant giving Spanish colonists the right to extract labour and tribute from Indigenous communities in exchange for protection and Christianization" },
+      { "id": "B", "text": "A free-trade agreement with England" },
+      { "id": "C", "text": "A university system for Indigenous scholars" },
+      { "id": "D", "text": "A maritime insurance scheme" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. In practice, the encomienda system resulted in severe exploitation and forced labour across Spanish America.",
+      "B": "Spain maintained strict colonial trade monopolies.",
+      "C": "Incorrect description.",
+      "D": "Incorrect description."
+    },
+    "connection": "Core colonial administration policy of Spain after 1492."
+  },
+  {
+    "id": "mwh-ge-052",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which European country colonized the Philippines in the 16th century, naming the islands after King Philip II?",
+    "options": [
+      { "id": "A", "text": "Spain" },
+      { "id": "B", "text": "Portugal" },
+      { "id": "C", "text": "Netherlands" },
+      { "id": "D", "text": "Britain" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Following Magellan's 1521 landing, Spain formally colonized the Philippines in 1565 and linked it to Mexico via the Manila Galleon trade.",
+      "B": "Portugal focused on Indonesia (Moluccas) and Macau.",
+      "C": "The Dutch colonized Indonesia (Dutch East Indies).",
+      "D": "Britain did not colonize the Philippines."
+    },
+    "connection": "Completed Spain's trans-Pacific silver-for-silk trade link with China."
+  },
+  {
+    "id": "mwh-ge-053",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "What was the 'Manila Galleon' trade (1565–1815)?",
+    "options": [
+      { "id": "A", "text": "An annual Spanish shipping route carrying American silver from Acapulco to Manila in exchange for Asian silk, porcelain, and spices" },
+      { "id": "B", "text": "A Portuguese spice route from Goa to Lisbon" },
+      { "id": "C", "text": "A Dutch tea route from Java to Amsterdam" },
+      { "id": "D", "text": "An English slave-trading route across the Atlantic" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Manila Galleons created the first regular trans-Pacific trade bridge connecting the Americas and Asia.",
+      "B": "Goa to Lisbon was the Portuguese Carreira da Índia.",
+      "C": "Incorrect description.",
+      "D": "Incorrect description."
+    },
+    "connection": "High-yield global trade question for JKPSC Assistant Professor History."
+  },
+  {
+    "id": "mwh-ge-054",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which social class rose sharply in wealth and political influence in Europe as a direct result of the Age of Discovery and overseas trade?",
+    "options": [
+      { "id": "A", "text": "The Merchant Middle Class (Bourgeoisie)" },
+      { "id": "B", "text": "Feudal Serfs" },
+      { "id": "C", "text": "Monastic Orders" },
+      { "id": "D", "text": "Nomadic Pastoralists" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Bankers, merchants, and shipowners prospered through global commerce, accelerating the decline of feudalism.",
+      "B": "Feudal serfs remained at the bottom of the agrarian hierarchy.",
+      "C": "Monastic orders lost wealth during the Reformation in northern Europe.",
+      "D": "Incorrect option."
+    },
+    "connection": "Links the Age of Discovery to the rise of capitalism in Europe."
+  },
+  {
+    "id": "mwh-ge-055",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which medieval institution was weakened across Western Europe due to the rise of global commerce, monetized economies, and strong nation-states?",
+    "options": [
+      { "id": "A", "text": "Feudalism" },
+      { "id": "B", "text": "Mercantilism" },
+      { "id": "C", "text": "Joint-stock banking" },
+      { "id": "D", "text": "Cartography" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Overseas trade shifted wealth from landowning feudal lords to monarchs and commercial cities.",
+      "B": "Mercantilism grew stronger after 1500.",
+      "C": "Banking expanded rapidly.",
+      "D": "Cartography advanced significantly."
+    },
+    "connection": "Standard social-economic impact question."
+  },
+  {
+    "id": "mwh-ge-056",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which Portuguese explorer gave his name to the strait connecting the Atlantic and Pacific Oceans at the southern tip of South America?",
+    "options": [
+      { "id": "A", "text": "Ferdinand Magellan" },
+      { "id": "B", "text": "Bartolomeu Dias" },
+      { "id": "C", "text": "Vasco da Gama" },
+      { "id": "D", "text": "Pedro Álvares Cabral" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Magellan navigated the Strait of Magellan in 1520 to enter the Pacific Ocean.",
+      "B": "Dias rounded the Cape of Good Hope.",
+      "C": "Vasco da Gama sailed to India.",
+      "D": "Cabral reached Brazil."
+    },
+    "connection": "Key geographical landmark from the Age of Discovery."
+  },
+  {
+    "id": "mwh-ge-057",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which spice-rich islands in modern-day Indonesia were the primary goal of early European sea voyages to the East?",
+    "options": [
+      { "id": "A", "text": "The Moluccas (Spice Islands)" },
+      { "id": "B", "text": "The British Isles" },
+      { "id": "C", "text": "The Hawaiian Islands" },
+      { "id": "D", "text": "The Canary Islands" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Moluccas were famous for cloves, nutmeg, and mace—among the most valuable commodities in 16th-century Europe.",
+      "B": "Incorrect region.",
+      "C": "Hawaii was not a spice center.",
+      "D": "The Canary Islands were an Atlantic stopping point."
+    },
+    "connection": "Explains why both Spain and Portugal competed fiercely in Southeast Asia."
+  },
+  {
+    "id": "mwh-ge-058",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Why were Asian spices such as black pepper, cloves, and cinnamon in such high demand in medieval and early modern Europe?",
+    "options": [
+      { "id": "A", "text": "To preserve and flavor meat during winter before the invention of refrigeration" },
+      { "id": "B", "text": "To fuel steam engines" },
+      { "id": "C", "text": "To manufacture steel" },
+      { "id": "D", "text": "To build ships" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Spices were essential for preserving food, masking spoilage, flavoring meals, and preparing medicines.",
+      "B": "Steam engines came centuries later.",
+      "C": "Spices are not used in metallurgy.",
+      "D": "Incorrect option."
+    },
+    "connection": "Simple, high-scoring cause question."
+  },
+  {
+    "id": "mwh-ge-059",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which European nation introduced the printing press to India (at Goa in 1556) as an early cultural byproduct of maritime contact?",
+    "options": [
+      { "id": "A", "text": "Portugal" },
+      { "id": "B", "text": "Britain" },
+      { "id": "C", "text": "France" },
+      { "id": "D", "text": "Netherlands" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Jesuit missionaries arrived in Goa with a printing press in 1556, producing India's earliest printed religious texts.",
+      "B": "The British introduced printing much later.",
+      "C": "Incorrect option.",
+      "D": "Incorrect option."
+    },
+    "connection": "Direct cultural impact of European geographical explorations on India."
+  },
+  {
+    "id": "mwh-ge-060",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which crop did the Portuguese introduce to India that eventually became a major commercial cash crop and export?",
+    "options": [
+      { "id": "A", "text": "Tobacco (alongside potato, tomato, and cashew)" },
+      { "id": "B", "text": "Rice" },
+      { "id": "C", "text": "Cotton" },
+      { "id": "D", "text": "Sugarcane" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Tobacco spread rapidly across Mughal India during the 17th century after being brought by the Portuguese from the Americas.",
+      "B": "Rice is ancient and native to Asia.",
+      "C": "Cotton has been cultivated in India for millennia.",
+      "D": "Sugarcane was native to South and Southeast Asia."
+    },
+    "connection": "Links the Columbian Exchange directly to Mughal Indian economic history."
+  },
+  {
+    "id": "mwh-ge-061",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "What major impact did geographical explorations have on the Catholic Church and European religious geography?",
+    "options": [
+      { "id": "A", "text": "Rapid spread of Christianity to the Americas, parts of Africa, and Asia via missionary orders like the Jesuits" },
+      { "id": "B", "text": "Complete disappearance of Christianity from Spain" },
+      { "id": "C", "text": "Abolition of the papacy in 1500" },
+      { "id": "D", "text": "End of all European religious rivalries" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Missionaries accompanied explorers to establish churches, schools, and missions across the newly reached territories.",
+      "B": "Spain remained strongly Catholic.",
+      "C": "The papacy remained influential.",
+      "D": "Religious rivalries intensified during the Reformation."
+    },
+    "connection": "Represents the 'God' aspect of the Three Gs."
+  },
+  {
+    "id": "mwh-ge-062",
+    "unit": "Geographical Explorations: Causes and Impact",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "In summary, how did the Age of Geographical Explorations fundamentally transform world history after 1500?",
+    "options": [
+      { "id": "A", "text": "It connected the Eastern and Western Hemispheres into a single global network of trade, migration, and colonization" },
+      { "id": "B", "text": "It isolated Europe from Asia and Africa for three centuries" },
+      { "id": "C", "text": "It halted maritime shipbuilding worldwide" },
+      { "id": "D", "text": "It ended long-distance trade altogether" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. For the first time in human history, sustained global exchange linked every inhabited continent, laying the foundation for the modern world economy.",
+      "B": "It expanded global connections rather than isolating Europe.",
+      "C": "Shipbuilding advanced rapidly.",
+      "D": "Long-distance trade expanded massively."
+    },
+    "connection": "Comprehensive synthesis of why Geographical Explorations open the Modern World History syllabus."
+  }
+]
+
+

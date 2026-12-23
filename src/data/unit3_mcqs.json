@@ -1,0 +1,254 @@
+[
+  {
+    "id": "mwh-u3-001",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "In which country did the Industrial Revolution first begin in the mid-18th century?",
+    "options": [
+      { "id": "A", "text": "France" },
+      { "id": "B", "text": "Germany" },
+      { "id": "C", "text": "Great Britain" },
+      { "id": "D", "text": "United States" }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "France industrialized later, mainly in the 19th century after the Napoleonic Wars.",
+      "B": "Germany industrialized rapidly only after its unification in 1871.",
+      "C": "Correct. Great Britain had abundant coal and iron deposits, capital from trade, stable political institutions, and a strong naval/colonial market.",
+      "D": "The United States industrialized rapidly in the 19th century, especially after the Civil War."
+    },
+    "connection": "One of the most frequently asked baseline questions in JKSSB and state-level exams."
+  },
+  {
+    "id": "mwh-u3-002",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which industry was the very first to be mechanized during the Industrial Revolution in Britain?",
+    "options": [
+      { "id": "A", "text": "Iron and Steel" },
+      { "id": "B", "text": "Cotton Textile" },
+      { "id": "C", "text": "Shipbuilding" },
+      { "id": "D", "text": "Automobile" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Iron and steel expanded massively alongside textiles and railways, especially during the later phase.",
+      "B": "Correct. The cotton textile industry led the first wave of mechanization with inventions like the Spinning Jenny, Water Frame, and Power Loom.",
+      "C": "Shipbuilding modernized later with iron hulls and steam engines.",
+      "D": "The automobile industry belonged to the Second Industrial Revolution in the late 19th century."
+    },
+    "connection": "Directly linked to the decline of India's handloom cotton textile exports in the 19th century."
+  },
+  {
+    "id": "mwh-u3-003",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Who is credited with inventing the improved Steam Engine (1769), which became the driving force of the Industrial Revolution?",
+    "options": [
+      { "id": "A", "text": "James Watt" },
+      { "id": "B", "text": "Richard Arkwright" },
+      { "id": "C", "text": "James Hargreaves" },
+      { "id": "D", "text": "Samuel Crompton" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. James Watt greatly improved Thomas Newcomen's earlier engine by adding a separate condenser, making it practical for factories, mines, and transport.",
+      "B": "Richard Arkwright invented the Water Frame (1769) and is often called the father of the modern factory system.",
+      "C": "James Hargreaves invented the Spinning Jenny (1764).",
+      "D": "Samuel Crompton invented the Spinning Mule (1779)."
+    },
+    "connection": "A staple match-the-following inventor question in Indian competitive exams."
+  },
+  {
+    "id": "mwh-u3-004",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who invented the 'Spinning Jenny' in 1764, allowing a single worker to spin multiple spools of thread at once?",
+    "options": [
+      { "id": "A", "text": "John Kay" },
+      { "id": "B", "text": "James Hargreaves" },
+      { "id": "C", "text": "Edmund Cartwright" },
+      { "id": "D", "text": "Eli Whitney" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "John Kay invented the Flying Shuttle (1733), which sped up weaving.",
+      "B": "Correct. James Hargreaves' Spinning Jenny dramatically increased yarn production to keep pace with faster weaving.",
+      "C": "Edmund Cartwright invented the Power Loom (1785).",
+      "D": "Eli Whitney invented the Cotton Gin (1793) in the United States."
+    },
+    "connection": "Classic textile invention sequence: Flying Shuttle → Spinning Jenny → Water Frame → Power Loom."
+  },
+  {
+    "id": "mwh-u3-005",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who is known as the 'Father of Railways' for developing the first successful steam locomotive 'Rocket'?",
+    "options": [
+      { "id": "A", "text": "George Stephenson" },
+      { "id": "B", "text": "Robert Fulton" },
+      { "id": "C", "text": "Alexander Graham Bell" },
+      { "id": "D", "text": "Thomas Alva Edison" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. George Stephenson built the 'Rocket' and helped open the Liverpool and Manchester Railway (1830), transforming land transport.",
+      "B": "Robert Fulton developed the first commercially successful steamboat in the United States.",
+      "C": "Alexander Graham Bell patented the telephone (1876).",
+      "D": "Thomas Alva Edison developed the practical electric light bulb and phonograph."
+    },
+    "connection": "Railways later reached India in 1853 during Lord Dalhousie's tenure (Bombay to Thane)."
+  },
+  {
+    "id": "mwh-u3-006",
+    "unit": "Industrial Revolution",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who coined and popularized the term 'Industrial Revolution' in English in the late 19th century?",
+    "options": [
+      { "id": "A", "text": "Arnold Toynbee" },
+      { "id": "B", "text": "Adam Smith" },
+      { "id": "C", "text": "David Ricardo" },
+      { "id": "D", "text": "Thomas Malthus" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Historian Arnold Toynbee popularized the term in his lectures on the Industrial Revolution in England (published 1884).",
+      "B": "Adam Smith wrote 'The Wealth of Nations' (1776) advocating laissez-faire economics.",
+      "C": "David Ricardo formulated the theory of comparative advantage.",
+      "D": "Thomas Malthus wrote 'An Essay on the Principle of Population' (1798)."
+    },
+    "connection": "Frequently asked one-liner in JKPSC and university-level history exams."
+  },
+  {
+    "id": "mwh-u3-007",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Which Scottish economist authored 'The Wealth of Nations' (1776) and advocated the laissez-faire (free market) policy?",
+    "options": [
+      { "id": "A", "text": "Karl Marx" },
+      { "id": "B", "text": "Adam Smith" },
+      { "id": "C", "text": "John Maynard Keynes" },
+      { "id": "D", "text": "Friedrich Engels" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Karl Marx criticized industrial capitalism in 'Das Kapital' (1867).",
+      "B": "Correct. Adam Smith argued that minimal government interference and free trade ('invisible hand') would drive economic growth.",
+      "C": "John Maynard Keynes advocated government intervention during economic depressions in the 20th century.",
+      "D": "Friedrich Engels co-authored 'The Communist Manifesto' (1848) with Marx."
+    },
+    "connection": "Core ideological background of industrial capitalism."
+  },
+  {
+    "id": "mwh-u3-008",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "The 'Bessemer Process' (1856) was a major breakthrough in the Industrial Revolution because it enabled the cheap mass production of:",
+    "options": [
+      { "id": "A", "text": "Cotton yarn" },
+      { "id": "B", "text": "Steel" },
+      { "id": "C", "text": "Rubber" },
+      { "id": "D", "text": "Paper" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Cotton yarn was mechanized by spinning machines like the Jenny and Water Frame.",
+      "B": "Correct. Henry Bessemer's process blew air through molten pig iron to remove impurities, enabling large-scale steel production for railways, ships, and skyscrapers.",
+      "C": "Vulcanization of rubber was developed by Charles Goodyear (1839).",
+      "D": "Paper manufacturing was mechanized earlier by the Fourdrinier machine."
+    },
+    "connection": "Key milestone bridging the First and Second Industrial Revolutions."
+  },
+  {
+    "id": "mwh-u3-009",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who were the 'Luddites' during the early Industrial Revolution in Britain (1811–1816)?",
+    "options": [
+      { "id": "A", "text": "Wealthy factory owners who funded steam engines" },
+      { "id": "B", "text": "Textile workers who smashed new machines protesting job losses and low wages" },
+      { "id": "C", "text": "Members of the British Parliament supporting free trade" },
+      { "id": "D", "text": "Colonial merchants trading with India" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Factory owners introduced the machines rather than destroying them.",
+      "B": "Correct. Named after the mythical Ned Ludd, these skilled artisans protested mechanization that threatened their livelihoods.",
+      "C": "Free-trade advocates were known as Manchester liberals, not Luddites.",
+      "D": "Colonial merchants benefited from cheaper British manufactured exports."
+    },
+    "connection": "Highlights the social disruption and working-class resistance caused by rapid mechanization."
+  },
+  {
+    "id": "mwh-u3-010",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "What was the most direct economic impact of Britain's Industrial Revolution on India during the 19th century?",
+    "options": [
+      { "id": "A", "text": "India became the world's largest exporter of finished steel" },
+      { "id": "B", "text": "Deindustrialization: India turned from an exporter of finished textiles into a supplier of raw materials and market for British goods" },
+      { "id": "C", "text": "Complete abolition of land revenue taxes in India" },
+      { "id": "D", "text": "Rapid growth of Indian handloom weavers" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "India's modern steel industry (like TISCO) started much later in 1907.",
+      "B": "Correct. Cheap machine-made British textiles flooded India under free-trade colonial policies, devastating traditional handloom industries.",
+      "C": "Land revenue demands remained heavy under British colonial systems.",
+      "D": "Traditional handloom weavers faced severe decline and unemployment."
+    },
+    "connection": "Directly tested in both Modern World History and Modern Indian History sections of JKPSC/UPSC."
+  },
+  {
+    "id": "mwh-u3-011",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "In which year and between which two stations did India's first passenger railway line run, reflecting the global spread of Industrial Revolution technology?",
+    "options": [
+      { "id": "A", "text": "1853 — Bombay to Thane" },
+      { "id": "B", "text": "1854 — Howrah to Hooghly" },
+      { "id": "C", "text": "1857 — Calcutta to Delhi" },
+      { "id": "D", "text": "1869 — Madras to Bombay" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. On 16 April 1853, the first passenger train ran 34 km from Bori Bunder (Bombay) to Thane during the Governor-Generalship of Lord Dalhousie.",
+      "B": "The Howrah–Hooghly line opened in eastern India in 1854, a year after Bombay–Thane.",
+      "C": "The Calcutta–Delhi connection was not completed by 1857.",
+      "D": "1869 is the year the Suez Canal opened, not the first Indian railway."
+    },
+    "connection": "Essential factual question connecting the British Industrial Revolution directly to colonial India."
+  },
+  {
+    "id": "mwh-u3-012",
+    "unit": "Industrial Revolution",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which Indian nationalist famously exposed the 'Drain of Wealth' from India to Britain in his book 'Poverty and Un-British Rule in India' (1901)?",
+    "options": [
+      { "id": "A", "text": "Dadabhai Naoroji" },
+      { "id": "B", "text": "Bal Gangadhar Tilak" },
+      { "id": "C", "text": "Subhas Chandra Bose" },
+      { "id": "D", "text": "Lala Lajpat Rai" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Known as the 'Grand Old Man of India,' Dadabhai Naoroji systematically explained how colonial trade and revenue policies drained Indian wealth to fuel Britain's economy.",
+      "B": "Tilak led the Extremist wing of Congress and wrote 'Gita Rahasya'.",
+      "C": "Subhas Chandra Bose led the INA and Forward Bloc decades later.",
+      "D": "Lala Lajpat Rai wrote 'Unhappy India', but Naoroji pioneered the Drain Theory."
+    },
+    "connection": "Links Britain's industrial prosperity directly to the economic critique of British colonialism in India."
+  }
+]

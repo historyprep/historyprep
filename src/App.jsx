@@ -173,9 +173,8 @@ const modernWorldUnits = [
 ];
 
 const sampleQuestions = [
-  {
-  ...unit1Mcqs,
-
+ ...unit1Mcqs,
+ {
     id: 'q4',
     unitId: 'world-war-1',
     difficulty: 'medium',

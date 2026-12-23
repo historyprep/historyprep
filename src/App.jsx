@@ -191,7 +191,6 @@ const sampleQuestions = [
  ...unit1Mcqs,
  {
     id: '  ...unit1Mcqs,
-  ...unit2Mcqs,
 ',
     unitId: 'world-war-1',
     difficulty: 'medium',

@@ -190,7 +190,7 @@ const modernWorldUnits = [
 const sampleQuestions = [
  ...unit1Mcqs,
  {
-    id: '  ...unit1Mcqs,
+    id:   ...unit1Mcqs,
 
     unitId: 'world-war-1',
     difficulty: 'medium',

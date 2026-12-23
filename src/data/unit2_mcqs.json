@@ -250,5 +250,258 @@
       "D": "Karl Polanyi wrote 'The Great Transformation' (1944) analyzing the collapse of 19th-century market civilization."
     },
     "connection": "Frequently tested link between post-1919 economic history and the interwar Great Depression."
+  }  {
+    "id": "mwh-u2-013",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "What was the exact duration (start and end dates) of the First World War?",
+    "options": [
+      { "id": "A", "text": "28 July 1914 to 11 November 1918" },
+      { "id": "B", "text": "1 September 1914 to 28 June 1919" },
+      { "id": "C", "text": "4 August 1914 to 15 August 1918" },
+      { "id": "D", "text": "28 June 1914 to 10 January 1920" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. World War I began on 28 July 1914 when Austria-Hungary declared war on Serbia and ended with the Armistice on 11 November 1918.",
+      "B": "1 September is associated with the start of WWII (1939), and 28 June 1919 is when the Treaty of Versailles was signed.",
+      "C": "Britain entered the war on 4 August 1914, and 15 August is not the armistice date.",
+      "D": "28 June 1914 was the assassination of Archduke Franz Ferdinand, and 10 January 1920 was when the League of Nations officially came into force."
+    },
+    "connection": "One of the most frequently asked direct-date questions in JKSSB and state-level exams."
+  },
+  {
+    "id": "mwh-u2-014",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which group of countries were collectively known as the 'Central Powers' during World War I?",
+    "options": [
+      { "id": "A", "text": "Britain, France, Russia, and Japan" },
+      { "id": "B", "text": "Germany, Austria-Hungary, Ottoman Empire, and Bulgaria" },
+      { "id": "C", "text": "Germany, Italy, Spain, and Switzerland" },
+      { "id": "D", "text": "United States, Britain, France, and Italy" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Britain, France, Russia, and Japan were part of the Allied Powers (Entente).",
+      "B": "Correct. These four states fought together as the Central Powers against the Allies during 1914–1918.",
+      "C": "Spain and Switzerland remained neutral, and Italy joined the Allies in 1915.",
+      "D": "These were the 'Big Four' Allied Powers at the Paris Peace Conference of 1919."
+    },
+    "connection": "Basic alignment question often paired with identifying the Allied Powers."
+  },
+  {
+    "id": "mwh-u2-015",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Who was the President of the United States who put forward the famous 'Fourteen Points' peace program in January 1918?",
+    "options": [
+      { "id": "A", "text": "Franklin D. Roosevelt" },
+      { "id": "B", "text": "Theodore Roosevelt" },
+      { "id": "C", "text": "Woodrow Wilson" },
+      { "id": "D", "text": "Harry S. Truman" }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Franklin D. Roosevelt was U.S. President during the Great Depression and World War II.",
+      "B": "Theodore Roosevelt was President earlier (1901–1909).",
+      "C": "Correct. Woodrow Wilson proposed the Fourteen Points advocating open diplomacy, self-determination, freedom of the seas, and the creation of the League of Nations.",
+      "D": "Harry S. Truman was U.S. President at the end of World War II (1945)."
+    },
+    "connection": "Directly linked to the ideological framework behind the Paris Peace Conference (1919) and the League of Nations."
+  },
+  {
+    "id": "mwh-u2-016",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Where was the headquarters of the League of Nations, established after World War I in 1920, located?",
+    "options": [
+      { "id": "A", "text": "New York, USA" },
+      { "id": "B", "text": "Geneva, Switzerland" },
+      { "id": "C", "text": "Paris, France" },
+      { "id": "D", "text": "The Hague, Netherlands" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "New York is the headquarters of the United Nations (founded in 1945), not the League of Nations.",
+      "B": "Correct. Neutral Switzerland's city of Geneva served as the headquarters of the League of Nations.",
+      "C": "Paris hosted the 1919 Peace Conference, not the permanent headquarters of the League.",
+      "D": "The Hague houses the International Court of Justice (formerly the Permanent Court of International Justice)."
+    },
+    "connection": "High-frequency static GK and World History question across JKPSC and JKSSB exams."
+  },
+  {
+    "id": "mwh-u2-017",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "The Treaty of Versailles (28 June 1919) was signed in which country to formally end the state of war between the Allies and Germany?",
+    "options": [
+      { "id": "A", "text": "Germany" },
+      { "id": "B", "text": "Britain" },
+      { "id": "C", "text": "France" },
+      { "id": "D", "text": "Austria" }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "The treaty was imposed on Germany, but signed in France.",
+      "B": "Britain was one of the signatories, represented by Prime Minister David Lloyd George.",
+      "C": "Correct. It was signed in the Hall of Mirrors at the Palace of Versailles, just outside Paris, France—the same hall where the German Empire had been proclaimed in 1871.",
+      "D": "Austria signed the separate Treaty of Saint-Germain."
+    },
+    "connection": "Also note for exams: India signed the Treaty of Versailles as a founding member of the League of Nations."
+  },
+  {
+    "id": "mwh-u2-018",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Which country dropped out of World War I in 1917–1918 following a major internal revolution?",
+    "options": [
+      { "id": "A", "text": "France" },
+      { "id": "B", "text": "Russia" },
+      { "id": "C", "text": "Italy" },
+      { "id": "D", "text": "Britain" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "France fought through to the end of the war in November 1918.",
+      "B": "Correct. Following the Russian Revolution of 1917, the Bolshevik government led by Lenin withdrew Russia from the war by signing the Treaty of Brest-Litovsk (March 1918).",
+      "C": "Italy stayed on the Allied side until the end of the war.",
+      "D": "Britain remained one of the principal Allied powers throughout the war."
+    },
+    "connection": "Connects World War I directly to the Russian Revolution of 1917."
+  },
+  {
+    "id": "mwh-u2-019",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which Indian national movement was launched during World War I (1916) by Bal Gangadhar Tilak and Annie Besant?",
+    "options": [
+      { "id": "A", "text": "Non-Cooperation Movement" },
+      { "id": "B", "text": "Civil Disobedience Movement" },
+      { "id": "C", "text": "Home Rule League Movement" },
+      { "id": "D", "text": "Quit India Movement" }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "The Non-Cooperation Movement was launched in 1920, after World War I.",
+      "B": "The Civil Disobedience Movement began in 1930 with the Dandi March.",
+      "C": "Correct. Taking advantage of Britain's wartime preoccupation, Tilak (April 1916) and Annie Besant (September 1916) launched the Home Rule Leagues demanding self-government (Swaraj) within the British Empire.",
+      "D": "The Quit India Movement was launched in 1942 during World War II."
+    },
+    "connection": "Essential India–World War I link frequently tested in JKPSC and UPSC Prelims."
+  },
+  {
+    "id": "mwh-u2-020",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "During World War I, which wartime act was passed by the British Indian government in 1915 to curb revolutionary activities such as the Ghadar Movement?",
+    "options": [
+      { "id": "A", "text": "Defence of India Act, 1915" },
+      { "id": "B", "text": "Rowlatt Act, 1919" },
+      { "id": "C", "text": "Vernacular Press Act, 1878" },
+      { "id": "D", "text": "Ilbert Bill, 1883" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Defence of India Act of 1915 granted sweeping emergency powers of preventive detention and trial without jury to suppress wartime dissent and the Ghadar conspiracy.",
+      "B": "The Rowlatt Act (1919) was passed right after the war to extend those emergency powers into peacetime.",
+      "C": "The Vernacular Press Act was passed decades earlier under Lord Lytton.",
+      "D": "The Ilbert Bill (1883) dealt with Indian judges trying European subjects."
+    },
+    "connection": "Directly explains the background to the post-war Rowlatt Act and Jallianwala Bagh massacre (1919)."
+  },
+  {
+    "id": "mwh-u2-021",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "Who was the Viceroy of India when World War I broke out in 1914?",
+    "options": [
+      { "id": "A", "text": "Lord Curzon" },
+      { "id": "B", "text": "Lord Hardinge II" },
+      { "id": "C", "text": "Lord Irwin" },
+      { "id": "D", "text": "Lord Linlithgow" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Lord Curzon was Viceroy from 1899 to 1905 (Partition of Bengal).",
+      "B": "Correct. Lord Hardinge II served as Viceroy from 1910 to 1916, overseeing the Delhi Durbar (1911) and India's entry into World War I (1914), before Lord Chelmsford succeeded him in 1916.",
+      "C": "Lord Irwin was Viceroy from 1926 to 1931 (Gandhi-Irwin Pact).",
+      "D": "Lord Linlithgow was Viceroy during World War II (1936–1943)."
+    },
+    "connection": "Classic JKPSC/JKSSB match-the-Viceroy question."
+  },
+  {
+    "id": "mwh-u2-022",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "UPSC"],
+    "question": "Which major wartime announcement in August 1917 promised the 'gradual development of self-governing institutions' in India to secure Indian cooperation in WWI?",
+    "options": [
+      { "id": "A", "text": "August Offer" },
+      { "id": "B", "text": "Montagu Declaration (August Declaration)" },
+      { "id": "C", "text": "Cripps Mission" },
+      { "id": "D", "text": "Cabinet Mission Plan" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The August Offer was made in August 1940 during World War II by Lord Linlithgow.",
+      "B": "Correct. Edwin Montagu, Secretary of State for India, issued the August Declaration on 20 August 1917, which paved the way for the Montagu-Chelmsford Reforms (Government of India Act, 1919).",
+      "C": "The Cripps Mission came to India in March 1942 during World War II.",
+      "D": "The Cabinet Mission visited India in 1946."
+    },
+    "connection": "Frequently confused with the August Offer of 1940—a favorite exam trap."
+  },
+  {
+    "id": "mwh-u2-023",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Medium",
+    "exams": ["JKPSC", "JKSSB", "UPSC"],
+    "question": "Which Indian nationalist movement in the aftermath of World War I (1919–1924) was launched to protest the harsh treatment of the Ottoman Caliph (Khalifa) by the victorious Allies?",
+    "options": [
+      { "id": "A", "text": "Swadeshi Movement" },
+      { "id": "B", "text": "Khilafat Movement" },
+      { "id": "C", "text": "Bardoli Satyagraha" },
+      { "id": "D", "text": "Moplah Rebellion" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Swadeshi Movement began in 1905 against the Partition of Bengal.",
+      "B": "Correct. Led by the Ali Brothers (Shaukat Ali and Muhammad Ali), the Khilafat Movement protested the dismemberment of the defeated Ottoman Empire and the threat to the Khalifa's spiritual authority.",
+      "C": "The Bardoli Satyagraha (1928) was a peasant tax protest led by Sardar Vallabhbhai Patel in Gujarat.",
+      "D": "The Moplah (Malabar) Rebellion of 1921 was a regional agrarian uprising in Kerala, though influenced by the Khilafat-Non-Cooperation atmosphere."
+    },
+    "connection": "One of the most direct consequences of the World War I peace settlement on Indian politics."
+  },
+  {
+    "id": "mwh-u2-024",
+    "unit": "Unit 2: World War I (1914–1918)",
+    "difficulty": "Low",
+    "exams": ["JKPSC", "JKSSB"],
+    "question": "In memory of the Indian soldiers who laid down their lives in World War I (and the Third Anglo-Afghan War), which iconic monument was built in New Delhi?",
+    "options": [
+      { "id": "A", "text": "Gateway of India" },
+      { "id": "B", "text": "India Gate" },
+      { "id": "C", "text": "Victoria Memorial" },
+      { "id": "D", "text": "Charminar" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Gateway of India in Mumbai commemorates the landing of King George V and Queen Mary in 1911.",
+      "B": "Correct. Designed by Edwin Lutyens, India Gate (All-India War Memorial) honors the ~70,000+ Indian soldiers who died fighting for the British Indian Army in World War I and the Third Anglo-Afghan War.",
+      "C": "The Victoria Memorial in Kolkata was built in memory of Queen Victoria.",
+      "D": "Charminar in Hyderabad was built in 1591 by Muhammad Quli Qutb Shah."
+    },
+    "connection": "An easy, high-scoring factual question linking global WWI memory directly to India."
   }
+]
+
 ]

@@ -1,3 +1,19 @@
+import rreMcqsRaw from './data/renaissance_reformation_enlightenment.json';
+
+const rreMcqs = rreMcqsRaw.map((q) => ({
+  id: q.id,
+  unitId: 'renaissance-reformation-enlightenment',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
+
 import { useState, useEffect } from 'react';
 import './App.css';
 import unit1McqsRaw from './data/unit1_mcqs.json';
@@ -161,6 +177,39 @@ const modernWorldUnits = [
       '1519–1522 — Ferdinand Magellan’s expedition completed the first circumnavigation of the globe.',
     ],
     },
+      {
+    id: 'renaissance-reformation-enlightenment',
+    title: 'Unit 2: Renaissance, Reformation & Enlightenment',
+    description: 'Humanism, Protestant Reformation, Scientific Revolution, and reason.',
+    exams: ['JKPSC', 'JKSSB', 'UPSC'],
+    notes: [
+      {
+        heading: 'The Renaissance (14th–16th Century)',
+        content:
+          'Starting in wealthy Italian city-states like Florence, the Renaissance revived classical Greco-Roman learning and celebrated humanism, individualism, and secular art. Johannes Gutenberg’s movable-type printing press accelerated its spread across Northern Europe.',
+      },
+      {
+        heading: 'Reformation & Counter-Reformation',
+        content:
+          'Martin Luther’s Ninety-Five Theses (1517) protested indulgences and sparked the Protestant Reformation, followed by John Calvin and England’s Henry VIII. The Catholic Church responded through the Council of Trent (1545–1563) and the Jesuits, culminating in the Peace of Westphalia (1648).',
+      },
+      {
+        heading: 'Scientific Revolution & Enlightenment',
+        content:
+          'Copernicus, Galileo, Kepler, and Newton transformed science with heliocentrism and natural laws. Enlightenment thinkers—Locke, Montesquieu, Voltaire, Rousseau, Diderot, and Adam Smith—applied reason to politics, law, economics, and human rights, inspiring the American and French Revolutions.',
+      },
+    ],
+    oneLiners: [
+      '1450s — Johannes Gutenberg invented the movable-type printing press in Germany.',
+      '1513 — Niccolò Machiavelli wrote "The Prince," founding modern political realism.',
+      '1517 — Martin Luther posted the Ninety-Five Theses at Wittenberg.',
+      '1543 — Nicolaus Copernicus published the heliocentric theory.',
+      '1648 — Peace of Westphalia ended the Thirty Years’ War and formalized state sovereignty.',
+      '1687 — Isaac Newton published "Principia Mathematica."',
+      '1748 — Montesquieu published "The Spirit of the Laws" (separation of powers).',
+      '1776 — Adam Smith published "The Wealth of Nations."',
+    ],
+  },
   {
     id: 'french-revolution',
     title: 'Unit 3: The French Revolution (1789–1799)',
@@ -254,7 +303,7 @@ const sampleQuestions = [
   ...unit1Mcqs,
   ...unit2Mcqs,
   ...unit3Mcqs,
-
+   ...rreMcqs,
   {
     id: 'q4',
 

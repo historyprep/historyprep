@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import './App.css';
 import unit1McqsRaw from './data/unit1_mcqs.json';
 import unit2McqsRaw from './data/unit2_mcqs.json';
+import unit3McqsRaw from './data/unit3_mcqs.json';
 
 const unit2Mcqs = unit2McqsRaw.map((q) => ({
   id: q.id,
@@ -20,6 +21,20 @@ const unit2Mcqs = unit2McqsRaw.map((q) => ({
 const unit1Mcqs = unit1McqsRaw.map((q) => ({
   id: q.id,
   unitId: 'french-revolution',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
+
+const unit3Mcqs = unit3McqsRaw.map((q) => ({
+  id: q.id,
+  unitId: 'industrial-revolution',
   difficulty: q.difficulty.toLowerCase(),
   exams: q.exams,
   question: q.question,

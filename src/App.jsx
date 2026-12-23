@@ -3,6 +3,21 @@ import './App.css';
 import unit1McqsRaw from './data/unit1_mcqs.json';
 import unit2McqsRaw from './data/unit2_mcqs.json';
 import unit3McqsRaw from './data/unit3_mcqs.json';
+import geMcqsRaw from './data/geographical_explorations.json';
+
+const geMcqs = geMcqsRaw.map((q) => ({
+  id: q.id,
+  unitId: 'geographical-explorations',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 const unit2Mcqs = unit2McqsRaw.map((q) => ({
   id: q.id,
@@ -218,9 +233,11 @@ const modernWorldUnits = [
 ];
 
 const sampleQuestions = [
+  ...geMcqs,
   ...unit1Mcqs,
   ...unit2Mcqs,
   ...unit3Mcqs,
+
   {
     id: 'q4',
 

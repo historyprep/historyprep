@@ -188,11 +188,13 @@ const modernWorldUnits = [
 ];
 
 const sampleQuestions = [
- ...unit1Mcqs,
- {
-    id:   ...unit1Mcqs,
+  ...unit1Mcqs,
+  ...unit2Mcqs,
+  {
+    id: 'q4',
 
     unitId: 'world-war-1',
+
     difficulty: 'medium',
     exams: ['UGC NET', 'UPSC', 'JKPSC'],
     question:

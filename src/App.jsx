@@ -191,7 +191,7 @@ const sampleQuestions = [
  ...unit1Mcqs,
  {
     id: '  ...unit1Mcqs,
-',
+
     unitId: 'world-war-1',
     difficulty: 'medium',
     exams: ['UGC NET', 'UPSC', 'JKPSC'],

@@ -208,5 +208,257 @@
       "D": "The Committee of Public Safety was an executive committee of the National Convention (1793–1794), not a legislative chamber of the Directory."
     },
     "connection": "Illustrates how the Thermidorian Reaction sought to prevent both royalist restoration and another Jacobin dictatorship before Brumaire (1799)."
+  },
+]  {
+    "id": "mwh-u1-011",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Low",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Who authored the 'Declaration of the Rights of Woman and of the Female Citizen' (1791), challenging the gender exclusions of the 1789 Declaration?",
+    "options": [
+      { "id": "A", "text": "Mary Wollstonecraft" },
+      { "id": "B", "text": "Olympe de Gouges" },
+      { "id": "C", "text": "Charlotte Corday" },
+      { "id": "D", "text": "Madame Roland" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Mary Wollstonecraft wrote 'A Vindication of the Rights of Woman' (1792) in Britain in response to the Revolution and Talleyrand's report on education.",
+      "B": "Correct. Olympe de Gouges (Marie Gouze) published the Declaration in September 1791, demanding equal political, legal, and property rights for women; she was later guillotined in November 1793.",
+      "C": "Charlotte Corday was a Girondin sympathizer who assassinated Jean-Paul Marat in July 1793.",
+      "D": "Madame Roland hosted an influential Girondin salon and was executed during the Terror, but she did not write this declaration."
+    },
+    "connection": "Highlights the gap between universal Enlightenment rights language and the gendered limits of revolutionary citizenship."
+  },
+  {
+    "id": "mwh-u1-012",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Low",
+    "exams": ["UPSC", "JKPSC"],
+    "question": "The Flight to Varennes (June 1791), in which Louis XVI and his family attempted to flee France in disguise, had which immediate political consequence?",
+    "options": [
+      { "id": "A", "text": "It led to the immediate execution of Louis XVI" },
+      { "id": "B", "text": "It shattered public trust in the king and accelerated republican sentiment" },
+      { "id": "C", "text": "It ended the war with Austria and Prussia" },
+      { "id": "D", "text": "It triggered the storming of the Bastille" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Louis XVI was not executed until January 1793, over a year and a half later.",
+      "B": "Correct. Caught at Varennes near the Austrian Netherlands border, the king's attempted escape convinced many citizens he had betrayed the Revolution, fueling radical demands to abolish the monarchy.",
+      "C": "France did not declare war on Austria until April 1792.",
+      "D": "The storming of the Bastille happened nearly two years earlier, on 14 July 1789."
+    },
+    "connection": "Direct turning point toward the Champ de Mars massacre (July 1791) and the radicalization of Parisian politics."
+  },
+  {
+    "id": "mwh-u1-013",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Low",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "Which event on 9 Thermidor Year II (27 July 1794) marked the end of the Reign of Terror?",
+    "options": [
+      { "id": "A", "text": "The arrest and fall of Maximilien Robespierre and his allies" },
+      { "id": "B", "text": "The dissolution of the Directory by Napoleon Bonaparte" },
+      { "id": "C", "text": "The September Massacres in Parisian prisons" },
+      { "id": "D", "text": "The promulgation of the Civil Constitution of the Clergy" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Fearing they would be the next targets of the Terror after Robespierre's vague threats in the Convention, deputies shouted him down, arrested him, and guillotined him the following day.",
+      "B": "Napoleon overthrew the Directory much later during the Coup of 18 Brumaire (9 November 1799).",
+      "C": "The September Massacres occurred in September 1792, during the early war panic before the Terror began.",
+      "D": "The Civil Constitution of the Clergy was passed in July 1790 under the moderate National Constituent Assembly."
+    },
+    "connection": "Initiated the 'Thermidorian Reaction,' which dismantled the Law of 22 Prairial and closed the Jacobin Club."
+  },
+  {
+    "id": "mwh-u1-014",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "During the 'dechristianization' campaign of 1793–1794, what was the main difference between the Cult of Reason and Robespierre's Cult of the Supreme Being?",
+    "options": [
+      { "id": "A", "text": "The Cult of Reason restored Catholicism, while the Cult of the Supreme Being banned all religion" },
+      { "id": "B", "text": "The Cult of Reason was overtly atheistic and led by Hébertists, while the Cult of the Supreme Being was deistic and state-sponsored by Robespierre" },
+      { "id": "C", "text": "The Cult of the Supreme Being was limited to rural Vendée peasants" },
+      { "id": "D", "text": "The Cult of Reason was established under Napoleon's Concordat of 1801" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Neither restored Catholicism; the Concordat of 1801 under Napoleon later reconciled the state with the Catholic Church.",
+      "B": "Correct. Radicals like Jacques Hébert pushed an atheistic Cult of Reason, which Robespierre opposed as politically divisive and morally corrosive; he promoted a Rousseau-inspired deistic Cult of the Supreme Being in June 1794.",
+      "C": "The Vendée was a stronghold of traditional Catholic royalist resistance against the Revolution.",
+      "D": "Napoleon's Concordat of 1801 recognized Catholicism as the 'religion of the majority of the French,' ending revolutionary dechristianization."
+    },
+    "connection": "Shows how the French Revolution attempted to replace traditional religious calendars, symbols, and civic rituals with revolutionary virtue."
+  },
+  {
+    "id": "mwh-u1-015",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "JKPSC"],
+    "question": "What was the primary aim of the 'levée en masse' decreed by the National Convention in August 1793?",
+    "options": [
+      { "id": "A", "text": "To levy a universal land tax on the nobility" },
+      { "id": "B", "text": "To mobilize the entire nation's population and resources for total war" },
+      { "id": "C", "text": "To abolish feudal dues without compensation" },
+      { "id": "D", "text": "To relocate the royal court from Versailles to Paris" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Taxing the nobility had been attempted earlier by Calonne (1787) and enacted under the Assembly.",
+      "B": "Correct. Drafted by Lazare Carnot and Bertrand Barère, the levée en masse introduced mass military conscription and directed women, older men, and children to support war production, laying the foundation for modern total war.",
+      "C": "Feudal dues were finally abolished without compensation in July 1793, separate from the military decree.",
+      "D": "The royal family was moved to Paris in October 1789 after the Women's March on Versailles."
+    },
+    "connection": "Transformed warfare from limited dynastic armies to large-scale citizen armies fueled by revolutionary nationalism."
+  },
+  {
+    "id": "mwh-u1-016",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Which radical political club, led by Pauline Léon and Claire Lacombe in 1793, was banned by the National Convention in October 1793?",
+    "options": [
+      { "id": "A", "text": "The Feuillants Club" },
+      { "id": "B", "text": "The Society of Revolutionary Republican Women" },
+      { "id": "C", "text": "The Cordeliers Club" },
+      { "id": "D", "text": "The Club de 1789" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Feuillants were moderate constitutional monarchists who split from the Jacobins in July 1791.",
+      "B": "Correct. The Society of Revolutionary Republican Women aligned with the Enragés to demand price controls and the wearing of the tricolor cockade; the Convention dissolved all women's political clubs in October 1793.",
+      "C": "The Cordeliers Club (led by Danton, Marat, and later Hébert) was a prominent radical club, not a women-only organization.",
+      "D": "The Club de 1789 was a moderate group formed by Lafayette and Sieyès."
+    },
+    "connection": "Key evidence for historians studying the rollback of women's public political participation under the Jacobin Republic."
+  },
+  {
+    "id": "mwh-u1-017",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "The Brunswick Manifesto (July 1792) inadvertently helped trigger the downfall of the French monarchy on 10 August 1792 because it:",
+    "options": [
+      { "id": "A", "text": "Offered military aid to the sans-culottes in Paris" },
+      { "id": "B", "text": "Threatened Paris with 'exemplary and ever-memorable vengeance' if the royal family were harmed" },
+      { "id": "C", "text": "Recognized the French Republic before the Convention was elected" },
+      { "id": "D", "text": "Abolished the assignats currency inside Austria and Prussia" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "The Austro-Prussian command aimed to restore the absolute authority of Louis XVI, not help the sans-culottes.",
+      "B": "Correct. Issued by the Duke of Brunswick, the manifesto backfired by convincing Parisians that the king was colluding with invading foreign armies, leading directly to the storming of the Tuileries Palace.",
+      "C": "Foreign monarchies refused to recognize the French Republic at that time.",
+      "D": "It was a military ultimatum, not a monetary decree."
+    },
+    "connection": "Directly links external coalition warfare to the radical domestic shift from constitutional monarchy to the First Republic."
+  },
+  {
+    "id": "mwh-u1-018",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Medium",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Which ultra-radical journalist led the 'Enragés' faction in 1793, demanding strict price controls and the execution of food hoarders?",
+    "options": [
+      { "id": "A", "text": "Jacques Roux" },
+      { "id": "B", "text": "Antoine Barnave" },
+      { "id": "C", "text": "Honoré Gabriel Riqueti, Comte de Mirabeau" },
+      { "id": "D", "text": "Marquis de Lafayette" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Jacques Roux (known as the 'Red Priest') delivered the famous 'Manifesto of the Enragés' in June 1793, arguing that liberty was meaningless while the poor starved.",
+      "B": "Barnave was a moderate constitutional monarchist associated with the Feuillants.",
+      "C": "Mirabeau was an early moderate orator in the National Assembly who died in April 1791.",
+      "D": "Lafayette commanded the National Guard and favored a constitutional monarchy before fleeing France in 1792."
+    },
+    "connection": "Illustrates the pressure from below that pushed the Montagnards to adopt the Law of the General Maximum."
+  },
+  {
+    "id": "mwh-u1-019",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "Gracchus Babeuf's 'Conspiracy of Equals' (1796) against the Directory is considered a precursor to modern socialism/communism because it advocated:",
+    "options": [
+      { "id": "A", "text": "The restoration of the Bourbon monarchy with a written charter" },
+      { "id": "B", "text": "The abolition of private property and communal ownership of land and goods" },
+      { "id": "C", "text": "Laissez-faire free trade across European borders" },
+      { "id": "D", "text": "A bicameral legislature restricted to property-owning taxpayers" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Babeuf was fiercely egalitarian and anti-royalist, not a monarchist.",
+      "B": "Correct. Babeuf argued that the Revolution had only replaced aristocratic privilege with bourgeois wealth inequality, and he plotted to seize power to establish common property and equal distribution.",
+      "C": "Laissez-faire economics was favored by the Thermidorian and Directory elites who dismantled the Maximum.",
+      "D": "That describes the existing Constitution of the Year III (1795), which Babeuf wanted to overthrow."
+    },
+    "connection": "Frequently tested in UGC NET Paper II as an ideological bridge between the French Revolution and 19th-century socialist thought."
+  },
+  {
+    "id": "mwh-u1-020",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC"],
+    "question": "In the Haitian Revolution (1791–1804), which decree passed by the French National Convention on 4 February 1794 formally linked the French Revolution to global abolitionism?",
+    "options": [
+      { "id": "A", "text": "The Decree of 16 Pluviôse Year II abolishing slavery in all French colonies" },
+      { "id": "B", "text": "The reinstatement of the Code Noir across Saint-Domingue" },
+      { "id": "C", "text": "The Treaty of Amiens" },
+      { "id": "D", "text": "The Edict of Nantes" }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Driven by the massive slave uprising in Saint-Domingue led by Toussaint Louverture, the Convention abolished slavery across all French colonies in February 1794—though Napoleon later tried to restore it in 1802.",
+      "B": "The Code Noir (1685) codified slavery in the French empire; it was not reinstated by the Convention.",
+      "C": "The Treaty of Amiens (1802) was a brief peace treaty between France and Britain.",
+      "D": "The Edict of Nantes (1598) granted religious toleration to French Protestants (Huguenots)."
+    },
+    "connection": "Essential global/transnational history question connecting 1789 to Atlantic slavery and decolonization."
+  },
+  {
+    "id": "mwh-u1-021",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET"],
+    "question": "In his classic work 'The Crowd in the French Revolution' (1959), how did historian George Rudé characterize the Parisian revolutionary crowds?",
+    "options": [
+      { "id": "A", "text": "As irrational criminals hired exclusively by foreign monarchs" },
+      { "id": "B", "text": "As politically conscious artisans, shopkeepers, and wage-earners driven by concrete economic and political grievances" },
+      { "id": "C", "text": "As exclusively aristocratic conspirators seeking to restore the Ancien Régime" },
+      { "id": "D", "text": "As passive spectators with no influence on the National Assembly" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "That reflects the older conservative view (such as Hippolyte Taine and Gustave Le Bon) that Rudé explicitly refuted.",
+      "B": "Correct. Using police and arrest records, Rudé pioneered 'history from below,' demonstrating that crowds were disciplined, rational, and composed mainly of working tradespeople rather than a 'criminal underworld.'",
+      "C": "Aristocrats were not the core composition of the Parisian crowds.",
+      "D": "Rudé proved the exact opposite—crowds repeatedly shaped the Revolution's course (e.g., Bastille, Tuileries, expulsion of the Girondins)."
+    },
+    "connection": "Core historiographical question contrasting Gustave Le Bon's crowd psychology with Rudé's archival social history."
+  },
+  {
+    "id": "mwh-u1-022",
+    "unit": "Unit 1: The French Revolution (1789–1799)",
+    "difficulty": "Advanced",
+    "exams": ["UGC NET", "UPSC", "JKPSC"],
+    "question": "During the Coup of 18 Brumaire (9 November 1799), which key politician and constitutional theorist collaborated with Napoleon Bonaparte to overthrow the Directory?",
+    "options": [
+      { "id": "A", "text": "Georges Danton" },
+      { "id": "B", "text": "Abbé Emmanuel-Joseph Sieyès" },
+      { "id": "C", "text": "Jean-Paul Marat" },
+      { "id": "D", "text": "Camille Desmoulins" }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Danton was guillotined in April 1794 during the Reign of Terror.",
+      "B": "Correct. Sieyès, then a Director, sought a strong 'sword' to stabilize the republic through a new constitution, only to be outmaneuvered by Napoleon as First Consul.",
+      "C": "Marat was assassinated by Charlotte Corday in July 1793.",
+      "D": "Desmoulins was executed alongside Danton in April 1794."
+    },
+    "connection": "Marks the symbolic bookend of the Revolution: Sieyès helped start it in 1789 with 'What Is the Third Estate?' and inadvertently helped end it in 1799."
   }
-]
+

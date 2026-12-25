@@ -322,7 +322,8 @@ const modernWorldUnits = [
   },
   {
     id: 'world-war-1',
-    title: 'Unit 3: World War I & Peace Settlements',
+    title: 'Unit 6: World War I & Peace Settlements',
+
     description: 'Origins, course of the war, Treaty of Versailles, and League of Nations.',
     exams: ['UGC NET', 'UPSC', 'JKPSC'],
     notes: [

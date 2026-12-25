@@ -13,6 +13,21 @@ const rreMcqs = rreMcqsRaw.map((q) => ({
   correctAnswer: q.correctOption,
   historicalConnection: q.connection,
 }));
+import arMcqsRaw from './data/american_revolution.json';
+
+const arMcqs = arMcqsRaw.map((q) => ({
+  id: q.id,
+  unitId: 'american-revolution',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 import { useState, useEffect } from 'react';
 import './App.css';
@@ -211,7 +226,40 @@ const modernWorldUnits = [
     ],
   },
   {
-    id: 'french-revolution',
+    id: 'american-revolution',
+    title: 'Unit 3: The American Revolution (1775–1783)',
+    description: 'Causes, Declaration of Independence, war, Constitution, and historiography.',
+    exams: ['JKPSC', 'UGC NET', 'UPSC'],
+    notes: [
+      {
+        heading: 'Causes & Imperial Crisis (1763–1775)',
+        content:
+          'Following the Seven Years’ War (1763), Britain ended salutary neglect and imposed the Proclamation of 1763, Sugar Act (1764), Stamp Act (1765), Townshend Acts (1767), Tea Act (1773), and Coercive Acts (1774). Colonists united around "no taxation without representation," forming the Sons of Liberty and Continental Congresses.',
+      },
+      {
+        heading: 'War, Independence & Constitution (1775–1789)',
+        content:
+          'Fighting began at Lexington and Concord (1775). Influenced by Locke and Thomas Paine’s "Common Sense," Congress adopted the Declaration of Independence on July 4, 1776. The victory at Saratoga (1777) brought France into the war, culminating at Yorktown (1781) and the Treaty of Paris (1783). The weak Articles of Confederation were replaced by the 1787 U.S. Constitution.',
+      },
+      {
+        heading: 'Historiography & Global Impact',
+        content:
+          'Early nationalist historians like George Bancroft saw a triumph of liberty, Charles Beard (1913) emphasized economic self-interest, and Neo-Whigs like Bernard Bailyn and Gordon Wood centered ideology and radical social change. Globally, the Revolution weakened mercantilism, deepened France’s fiscal crisis before 1789, and inspired anti-colonial movements.',
+      },
+    ],
+    oneLiners: [
+      '1765 — Stamp Act sparked the first coordinated inter-colonial boycott and Stamp Act Congress.',
+      '1773 — Boston Tea Party protested the Tea Act and triggered the Coercive (Intolerable) Acts.',
+      'April 1775 — Battles of Lexington and Concord began the Revolutionary War.',
+      'July 4, 1776 — Declaration of Independence adopted, drafted primarily by Thomas Jefferson.',
+      '1777 — Battle of Saratoga convinced France to form a formal alliance in 1778.',
+      '1781 — Cornwallis surrendered at Yorktown, ending major British combat operations.',
+      '1783 — Treaty of Paris formally recognized U.S. independence.',
+      '1787 — U.S. Constitution drafted at Philadelphia; Bill of Rights ratified in 1791.',
+    ],
+  },
+  {
+  id: 'french-revolution',
     title: 'Unit 3: The French Revolution (1789–1799)',
 
     description: 'Causes, Estates-General, Reign of Terror, Directory, and historiography.',

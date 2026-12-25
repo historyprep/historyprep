@@ -28,6 +28,21 @@ const arMcqs = arMcqsRaw.map((q) => ({
   correctAnswer: q.correctOption,
   historicalConnection: q.connection,
 }));
+import frExtraRaw from './data/french_revolution_extra.json';
+
+const frExtraMcqs = frExtraRaw.map((q) => ({
+  id: q.id,
+  unitId: 'french-revolution',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 import { useState, useEffect } from 'react';
 import './App.css';
@@ -356,7 +371,9 @@ const sampleQuestions = [
   ...unit3Mcqs,
    ...rreMcqs,
    ...arMcqs,
+   ...frExtraMcqs,
   {
+    
     id: 'q4',
 
     unitId: 'world-war-1',
@@ -441,6 +458,7 @@ const EXAM_PATTERNS = {
 
 export default function App() {
   const [view, setView] = useState('home');
+  
   const [selectedUnit, setSelectedUnit] = useState(null);
   const [difficulty, setDifficulty] = useState('all');
   const [examFilter, setExamFilter] = useState('All');

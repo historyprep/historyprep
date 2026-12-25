@@ -352,6 +352,7 @@ const sampleQuestions = [
   ...unit2Mcqs,
   ...unit3Mcqs,
    ...rreMcqs,
+   ...arMcqs,
   {
     id: 'q4',
 

@@ -1,4 +1,4 @@
-import rreMcqsRaw from './data/renaissance_reformation_enlightenment.json';
+import rreMcqsRaw from './data/renaissance_reformation_enlightenment.json'
 
 const rreMcqs = rreMcqsRaw.map((q) => ({
   id: q.id,

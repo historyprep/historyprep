@@ -73,6 +73,21 @@ const irExtraMcqs = irExtraRaw.map((q) => ({
   correctAnswer: q.correctOption,
   historicalConnection: q.connection,
 }));
+import ww1ExtraRaw from './data/world_war_1_extra.json';
+
+const ww1ExtraMcqs = ww1ExtraRaw.map((q) => ({
+  id: q.id,
+  unitId: 'world-war-1', // Double-check this matches your existing WWI unit id in modernWorldUnits!
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 import { useState, useEffect } from 'react';
 import './App.css';
@@ -404,6 +419,7 @@ const sampleQuestions = [
    ...frExtraMcqs,
    ...geExtraMcqs,
    ...irExtraMcqs, 
+   ...irExtraMcqs,
   {
     
     id: 'q4',

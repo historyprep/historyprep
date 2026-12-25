@@ -260,7 +260,8 @@ const modernWorldUnits = [
   },
   {
   id: 'french-revolution',
-    title: 'Unit 3: The French Revolution (1789–1799)',
+    title: 'Unit 4: The French Revolution (1789–1799)',
+
 
     description: 'Causes, Estates-General, Reign of Terror, Directory, and historiography.',
     exams: ['UGC NET', 'UPSC', 'JKPSC'],
@@ -295,7 +296,8 @@ const modernWorldUnits = [
   },
   {
     id: 'industrial-revolution',
-    title: 'Unit 2: The Industrial Revolution',
+    title: 'Unit 5: The Industrial Revolution',
+
     description: 'Early industrialization in Britain, technological shifts, and social impact.',
     exams: ['UGC NET', 'JKPSC'],
     notes: [

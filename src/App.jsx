@@ -1,4 +1,4 @@
-import rreMcqsRaw from './data/renaissance_reformation_enlightenment.json'
+import rreMcqsRaw from './data/renaissance_reformation_enlightenment.json';
 
 const rreMcqs = rreMcqsRaw.map((q) => ({
   id: q.id,
@@ -33,6 +33,21 @@ import frExtraRaw from './data/french_revolution_extra.json';
 const frExtraMcqs = frExtraRaw.map((q) => ({
   id: q.id,
   unitId: 'french-revolution',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
+import geExtraRaw from './data/geographical_explorations_extra.json';
+
+const geExtraMcqs = geExtraRaw.map((q) => ({
+  id: q.id,
+  unitId: 'geographical-explorations',
   difficulty: q.difficulty.toLowerCase(),
   exams: q.exams,
   question: q.question,
@@ -372,6 +387,7 @@ const sampleQuestions = [
    ...rreMcqs,
    ...arMcqs,
    ...frExtraMcqs,
+   ...geExtraMcqs,
   {
     
     id: 'q4',

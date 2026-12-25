@@ -1,102 +1,3610 @@
 [
-  {"id":"mwh-rre-001","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"In which country did the Renaissance first originate during the 14th century?","options":[{"id":"A","text":"Italy"},{"id":"B","text":"France"},{"id":"C","text":"England"},{"id":"D","text":"Germany"}],"correctOption":"A","explanations":{"A":"Correct. Wealthy Italian city-states like Florence, Venice, and Genoa spearheaded the revival of classical learning.","B":"France adopted Renaissance ideas later in the late 15th and 16th centuries.","C":"The English Renaissance peaked during the Tudor and Elizabethan eras.","D":"The Northern Renaissance spread to Germany later than Italy."},"connection":"Standard opening question on the origins of the Renaissance."},
-  {"id":"mwh-rre-002","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"The French word 'Renaissance' literally means:","options":[{"id":"A","text":"Rebirth"},{"id":"B","text":"Revolt"},{"id":"C","text":"Reform"},{"id":"D","text":"Reason"}],"correctOption":"A","explanations":{"A":"Correct. It signifies the 'rebirth' of classical Greek and Roman art, literature, and humanist learning.","B":"Revolt implies political rebellion.","C":"Reform refers primarily to the religious Reformation.","D":"Reason is the hallmark of the later Enlightenment."},"connection":"Core definition of the period."},
-  {"id":"mwh-rre-003","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Who is widely regarded as the 'Father of Humanism' during the Italian Renaissance?","options":[{"id":"A","text":"Francesco Petrarch"},{"id":"B","text":"Niccolò Machiavelli"},{"id":"C","text":"Desiderius Erasmus"},{"id":"D","text":"Dante Alighieri"}],"correctOption":"A","explanations":{"A":"Correct. Petrarch championed the study of classical Latin manuscripts and human-centered scholarship.","B":"Machiavelli is known as the father of modern political science.","C":"Erasmus was the leading figure of Christian Humanism in Northern Europe.","D":"Dante was a towering poet of the late medieval/early Renaissance transition."},"connection":"Frequently asked in JKPSC and university history exams."},
-  {"id":"mwh-rre-004","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which wealthy banking family ruled Florence and became the most prominent patrons of Renaissance art and architecture?","options":[{"id":"A","text":"The Medici family"},{"id":"B","text":"The Borgia family"},{"id":"C","text":"The Habsburg family"},{"id":"D","text":"The Bourbon family"}],"correctOption":"A","explanations":{"A":"Correct. Cosimo and Lorenzo de' Medici funded artists such as Michelangelo, Donatello, and Botticelli.","B":"The Borgias were a Spanish-Italian papal family.","C":"The Habsburgs ruled Austria and Spain.","D":"The Bourbons ruled France."},"connection":"Explains the economic patronage behind Florentine art."},
-  {"id":"mwh-rre-005","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who invented the movable-type mechanical printing press in Europe around 1440–1450?","options":[{"id":"A","text":"Johannes Gutenberg"},{"id":"B","text":"William Caxton"},{"id":"C","text":"Galileo Galilei"},{"id":"D","text":"Leonardo da Vinci"}],"correctOption":"A","explanations":{"A":"Correct. Gutenberg's press in Mainz revolutionized the spread of Renaissance, Reformation, and Enlightenment ideas.","B":"William Caxton introduced printing to England in 1476.","C":"Galileo was a 17th-century astronomer.","D":"Da Vinci was an Italian polymath and artist."},"connection":"Crucial technological catalyst for all three movements."},
-  {"id":"mwh-rre-006","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which of the following was painted by Leonardo da Vinci?","options":[{"id":"A","text":"The Last Supper and Mona Lisa"},{"id":"B","text":"The School of Athens"},{"id":"C","text":"The Birth of Venus"},{"id":"D","text":"The Night Watch"}],"correctOption":"A","explanations":{"A":"Correct. Both 'The Last Supper' and the 'Mona Lisa' are iconic masterpieces by Leonardo da Vinci.","B":"'The School of Athens' was painted by Raphael.","C":"'The Birth of Venus' was painted by Sandro Botticelli.","D":"'The Night Watch' was painted by Rembrandt."},"connection":"Classic Renaissance art identification."},
-  {"id":"mwh-rre-007","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who painted the famous frescoes on the ceiling of the Sistine Chapel in the Vatican?","options":[{"id":"A","text":"Michelangelo"},{"id":"B","text":"Raphael"},{"id":"C","text":"Titian"},{"id":"D","text":"Donatello"}],"correctOption":"A","explanations":{"A":"Correct. Michelangelo painted the Sistine Chapel ceiling (1508–1512) under Pope Julius II.","B":"Raphael painted the Vatican Stanze, including 'The School of Athens.'","C":"Titian was a master of the Venetian school.","D":"Donatello was primarily a sculptor."},"connection":"High-yield art history fact."},
-  {"id":"mwh-rre-008","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who sculpted the famous marble statue of 'David' (1501–1504) standing in Florence and the 'Pietà' in Rome?","options":[{"id":"A","text":"Michelangelo"},{"id":"B","text":"Bernini"},{"id":"C","text":"Ghiberti"},{"id":"D","text":"Brunelleschi"}],"correctOption":"A","explanations":{"A":"Correct. Michelangelo carved both masterpieces of High Renaissance sculpture.","B":"Bernini was a 17th-century Baroque sculptor.","C":"Ghiberti sculpted the bronze Gates of Paradise.","D":"Brunelleschi designed the dome of Florence Cathedral."},"connection":"Defines High Renaissance sculpture."},
-  {"id":"mwh-rre-009","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Renaissance painter created the famous Vatican fresco 'The School of Athens'?","options":[{"id":"A","text":"Raphael"},{"id":"B","text":"Michelangelo"},{"id":"C","text":"Botticelli"},{"id":"D","text":"Caravaggio"}],"correctOption":"A","explanations":{"A":"Correct. Raphael depicted classical philosophers like Plato and Aristotle using linear perspective.","B":"Michelangelo painted the Sistine Chapel ceiling.","C":"Botticelli painted 'Primavera' and 'The Birth of Venus.'","D":"Caravaggio was a Baroque painter."},"connection":"Visual symbol of classical revival during the Renaissance."},
-  {"id":"mwh-rre-010","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who wrote the influential political treatise 'The Prince' (1513)?","options":[{"id":"A","text":"Niccolò Machiavelli"},{"id":"B","text":"Thomas More"},{"id":"C","text":"Baldesar Castiglione"},{"id":"D","text":"Giovanni Boccaccio"}],"correctOption":"A","explanations":{"A":"Correct. Machiavelli separated politics from traditional Christian morality, advising rulers to be pragmatic.","B":"Thomas More wrote 'Utopia' (1516).","C":"Castiglione wrote 'The Book of the Courtier.'","D":"Boccaccio wrote 'The Decameron.'"},"connection":"Foundational text of modern political realism."},
-  {"id":"mwh-rre-011","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English humanist wrote 'Utopia' (1516), imagining an ideal society with communal property?","options":[{"id":"A","text":"Sir Thomas More"},{"id":"B","text":"Francis Bacon"},{"id":"C","text":"William Shakespeare"},{"id":"D","text":"John Milton"}],"correctOption":"A","explanations":{"A":"Correct. More's 'Utopia' critiqued early modern European social and economic injustices.","B":"Francis Bacon championed the scientific method.","C":"Shakespeare was a playwright and poet.","D":"Milton wrote 'Paradise Lost.'"},"connection":"Major work of Northern Christian Humanism."},
-  {"id":"mwh-rre-012","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who wrote the satirical book 'The Praise of Folly' (1509), criticizing corruption among the clergy and Church officials?","options":[{"id":"A","text":"Desiderius Erasmus"},{"id":"B","text":"Martin Luther"},{"id":"C","text":"John Calvin"},{"id":"D","text":"Thomas Hobbes"}],"correctOption":"A","explanations":{"A":"Correct. Erasmus used sharp satire to urge moral reform within the Catholic Church.","B":"Luther launched the Protestant Reformation in 1517.","C":"Calvin authored 'Institutes of the Christian Religion.'","D":"Hobbes wrote 'Leviathan.'"},"connection":"Bridges the Northern Renaissance and the Protestant Reformation."},
-  {"id":"mwh-rre-013","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who authored 'The Divine Comedy' in vernacular Italian rather than Latin?","options":[{"id":"A","text":"Dante Alighieri"},{"id":"B","text":"Petrarch"},{"id":"C","text":"Geoffrey Chaucer"},{"id":"D","text":"Ariosto"}],"correctOption":"A","explanations":{"A":"Correct. Dante's masterpiece helped establish Tuscan Italian as a major literary language.","B":"Petrarch is famous for his sonnets to Laura.","C":"Chaucer wrote 'The Canterbury Tales' in Middle English.","D":"Ariosto wrote 'Orlando Furioso.'"},"connection":"Shows the rise of vernacular literature."},
-  {"id":"mwh-rre-014","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who wrote 'The Decameron', a collection of 100 stories set during the Black Death in Florence?","options":[{"id":"A","text":"Giovanni Boccaccio"},{"id":"B","text":"Dante Alighieri"},{"id":"C","text":"Petrarch"},{"id":"D","text":"Machiavelli"}],"correctOption":"A","explanations":{"A":"Correct. Boccaccio captured realistic, secular human life in vernacular Italian prose.","B":"Dante wrote 'The Divine Comedy.'","C":"Petrarch wrote lyric poetry and letters.","D":"Machiavelli wrote political treatises."},"connection":"Early milestone of secular humanist prose."},
-  {"id":"mwh-rre-015","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English poet and playwright wrote 'The Canterbury Tales' in the late 14th century?","options":[{"id":"A","text":"Geoffrey Chaucer"},{"id":"B","text":"William Shakespeare"},{"id":"C","text":"Christopher Marlowe"},{"id":"D","text":"Edmund Spenser"}],"correctOption":"A","explanations":{"A":"Correct. Chaucer is often called the 'Father of English Literature' for elevating Middle English.","B":"Shakespeare lived in the late 16th–early 17th centuries.","C":"Marlowe was an Elizabethan dramatist.","D":"Spenser wrote 'The Faerie Queene.'"},"connection":"Key precursor to the English Renaissance."},
-  {"id":"mwh-rre-016","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which architect engineered the massive dome of the Florence Cathedral (Il Duomo)?","options":[{"id":"A","text":"Filippo Brunelleschi"},{"id":"B","text":"Donato Bramante"},{"id":"C","text":"Andrea Palladio"},{"id":"D","text":"Leon Battista Alberti"}],"correctOption":"A","explanations":{"A":"Correct. Brunelleschi also formalized linear perspective in Renaissance art.","B":"Bramante designed the original plan for St. Peter's Basilica.","C":"Palladio was a renowned Venetian architect.","D":"Alberti was a major Renaissance architectural theorist."},"connection":"Defines Early Renaissance architectural engineering."},
-  {"id":"mwh-rre-017","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What artistic technique was perfected during the Renaissance to create the illusion of three-dimensional depth on a flat surface?","options":[{"id":"A","text":"Linear perspective"},{"id":"B","text":"Cubism"},{"id":"C","text":"Impressionism"},{"id":"D","text":"Pointillism"}],"correctOption":"A","explanations":{"A":"Correct. Using a vanishing point and mathematical ratios gave paintings realistic depth.","B":"Cubism emerged in the early 20th century.","C":"Impressionism developed in 19th-century France.","D":"Pointillism appeared in the late 19th century."},"connection":"Distinguishes Renaissance art from flat medieval art."},
-  {"id":"mwh-rre-018","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Italian artist painted 'The Birth of Venus' and 'Primavera'?","options":[{"id":"A","text":"Sandro Botticelli"},{"id":"B","text":"Leonardo da Vinci"},{"id":"C","text":"Giotto"},{"id":"D","text":"Masaccio"}],"correctOption":"A","explanations":{"A":"Correct. Botticelli drew heavily on classical Greco-Roman mythology.","B":"Da Vinci painted 'Mona Lisa' and 'The Last Supper.'","C":"Giotto was an early 14th-century proto-Renaissance painter.","D":"Masaccio pioneered perspective in fresco painting."},"connection":"Iconic example of mythological revival in Florence."},
-  {"id":"mwh-rre-019","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who wrote 'The Book of the Courtier' (1528), describing the ideal manners and education of a Renaissance gentleman?","options":[{"id":"A","text":"Baldesar Castiglione"},{"id":"B","text":"Niccolò Machiavelli"},{"id":"C","text":"Lorenzo Valla"},{"id":"D","text":"Pico della Mirandola"}],"correctOption":"A","explanations":{"A":"Correct. Castiglione's work shaped courtly etiquette across Europe.","B":"Machiavelli focused on statecraft.","C":"Lorenzo Valla used philology to expose the 'Donation of Constantine.'","D":"Pico della Mirandola wrote 'Oration on the Dignity of Man.'"},"connection":"Defines the social ideal of the 'Renaissance Man.'"},
-  {"id":"mwh-rre-020","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Medium","exams":["JKPSC","UPSC"],"question":"Which humanist scholar proved in 1440 through philological analysis that the 'Donation of Constantine' was a medieval forgery?","options":[{"id":"A","text":"Lorenzo Valla"},{"id":"B","text":"Francesco Petrarch"},{"id":"C","text":"Erasmus"},{"id":"D","text":"Giovanni Pico"}],"correctOption":"A","explanations":{"A":"Correct. Valla showed the Latin used in the document belonged to the 8th century, not the 4th century.","B":"Petrarch lived in the 14th century.","C":"Erasmus edited the Greek New Testament.","D":"Pico wrote on human dignity and philosophy."},"connection":"Classic example of Renaissance critical historical method."},
-  {"id":"mwh-rre-021","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Medium","exams":["JKPSC","UPSC"],"question":"Who delivered the famous 'Oration on the Dignity of Man' (1486), often called the 'Manifesto of the Renaissance'?","options":[{"id":"A","text":"Giovanni Pico della Mirandola"},{"id":"B","text":"Marsilio Ficino"},{"id":"C","text":"Niccolò Machiavelli"},{"id":"D","text":"Thomas More"}],"correctOption":"A","explanations":{"A":"Correct. Pico celebrated human free will and the boundless potential for intellectual growth.","B":"Ficino led the Platonic Academy in Florence.","C":"Machiavelli focused on political power.","D":"More wrote 'Utopia.'"},"connection":"Core philosophical text of Italian Humanism."},
-  {"id":"mwh-rre-022","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Spanish novelist wrote 'Don Quixote' (1605), often considered the first modern European novel?","options":[{"id":"A","text":"Miguel de Cervantes"},{"id":"B","text":"Lope de Vega"},{"id":"C","text":"Ignatius of Loyola"},{"id":"D","text":"El Greco"}],"correctOption":"A","explanations":{"A":"Correct. Cervantes satirized medieval chivalry through the adventures of Don Quixote.","B":"Lope de Vega was a prolific Spanish playwright.","C":"Ignatius of Loyola founded the Jesuits.","D":"El Greco was a painter in Spain."},"connection":"Major literary landmark of the late Renaissance."},
-  {"id":"mwh-rre-023","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Flemish painter pioneered the use of oil paints and is famous for 'The Arnolfini Portrait'?","options":[{"id":"A","text":"Jan van Eyck"},{"id":"B","text":"Albrecht Dürer"},{"id":"C","text":"Hans Holbein"},{"id":"D","text":"Pieter Bruegel"}],"correctOption":"A","explanations":{"A":"Correct. Van Eyck's mastery of oil glazing transformed Northern Renaissance painting.","B":"Dürer was a German master of engravings and paintings.","C":"Holbein painted portraits at Henry VIII's court.","D":"Bruegel depicted everyday peasant life."},"connection":"Hallmark of the Northern Renaissance."},
-  {"id":"mwh-rre-024","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which German Renaissance artist is best known for his exquisite woodcuts, engravings, and self-portraits?","options":[{"id":"A","text":"Albrecht Dürer"},{"id":"B","text":"Lucas Cranach"},{"id":"C","text":"Matthias Grünewald"},{"id":"D","text":"Jan van Eyck"}],"correctOption":"A","explanations":{"A":"Correct. Dürer brought Italian Renaissance proportion and perspective to Germany.","B":"Cranach was closely associated with Martin Luther.","C":"Grünewald painted the Isenheim Altarpiece.","D":"Van Eyck was Flemish."},"connection":"Leading figure of the German Renaissance."},
-  {"id":"mwh-rre-025","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which French Renaissance writer authored the satirical novels 'Gargantua and Pantagruel'?","options":[{"id":"A","text":"François Rabelais"},{"id":"B","text":"Michel de Montaigne"},{"id":"C","text":"Molière"},{"id":"D","text":"Voltaire"}],"correctOption":"A","explanations":{"A":"Correct. Rabelais used humor and grotesque exaggeration to critique medieval scholasticism and clergy.","B":"Montaigne invented the modern personal essay.","C":"Molière was a 17th-century comic playwright.","D":"Voltaire was an 18th-century Enlightenment writer."},"connection":"Key figure in the French Renaissance."},
-  {"id":"mwh-rre-026","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Medium","exams":["JKPSC","UPSC"],"question":"Who pioneered the modern 'Essay' as a literary form in 16th-century France?","options":[{"id":"A","text":"Michel de Montaigne"},{"id":"B","text":"Francis Bacon"},{"id":"C","text":"René Descartes"},{"id":"D","text":"Jean-Jacques Rousseau"}],"correctOption":"A","explanations":{"A":"Correct. Montaigne published his 'Essais' in 1580, exploring skepticism and self-reflection.","B":"Bacon later popularized essays in English.","C":"Descartes was a 17th-century rationalist philosopher.","D":"Rousseau belonged to the Enlightenment."},"connection":"Major contribution to modern literary prose."},
-  {"id":"mwh-rre-027","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which event in 1453 accelerated the Renaissance in Italy by driving Greek scholars and classical manuscripts westward?","options":[{"id":"A","text":"The Fall of Constantinople"},{"id":"B","text":"The Battle of Hastings"},{"id":"C","text":"The Peace of Westphalia"},{"id":"D","text":"The Defeat of the Spanish Armada"}],"correctOption":"A","explanations":{"A":"Correct. Byzantine scholars fled to Italian cities, bringing ancient Greek texts and knowledge.","B":"The Battle of Hastings occurred in 1066.","C":"Westphalia was signed in 1648.","D":"The Spanish Armada was defeated in 1588."},"connection":"Links the Fall of Constantinople to both Explorations and the Renaissance."},
-  {"id":"mwh-rre-028","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What core value of the Renaissance emphasized the worth, potential, and achievements of human beings in the present world?","options":[{"id":"A","text":"Humanism (and Secularism)"},{"id":"B","text":"Scholasticism"},{"id":"C","text":"Monasticism"},{"id":"D","text":"Feudalism"}],"correctOption":"A","explanations":{"A":"Correct. Humanism shifted focus from purely otherworldly theology to human history, literature, and life on Earth.","B":"Scholasticism was the dominant medieval university method.","C":"Monasticism emphasized withdrawal from worldly life.","D":"Feudalism was the medieval social-economic order."},"connection":"Central intellectual shift of the Renaissance."},
-  {"id":"mwh-rre-029","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Swiss historian wrote the classic 19th-century interpretation 'The Civilization of the Renaissance in Italy' (1860)?","options":[{"id":"A","text":"Jacob Burckhardt"},{"id":"B","text":"Leopold von Ranke"},{"id":"C","text":"Fernand Braudel"},{"id":"D","text":"E. H. Carr"}],"correctOption":"A","explanations":{"A":"Correct. Burckhardt famously framed the Renaissance as the sharp birth of modern individualism.","B":"Ranke emphasized archival political history.","C":"Braudel was a leader of the Annales School.","D":"E. H. Carr wrote 'What Is History?'."},"connection":"High-yield historiography question for JKPSC Assistant Professor."},
-  {"id":"mwh-rre-030","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who sculpted the bronze doors of the Florence Baptistery, which Michelangelo dubbed the 'Gates of Paradise'?","options":[{"id":"A","text":"Lorenzo Ghiberti"},{"id":"B","text":"Donatello"},{"id":"C","text":"Verrocchio"},{"id":"D","text":"Cellini"}],"correctOption":"A","explanations":{"A":"Correct. Ghiberti worked on the gilded bronze relief panels for over two decades.","B":"Donatello sculpted the bronze 'David.'","C":"Verrocchio was Leonardo da Vinci's teacher.","D":"Cellini was a Mannerist goldsmith and sculptor."},"connection":"Landmark work of Early Renaissance sculpture."},
-  {"id":"mwh-rre-031","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who was the first major European painter of the early 14th century to move away from flat Byzantine style toward naturalistic emotion?","options":[{"id":"A","text":"Giotto di Bondone"},{"id":"B","text":"Titian"},{"id":"C","text":"Raphael"},{"id":"D","text":"Rubens"}],"correctOption":"A","explanations":{"A":"Correct. Giotto's frescoes in Padua gave human figures weight, volume, and natural emotion.","B":"Titian was a 16th-century Venetian painter.","C":"Raphael lived in the High Renaissance.","D":"Rubens was a 17th-century Baroque painter."},"connection":"Regarded as a forerunner of Renaissance painting."},
-  {"id":"mwh-rre-032","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Elizabethan playwright is regarded as the greatest dramatist of the English Renaissance?","options":[{"id":"A","text":"William Shakespeare"},{"id":"B","text":"Ben Jonson"},{"id":"C","text":"John Donne"},{"id":"D","text":"Alexander Pope"}],"correctOption":"A","explanations":{"A":"Correct. Shakespeare's plays ('Hamlet,' 'Macbeth,' 'Othello') captured the full depth of Renaissance humanism.","B":"Ben Jonson was a prominent contemporary dramatist.","C":"John Donne was a metaphysical poet.","D":"Alexander Pope was an 18th-century poet."},"connection":"Pinnacle of the English literary Renaissance."},
-  {"id":"mwh-rre-033","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What was the primary difference between the Italian Renaissance and the Northern Renaissance?","options":[{"id":"A","text":"The Northern Renaissance placed stronger emphasis on Christian religious reform and social ethics"},{"id":"B","text":"The Northern Renaissance rejected the printing press"},{"id":"C","text":"The Italian Renaissance ignored classical art"},{"id":"D","text":"The Northern Renaissance occurred in the 12th century"}],"correctOption":"A","explanations":{"A":"Correct. Thinkers like Erasmus and Thomas More blended humanism with Christian renewal ('Christian Humanism').","B":"Northern Europe rapidly embraced the printing press.","C":"Italy heavily revived classical art.","D":"It occurred later, in the 15th–16th centuries."},"connection":"Common comparative exam question."},
-  {"id":"mwh-rre-034","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who wrote the epic poem 'The Faerie Queene' celebrating Queen Elizabeth I?","options":[{"id":"A","text":"Edmund Spenser"},{"id":"B","text":"John Milton"},{"id":"C","text":"Geoffrey Chaucer"},{"id":"D","text":"Sir Philip Sidney"}],"correctOption":"A","explanations":{"A":"Correct. Spenser's allegorical epic is a cornerstone of Elizabethan literature.","B":"Milton wrote 'Paradise Lost' in the 17th century.","C":"Chaucer lived in the 14th century.","D":"Sidney wrote 'Astrophel and Stella.'"},"connection":"Key English Renaissance literary work."},
-  {"id":"mwh-rre-035","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Venetian painter became famous in the High Renaissance for his rich use of color and portraits of European monarchs?","options":[{"id":"A","text":"Titian"},{"id":"B","text":"Masaccio"},{"id":"C","text":"Giotto"},{"id":"D","text":"Cimabue"}],"correctOption":"A","explanations":{"A":"Correct. Titian (Tiziano Vecellio) was the dominant master of the 16th-century Venetian school.","B":"Masaccio worked in 15th-century Florence.","C":"Giotto was early 14th century.","D":"Cimabue was late 13th century."},"connection":"Completes the major Italian Renaissance artistic centers."},
-  {"id":"mwh-rre-036","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Which German monk initiated the Protestant Reformation in October 1517 by posting his 'Ninety-Five Theses' in Wittenberg?","options":[{"id":"A","text":"Martin Luther"},{"id":"B","text":"John Calvin"},{"id":"C","text":"Huldrych Zwingli"},{"id":"D","text":"John Knox"}],"correctOption":"A","explanations":{"A":"Correct. Luther protested the sale of indulgences and called for theological debate.","B":"Calvin led the Reformation in Geneva.","C":"Zwingli led the Reformation in Zurich.","D":"John Knox brought Calvinism to Scotland."},"connection":"Iconic starting event of the Protestant Reformation."},
-  {"id":"mwh-rre-037","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What controversial Catholic practice directly provoked Martin Luther to write the Ninety-Five Theses in 1517?","options":[{"id":"A","text":"The sale of indulgences"},{"id":"B","text":"The abolition of monasteries"},{"id":"C","text":"Vernacular Bible translations"},{"id":"D","text":"Clerical marriage"}],"correctOption":"A","explanations":{"A":"Correct. Johann Tetzel sold indulgences—certificates claiming to reduce temporal punishment for sins—to fund St. Peter's Basilica.","B":"Monasteries were dissolved later in Protestant territories.","C":"Luther supported translating the Bible into German.","D":"Luther later supported clerical marriage."},"connection":"Direct trigger of the Reformation."},
-  {"id":"mwh-rre-038","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which of the following summarizes Martin Luther's core theological doctrine regarding salvation?","options":[{"id":"A","text":"Justification by faith alone (Sola Fide)"},{"id":"B","text":"Salvation through buying indulgences"},{"id":"C","text":"Salvation solely through papal decree"},{"id":"D","text":"Salvation through pilgrimages and relics"}],"correctOption":"A","explanations":{"A":"Correct. Luther taught that salvation is a free gift of God received through faith alone, alongside 'Sola Scriptura' (Scripture alone).","B":"He strongly opposed indulgences.","C":"He rejected absolute papal authority.","D":"He rejected reliance on relics and good works for salvation."},"connection":"Essential doctrinal distinction of Lutheranism."},
-  {"id":"mwh-rre-039","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"At which imperial assembly in 1521 did Martin Luther refuse to recant his writings before Emperor Charles V?","options":[{"id":"A","text":"Diet of Worms"},{"id":"B","text":"Council of Trent"},{"id":"C","text":"Diet of Speyer"},{"id":"D","text":"Council of Nicaea"}],"correctOption":"A","explanations":{"A":"Correct. Declared an outlaw by the Edict of Worms, Luther was sheltered by Frederick the Wise of Saxony.","B":"The Council of Trent (1545–1563) led the Counter-Reformation.","C":"At the Diet of Speyer (1529), the term 'Protestant' originated.","D":"Nicaea occurred in 325 CE."},"connection":"Pivotal moment in early Reformation history."},
-  {"id":"mwh-rre-040","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English king broke away from the Roman Catholic Church in 1534 through the Act of Supremacy?","options":[{"id":"A","text":"Henry VIII"},{"id":"B","text":"Edward VI"},{"id":"C","text":"Charles I"},{"id":"D","text":"James II"}],"correctOption":"A","explanations":{"A":"Correct. When Pope Clement VII refused to annul his marriage to Catherine of Aragon, Henry VIII made himself Supreme Head of the Church of England.","B":"Edward VI pushed England toward fuller Protestantism.","C":"Charles I was executed in 1649.","D":"James II was deposed in 1688."},"connection":"Origin of the Anglican Reformation."},
-  {"id":"mwh-rre-041","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who founded Calvinism in Geneva and wrote 'Institutes of the Christian Religion' (1536)?","options":[{"id":"A","text":"John Calvin"},{"id":"B","text":"Martin Luther"},{"id":"C","text":"John Hus"},{"id":"D","text":"John Wycliffe"}],"correctOption":"A","explanations":{"A":"Correct. Calvin established a strict theocratic governance model in Geneva.","B":"Luther founded Lutheranism in Germany.","C":"John Hus was a 15th-century Bohemian reformer.","D":"John Wycliffe was a 14th-century English reformer."},"connection":"Second major branch of the Protestant Reformation."},
-  {"id":"mwh-rre-042","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which central doctrine of John Calvin teaches that God has already decided who will be saved and who will be damned?","options":[{"id":"A","text":"Predestination"},{"id":"B","text":"Transubstantiation"},{"id":"C","text":"Papal Infallibility"},{"id":"D","text":"Purgatory"}],"correctOption":"A","explanations":{"A":"Correct. Predestination shaped Calvinist discipline and later influenced Max Weber's thesis on the 'Protestant Ethic.'","B":"Transubstantiation is a Catholic Eucharistic doctrine.","C":"Papal infallibility is a Catholic doctrine.","D":"Protestants rejected Purgatory."},"connection":"Key theological concept tested in JKPSC and sociology/history exams."},
-  {"id":"mwh-rre-043","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which 1555 settlement allowed German princes to choose either Catholicism or Lutheranism for their own territories ('Cuius regio, eius religio')?","options":[{"id":"A","text":"Peace of Augsburg"},{"id":"B","text":"Peace of Westphalia"},{"id":"C","text":"Edict of Nantes"},{"id":"D","text":"Treaty of Tordesillas"}],"correctOption":"A","explanations":{"A":"Correct. The Peace of Augsburg legally recognized Lutheranism in the Holy Roman Empire, though it excluded Calvinism.","B":"Westphalia (1648) ended the Thirty Years' War and included Calvinism.","C":"The Edict of Nantes (1598) granted toleration to French Huguenots.","D":"Tordesillas (1494) divided colonial territories."},"connection":"Major political outcome of the German Reformation."},
-  {"id":"mwh-rre-044","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Catholic Church assembly (1545–1563) spearheaded the Counter-Reformation by reforming clerical abuses while reaffirming core Catholic doctrines?","options":[{"id":"A","text":"Council of Trent"},{"id":"B","text":"Council of Constance"},{"id":"C","text":"Diet of Worms"},{"id":"D","text":"Synod of Dort"}],"correctOption":"A","explanations":{"A":"Correct. The Council of Trent banned the sale of indulgences, improved seminaries, and upheld salvation by both faith and good works.","B":"Constance (1414–1418) ended the Western Schism.","C":"Worms condemned Luther in 1521.","D":"Dort (1618–1619) was a Calvinist synod."},"connection":"Cornerstone of the Catholic Counter-Reformation."},
-  {"id":"mwh-rre-045","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who founded the Society of Jesus (the Jesuits) in 1540 to defend Catholicism and spread it through education and missions?","options":[{"id":"A","text":"Ignatius of Loyola"},{"id":"B","text":"Francis Xavier"},{"id":"C","text":"Pope Paul III"},{"id":"D","text":"St. Francis of Assisi"}],"correctOption":"A","explanations":{"A":"Correct. Ignatius of Loyola organized the Jesuits with strict military-like discipline.","B":"Francis Xavier was a famous Jesuit missionary who traveled to India and Japan.","C":"Pope Paul III officially approved the order in 1540.","D":"St. Francis founded the Franciscans in the 13th century."},"connection":"Vital instrument of the Counter-Reformation."},
-  {"id":"mwh-rre-046","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which 14th-century English theologian translated the Bible into English and is called the 'Morning Star of the Reformation'?","options":[{"id":"A","text":"John Wycliffe"},{"id":"B","text":"John Hus"},{"id":"C","text":"William Tyndale"},{"id":"D","text":"Thomas Cranmer"}],"correctOption":"A","explanations":{"A":"Correct. Wycliffe attacked Church wealth and papal authority over a century before Luther.","B":"Hus followed Wycliffe's ideas in Bohemia.","C":"Tyndale translated the New Testament into English in the 1520s.","D":"Cranmer was Henry VIII's Archbishop of Canterbury."},"connection":"Major forerunner of the Protestant Reformation."},
-  {"id":"mwh-rre-047","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Bohemian reformer was burned at the stake for heresy in 1415 at the Council of Constance?","options":[{"id":"A","text":"Jan Hus (John Hus)"},{"id":"B","text":"Martin Luther"},{"id":"C","text":"Ulrich Zwingli"},{"id":"D","text":"Girolamo Savonarola"}],"correctOption":"A","explanations":{"A":"Correct. Jan Hus inspired the Hussite movement in Bohemia prior to the German Reformation.","B":"Luther lived safely under Saxon protection.","C":"Zwingli died in battle in 1531.","D":"Savonarola was burned in Florence in 1498."},"connection":"Key pre-Reformation figure."},
-  {"id":"mwh-rre-048","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Swiss reformer led the Protestant Reformation in Zurich concurrently with Martin Luther?","options":[{"id":"A","text":"Huldrych (Ulrich) Zwingli"},{"id":"B","text":"John Calvin"},{"id":"C","text":"John Knox"},{"id":"D","text":"Menno Simons"}],"correctOption":"A","explanations":{"A":"Correct. Zwingli disagreed with Luther over the nature of the Eucharist at the Marburg Colloquy (1529).","B":"Calvin led Geneva.","C":"Knox led Scotland.","D":"Menno Simons led the Mennonites (Anabaptists)."},"connection":"Shows the diversity of early Protestantism."},
-  {"id":"mwh-rre-049","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which radical Reformation group rejected infant baptism and advocated adult baptism and separation of church and state?","options":[{"id":"A","text":"Anabaptists"},{"id":"B","text":"Anglicans"},{"id":"C","text":"Lutherans"},{"id":"D","text":"Jesuits"}],"correctOption":"A","explanations":{"A":"Correct. Anabaptists were persecuted by both Catholics and mainstream Protestants.","B":"Anglicans retained infant baptism.","C":"Lutherans retained infant baptism.","D":"Jesuits were a Catholic religious order."},"connection":"Defines the Radical Reformation."},
-  {"id":"mwh-rre-050","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who led the Calvinist Reformation in Scotland and founded the Scottish Presbyterian Church?","options":[{"id":"A","text":"John Knox"},{"id":"B","text":"John Calvin"},{"id":"C","text":"Hugh Latimer"},{"id":"D","text":"Thomas More"}],"correctOption":"A","explanations":{"A":"Correct. Knox returned from Geneva to establish Presbyterianism in Scotland in 1560.","B":"Calvin stayed in Geneva.","C":"Latimer was an English Protestant martyr.","D":"More remained Catholic."},"connection":"Expansion of Calvinism into Britain."},
-  {"id":"mwh-rre-051","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What were French Calvinists called during the 16th-century French Wars of Religion?","options":[{"id":"A","text":"Huguenots"},{"id":"B","text":"Puritans"},{"id":"C","text":"Lollards"},{"id":"D","text":"Jacobins"}],"correctOption":"A","explanations":{"A":"Correct. Huguenots fought bitter civil wars against Catholic factions in France.","B":"Puritans were English Calvinists.","C":"Lollards followed John Wycliffe in England.","D":"Jacobins were French Revolution radicals."},"connection":"Essential terminology for European religious wars."},
-  {"id":"mwh-rre-052","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which royal decree issued by King Henry IV in 1598 granted substantial religious toleration to French Huguenots?","options":[{"id":"A","text":"Edict of Nantes"},{"id":"B","text":"Peace of Augsburg"},{"id":"C","text":"Edict of Worms"},{"id":"D","text":"Treaty of Utrecht"}],"correctOption":"A","explanations":{"A":"Correct. The Edict of Nantes ended the French Wars of Religion until Louis XIV revoked it in 1685.","B":"Augsburg (1555) applied to Germany.","C":"Worms (1521) condemned Luther.","D":"Utrecht (1713) ended the War of the Spanish Succession."},"connection":"Milestone in early modern religious toleration."},
-  {"id":"mwh-rre-053","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which devastating European conflict (1618–1648) began as a religious war in Bohemia and ended with the Peace of Westphalia?","options":[{"id":"A","text":"The Thirty Years' War"},{"id":"B","text":"The Seven Years' War"},{"id":"C","text":"The Hundred Years' War"},{"id":"D","text":"The Crimean War"}],"correctOption":"A","explanations":{"A":"Correct. The Peace of Westphalia (1648) established the modern principle of state sovereignty.","B":"The Seven Years' War was 1756–1763.","C":"The Hundred Years' War was 1337–1453.","D":"The Crimean War was 1853–1856."},"connection":"Major political climax of the Reformation era."},
-  {"id":"mwh-rre-054","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Medium","exams":["JKPSC","UPSC"],"question":"Which modern international relations principle was formalized by the Peace of Westphalia (1648)?","options":[{"id":"A","text":"State sovereignty and non-interference in domestic affairs"},{"id":"B","text":"Universal papal monarchy"},{"id":"C","text":"Collective security under the League of Nations"},{"id":"D","text":"Free trade without tariffs"}],"correctOption":"A","explanations":{"A":"Correct. The 'Westphalian system' recognized independent sovereign states free from external religious control.","B":"It weakened papal and imperial authority.","C":"The League of Nations came in 1919.","D":"Incorrect option."},"connection":"High-yield question bridging History and International Relations."},
-  {"id":"mwh-rre-055","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which term describes the Protestant groups in England who sought to 'purify' the Church of England of remaining Catholic practices?","options":[{"id":"A","text":"Puritans"},{"id":"B","text":"Jesuits"},{"id":"C","text":"Hussites"},{"id":"D","text":"Guelphs"}],"correctOption":"A","explanations":{"A":"Correct. Puritans played a key role in the English Civil War and settled early New England.","B":"Jesuits were Catholic.","C":"Hussites were Bohemian.","D":"Guelphs were medieval Italian supporters of the Pope."},"connection":"Links the Reformation to English and American history."},
-  {"id":"mwh-rre-056","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Catholic queen of England (1553–1558) earned the nickname 'Bloody Mary' for persecuting Protestants?","options":[{"id":"A","text":"Mary I"},{"id":"B","text":"Elizabeth I"},{"id":"C","text":"Mary, Queen of Scots"},{"id":"D","text":"Anne Boleyn"}],"correctOption":"A","explanations":{"A":"Correct. Mary I briefly restored Catholicism in England after Henry VIII and Edward VI.","B":"Elizabeth I established the moderate Protestant Elizabethan Settlement.","C":"Mary, Queen of Scots was executed in 1587.","D":"Anne Boleyn was Henry VIII's second wife."},"connection":"Part of the Tudor religious oscillations."},
-  {"id":"mwh-rre-057","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which sociologist famously argued in 'The Protestant Ethic and the Spirit of Capitalism' that Calvinism aided the rise of modern capitalism?","options":[{"id":"A","text":"Max Weber"},{"id":"B","text":"Karl Marx"},{"id":"C","text":"Émile Durkheim"},{"id":"D","text":"Adam Smith"}],"correctOption":"A","explanations":{"A":"Correct. Weber linked Calvinist thrift, hard work, and calling to capital accumulation.","B":"Marx emphasized material economic modes of production.","C":"Durkheim studied social solidarity.","D":"Smith wrote 'The Wealth of Nations.'"},"connection":"Classic historiography/sociology question on the Reformation's impact."},
-  {"id":"mwh-rre-058","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which 1524–1525 uprising in Germany was harshly condemned by Martin Luther in his pamphlet 'Against the Murderous, Thieving Hordes of Peasants'?","options":[{"id":"A","text":"The German Peasants' War"},{"id":"B","text":"The Jacquerie"},{"id":"C","text":"The Peasants' Revolt of 1381"},{"id":"D","text":"The Fronde"}],"correctOption":"A","explanations":{"A":"Correct. Luther sided with German princes to preserve social order.","B":"The Jacquerie occurred in France in 1358.","C":"The 1381 revolt occurred in England.","D":"The Fronde was a 17th-century French revolt."},"connection":"Shows the conservative political side of Lutheranism."},
-  {"id":"mwh-rre-059","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"At which 1529 assembly did Lutheran princes formally protest against the ban on reforming churches, giving rise to the term 'Protestant'?","options":[{"id":"A","text":"Diet of Speyer"},{"id":"B","text":"Diet of Worms"},{"id":"C","text":"Diet of Augsburg"},{"id":"D","text":"Council of Trent"}],"correctOption":"A","explanations":{"A":"Correct. The 'Protestatio' at Speyer coined the name Protestant.","B":"Worms was in 1521.","C":"The Augsburg Confession was presented in 1530.","D":"Trent began in 1545."},"connection":"Origin of the word 'Protestant.'"},
-  {"id":"mwh-rre-060","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which key document written by Philip Melanchthon in 1530 became the primary statement of Lutheran beliefs?","options":[{"id":"A","text":"The Augsburg Confession"},{"id":"B","text":"The Ninety-Five Theses"},{"id":"C","text":"The Institutes"},{"id":"D","text":"The Book of Common Prayer"}],"correctOption":"A","explanations":{"A":"Correct. Presented to Charles V at Augsburg, it defined orthodox Lutheranism.","B":"Luther wrote the Ninety-Five Theses in 1517.","C":"Calvin wrote 'The Institutes.'","D":"Cranmer compiled 'The Book of Common Prayer.'"},"connection":"Foundational Lutheran confession."},
-  {"id":"mwh-rre-061","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which institution of the Counter-Reformation compiled the 'Index of Prohibited Books' (Index Librorum Prohibitorum) to censor heretical writings?","options":[{"id":"A","text":"The Roman Catholic Church (Roman Inquisition / Papacy)"},{"id":"B","text":"The Protestant Union"},{"id":"C","text":"The Royal Society of London"},{"id":"D","text":"The Sorbonne"}],"correctOption":"A","explanations":{"A":"Correct. Issued under Pope Paul IV in 1559, the Index aimed to stop the spread of Protestant and forbidden scientific texts.","B":"Incorrect option.","C":"The Royal Society promoted science.","D":"Incorrect option."},"connection":"Shows the censorship arm of the Counter-Reformation."},
-  {"id":"mwh-rre-062","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who compiled the first 'Book of Common Prayer' (1549) for the Church of England?","options":[{"id":"A","text":"Thomas Cranmer"},{"id":"B","text":"John Knox"},{"id":"C","text":"Thomas Cromwell"},{"id":"D","text":"Cardinal Wolsey"}],"correctOption":"A","explanations":{"A":"Correct. Archbishop Cranmer shaped Anglican liturgy in English.","B":"Knox led Scotland.","C":"Cromwell oversaw the dissolution of monasteries.","D":"Wolsey failed to secure Henry VIII's annulment."},"connection":"Defines English Reformation liturgy."},
-  {"id":"mwh-rre-063","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which French monarch revoked the Edict of Nantes in 1685 with the Edict of Fontainebleau, forcing hundreds of thousands of Huguenots to flee?","options":[{"id":"A","text":"Louis XIV"},{"id":"B","text":"Henry IV"},{"id":"C","text":"Louis XVI"},{"id":"D","text":"Francis I"}],"correctOption":"A","explanations":{"A":"Correct. Louis XIV pursued 'One king, one law, one faith.'","B":"Henry IV issued the Edict of Nantes in 1598.","C":"Louis XVI ruled during the French Revolution.","D":"Francis I ruled in the 16th century."},"connection":"Major setback for religious toleration in France."},
-  {"id":"mwh-rre-064","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which 1572 massacre in Paris saw thousands of French Huguenots murdered on the eve of a royal wedding?","options":[{"id":"A","text":"St. Bartholomew's Day Massacre"},{"id":"B","text":"Boston Massacre"},{"id":"C","text":"Peterloo Massacre"},{"id":"D","text":"September Massacres"}],"correctOption":"A","explanations":{"A":"Correct. It drastically intensified the French Wars of Religion.","B":"Boston Massacre occurred in 1770.","C":"Peterloo occurred in Britain in 1819.","D":"September Massacres occurred in 1792."},"connection":"Most infamous atrocity of the French religious wars."},
-  {"id":"mwh-rre-065","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which famous Jesuit missionary brought Catholicism to Goa and parts of South India in the 1540s?","options":[{"id":"A","text":"St. Francis Xavier"},{"id":"B","text":"Ignatius of Loyola"},{"id":"C","text":"Martin Luther"},{"id":"D","text":"Erasmus"}],"correctOption":"A","explanations":{"A":"Correct. Francis Xavier arrived in Goa in 1542 and worked across India, Malacca, and Japan.","B":"Loyola stayed in Europe leading the order.","C":"Luther was Protestant.","D":"Erasmus was a humanist."},"connection":"Direct India link to the Counter-Reformation."},
-  {"id":"mwh-rre-066","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What was the major impact of the Reformation on literacy and education across Europe?","options":[{"id":"A","text":"It significantly boosted literacy by encouraging people to read the Bible in their own vernacular languages"},{"id":"B","text":"It closed down all printing presses"},{"id":"C","text":"It banned vernacular languages"},{"id":"D","text":"It eliminated schools in northern Europe"}],"correctOption":"A","explanations":{"A":"Correct. Both Protestants and Jesuits founded schools to educate followers in scripture and doctrine.","B":"Printing exploded during the Reformation.","C":"It championed vernaculars.","D":"Schools expanded rapidly."},"connection":"Key social impact of the Reformation."},
-  {"id":"mwh-rre-067","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Pope excommunicated Martin Luther in 1521 with the papal bull 'Decet Romanum Pontificem'?","options":[{"id":"A","text":"Pope Leo X"},{"id":"B","text":"Pope Alexander VI"},{"id":"C","text":"Pope Paul III"},{"id":"D","text":"Pope Julius II"}],"correctOption":"A","explanations":{"A":"Correct. Leo X (a Medici pope) had also authorized the indulgences that sparked Luther's protest.","B":"Alexander VI issued 'Inter Caetera' (1493).","C":"Paul III launched the Council of Trent.","D":"Julius II commissioned the Sistine Chapel ceiling."},"connection":"Direct papal response to Luther."},
-  {"id":"mwh-rre-068","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English monarch established the 'Elizabethan Settlement' (1559), balancing Protestant doctrine with some traditional Catholic ceremonies?","options":[{"id":"A","text":"Elizabeth I"},{"id":"B","text":"Mary I"},{"id":"C","text":"Henry VIII"},{"id":"D","text":"Charles II"}],"correctOption":"A","explanations":{"A":"Correct. Elizabeth I forged a durable 'via media' (middle way) for the Church of England.","B":"Mary I restored Catholicism.","C":"Henry VIII kept much Catholic doctrine despite breaking with Rome.","D":"Charles II ruled after the Civil War."},"connection":"Stabilized England's religious settlement."},
-  {"id":"mwh-rre-069","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which phrase describes the Catholic reform movement's effort to revitalize the Church and halt Protestant expansion?","options":[{"id":"A","text":"Counter-Reformation (Catholic Reformation)"},{"id":"B","text":"Enlightenment"},{"id":"C","text":"Mercantilism"},{"id":"D","text":"Scholasticism"}],"correctOption":"A","explanations":{"A":"Correct. It combined internal moral reform with renewed missionary and intellectual vigor.","B":"The Enlightenment occurred in the 18th century.","C":"Mercantilism was an economic policy.","D":"Scholasticism was medieval."},"connection":"Standard terminology check."},
-  {"id":"mwh-rre-070","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Habsburg ruler of Spain fought fiercely to defend Catholicism against Protestant England and the Dutch Revolt?","options":[{"id":"A","text":"King Philip II"},{"id":"B","text":"King Louis XIV"},{"id":"C","text":"King Henry VIII"},{"id":"D","text":"Frederick the Great"}],"correctOption":"A","explanations":{"A":"Correct. Philip II sent the Spanish Armada against Protestant England in 1588.","B":"Louis XIV ruled France.","C":"Henry VIII ruled England.","D":"Frederick the Great ruled Prussia."},"connection":"Links the Reformation to 16th-century European geopolitics."},
-  {"id":"mwh-rre-071","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Who proposed the heliocentric theory (1543) placing the Sun rather than the Earth at the center of the solar system?","options":[{"id":"A","text":"Nicolaus Copernicus"},{"id":"B","text":"Claudius Ptolemy"},{"id":"C","text":"Aristotle"},{"id":"D","text":"Johannes Kepler"}],"correctOption":"A","explanations":{"A":"Correct. Copernicus published 'De Revolutionibus Orbium Coelestium' in 1543, initiating the Scientific Revolution.","B":"Ptolemy defended the geocentric (Earth-centered) model.","C":"Aristotle supported geocentrism.","D":"Kepler later proved planetary orbits are elliptical."},"connection":"Opening breakthrough of the Scientific Revolution."},
-  {"id":"mwh-rre-072","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Italian scientist used an improved telescope to observe Jupiter's moons and defend Copernicus's heliocentric model?","options":[{"id":"A","text":"Galileo Galilei"},{"id":"B","text":"Isaac Newton"},{"id":"C","text":"Francis Bacon"},{"id":"D","text":"Tycho Brahe"}],"correctOption":"A","explanations":{"A":"Correct. Galileo's support for heliocentrism brought him into conflict with the Roman Inquisition in 1633.","B":"Newton formulated universal gravitation.","C":"Bacon promoted empiricism.","D":"Brahe gathered detailed astronomical data."},"connection":"Iconic clash between early modern science and Church authority."},
-  {"id":"mwh-rre-073","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which German astronomer formulated the three laws of planetary motion, showing that planets move in elliptical orbits?","options":[{"id":"A","text":"Johannes Kepler"},{"id":"B","text":"Nicolaus Copernicus"},{"id":"C","text":"Galileo Galilei"},{"id":"D","text":"Robert Boyle"}],"correctOption":"A","explanations":{"A":"Correct. Kepler mathematically refined Copernicus's system using Tycho Brahe's observations.","B":"Copernicus assumed circular orbits.","C":"Galileo used the telescope.","D":"Boyle pioneered modern chemistry."},"connection":"Bridge between Copernicus and Newton."},
-  {"id":"mwh-rre-074","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who published 'Principia Mathematica' (1687), formulating the laws of motion and universal gravitation?","options":[{"id":"A","text":"Sir Isaac Newton"},{"id":"B","text":"Albert Einstein"},{"id":"C","text":"René Descartes"},{"id":"D","text":"Galileo Galilei"}],"correctOption":"A","explanations":{"A":"Correct. Newton's mechanistic view of the universe heavily inspired Enlightenment faith in natural laws.","B":"Einstein developed relativity in the 20th century.","C":"Descartes pioneered rationalism and analytic geometry.","D":"Galileo studied kinematics and astronomy."},"connection":"Culmination of the 17th-century Scientific Revolution."},
-  {"id":"mwh-rre-075","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which French philosopher and mathematician is famous for the rationalist statement 'Cogito, ergo sum' ('I think, therefore I am')?","options":[{"id":"A","text":"René Descartes"},{"id":"B","text":"John Locke"},{"id":"C","text":"Voltaire"},{"id":"D","text":"David Hume"}],"correctOption":"A","explanations":{"A":"Correct. Descartes championed deductive reasoning and systematic doubt in 'Discourse on the Method' (1637).","B":"Locke was an English empiricist.","C":"Voltaire was a French philosophe.","D":"Hume was a Scottish empiricist."},"connection":"Foundational figure of modern rationalism."},
-  {"id":"mwh-rre-076","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who is regarded as the father of modern empiricism and the inductive scientific method ('Novum Organum', 1620)?","options":[{"id":"A","text":"Francis Bacon"},{"id":"B","text":"René Descartes"},{"id":"C","text":"Thomas Hobbes"},{"id":"D","text":"Adam Smith"}],"correctOption":"A","explanations":{"A":"Correct. Bacon argued knowledge should be grounded in careful observation and experimentation.","B":"Descartes emphasized rational deduction.","C":"Hobbes wrote political philosophy.","D":"Smith wrote economics."},"connection":"Paired with Descartes as architects of the scientific method."},
-  {"id":"mwh-rre-077","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Which English Enlightenment philosopher argued that people possess natural rights to 'life, liberty, and property' and that governments rest on a social contract?","options":[{"id":"A","text":"John Locke"},{"id":"B","text":"Thomas Hobbes"},{"id":"C","text":"Montesquieu"},{"id":"D","text":"Jean-Jacques Rousseau"}],"correctOption":"A","explanations":{"A":"Correct. Locke's 'Two Treatises of Government' (1689) deeply influenced the American Declaration of Independence.","B":"Hobbes favored absolute monarchy in 'Leviathan.'","C":"Montesquieu advocated separation of powers.","D":"Rousseau championed the 'general will.'"},"connection":"Cornerstone of liberal political theory."},
-  {"id":"mwh-rre-078","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which 17th-century English philosopher wrote 'Leviathan' (1651), arguing that life in a state of nature is 'solitary, poor, nasty, brutish, and short'?","options":[{"id":"A","text":"Thomas Hobbes"},{"id":"B","text":"John Locke"},{"id":"C","text":"Voltaire"},{"id":"D","text":"Edmund Burke"}],"correctOption":"A","explanations":{"A":"Correct. Hobbes argued people surrender freedom to an absolute sovereign for security and order.","B":"Locke believed in limited, constitutional government.","C":"Voltaire championed civil liberties.","D":"Burke was a conservative critic of the French Revolution."},"connection":"Classic contrast with John Locke."},
-  {"id":"mwh-rre-079","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Who wrote 'The Spirit of the Laws' (1748), proposing the separation of powers into legislative, executive, and judicial branches?","options":[{"id":"A","text":"Baron de Montesquieu"},{"id":"B","text":"Voltaire"},{"id":"C","text":"Jean-Jacques Rousseau"},{"id":"D","text":"Denis Diderot"}],"correctOption":"A","explanations":{"A":"Correct. Montesquieu's theory of checks and balances became a pillar of modern democratic constitutions.","B":"Voltaire focused on freedom of speech and religious toleration.","C":"Rousseau wrote 'The Social Contract.'","D":"Diderot edited the 'Encyclopédie.'"},"connection":"Directly shapes modern constitutionalism."},
-  {"id":"mwh-rre-080","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Which Enlightenment thinker wrote 'The Social Contract' (1762), opening with 'Man is born free, and everywhere he is in chains'?","options":[{"id":"A","text":"Jean-Jacques Rousseau"},{"id":"B","text":"John Locke"},{"id":"C","text":"Voltaire"},{"id":"D","text":"Immanuel Kant"}],"correctOption":"A","explanations":{"A":"Correct. Rousseau emphasized popular sovereignty and the 'general will.'","B":"Locke wrote 'Two Treatises of Government.'","C":"Voltaire wrote 'Candide.'","D":"Kant wrote 'Critique of Pure Reason.'"},"connection":"Major intellectual inspiration for the French Revolution."},
-  {"id":"mwh-rre-081","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which French 'philosophe' championed freedom of speech and religious toleration and wrote the satirical novella 'Candide' (1759)?","options":[{"id":"A","text":"Voltaire"},{"id":"B","text":"Rousseau"},{"id":"C","text":"Diderot"},{"id":"D","text":"Montesquieu"}],"correctOption":"A","explanations":{"A":"Correct. Voltaire relentlessly attacked religious fanaticism and arbitrary royal censorship.","B":"Rousseau focused on education and the general will.","C":"Diderot edited the 'Encyclopédie.'","D":"Montesquieu analyzed constitutional systems."},"connection":"Most famous voice of the French Enlightenment."},
-  {"id":"mwh-rre-082","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who served as the chief editor of the massive 18th-century French 'Encyclopédie', designed to compile and spread Enlightenment knowledge?","options":[{"id":"A","text":"Denis Diderot"},{"id":"B","text":"Voltaire"},{"id":"C","text":"Jean-Jacques Rousseau"},{"id":"D","text":"Adam Smith"}],"correctOption":"A","explanations":{"A":"Correct. Diderot (with Jean le Rond d'Alembert) challenged traditional dogma by spreading scientific and secular knowledge.","B":"Voltaire contributed articles but was not chief editor.","C":"Rousseau contributed music articles.","D":"Smith was a Scottish economist."},"connection":"Flagship collaborative project of the Enlightenment."},
-  {"id":"mwh-rre-083","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB","UPSC"],"question":"Who wrote 'The Wealth of Nations' (1776), advocating 'laissez-faire' free-market capitalism?","options":[{"id":"A","text":"Adam Smith"},{"id":"B","text":"Karl Marx"},{"id":"C","text":"John Maynard Keynes"},{"id":"D","text":"David Ricardo"}],"correctOption":"A","explanations":{"A":"Correct. Smith argued that self-interest guided by the 'invisible hand' of market competition promotes prosperity.","B":"Marx wrote 'Das Kapital.'","C":"Keynes advocated state intervention in the 20th century.","D":"Ricardo wrote later on comparative advantage."},"connection":"Foundational text of classical economics."},
-  {"id":"mwh-rre-084","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which German philosopher wrote the famous 1784 essay 'What Is Enlightenment?', summarizing its motto as 'Sapere aude!' ('Dare to know!')?","options":[{"id":"A","text":"Immanuel Kant"},{"id":"B","text":"Georg Hegel"},{"id":"C","text":"Friedrich Nietzsche"},{"id":"D","text":"Karl Marx"}],"correctOption":"A","explanations":{"A":"Correct. Kant urged individuals to have the courage to use their own reason without external tutelage.","B":"Hegel was a 19th-century idealist philosopher.","C":"Nietzsche lived in the late 19th century.","D":"Marx lived in the 19th century."},"connection":"Classic definition of the Enlightenment."},
-  {"id":"mwh-rre-085","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which early feminist Enlightenment writer authored 'A Vindication of the Rights of Woman' (1792)?","options":[{"id":"A","text":"Mary Wollstonecraft"},{"id":"B","text":"Olympe de Gouges"},{"id":"C","text":"Madame de Staël"},{"id":"D","text":"Emilie du Châtelet"}],"correctOption":"A","explanations":{"A":"Correct. Wollstonecraft argued that women are not naturally inferior to men and deserve equal education and rights.","B":"Olympe de Gouges wrote the 'Declaration of the Rights of Woman' (1791) in France.","C":"Madame de Staël was a prominent salonnière and writer.","D":"Du Châtelet was a physicist and mathematician."},"connection":"Connects the Enlightenment to modern feminism (Unit VIII)."},
-  {"id":"mwh-rre-086","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which religious philosophy, popular among Enlightenment thinkers like Voltaire and Thomas Jefferson, viewed God as a 'watchmaker' who created the universe and let it run by natural laws?","options":[{"id":"A","text":"Deism"},{"id":"B","text":"Calvinism"},{"id":"C","text":"Atheism"},{"id":"D","text":"Pantheism"}],"correctOption":"A","explanations":{"A":"Correct. Deism accepted a rational creator while rejecting miracles and organized church dogma.","B":"Calvinism emphasized predestination and scripture.","C":"Atheism denies any creator.","D":"Pantheism equates God with the universe."},"connection":"Defines the dominant religious outlook of the Enlightenment."},
-  {"id":"mwh-rre-087","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"What social gatherings hosted primarily by wealthy French women served as the major meeting places for Enlightenment philosophes to debate ideas?","options":[{"id":"A","text":"Salons"},{"id":"B","text":"Guilds"},{"id":"C","text":"Monasteries"},{"id":"D","text":"Estates-General"}],"correctOption":"A","explanations":{"A":"Correct. Parisian salons (like Madame Geoffrin's) spread Enlightenment ideas alongside coffeehouses.","B":"Guilds were craft associations.","C":"Monasteries were religious communities.","D":"The Estates-General was a political assembly."},"connection":"Explains the social infrastructure of the Enlightenment."},
-  {"id":"mwh-rre-088","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Italian Enlightenment jurist wrote 'On Crimes and Punishments' (1764), arguing against torture and the death penalty?","options":[{"id":"A","text":"Cesare Beccaria"},{"id":"B","text":"Niccolò Machiavelli"},{"id":"C","text":"Galileo Galilei"},{"id":"D","text":"Giambattista Vico"}],"correctOption":"A","explanations":{"A":"Correct. Beccaria pioneered modern criminal justice reform and legal proportionality.","B":"Machiavelli lived during the Renaissance.","C":"Galileo was an astronomer.","D":"Vico was a philosopher of history."},"connection":"Major Enlightenment reform in law and justice."},
-  {"id":"mwh-rre-089","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which term refers to 18th-century absolute monarchs—such as Frederick the Great of Prussia and Catherine the Great of Russia—who adopted some Enlightenment reforms?","options":[{"id":"A","text":"Enlightened Despots"},{"id":"B","text":"Feudal Barons"},{"id":"C","text":"Constitutional Presidents"},{"id":"D","text":"Radical Jacobins"}],"correctOption":"A","explanations":{"A":"Correct. They promoted education, legal codification, and religious toleration while keeping absolute power.","B":"Incorrect term.","C":"Incorrect term.","D":"Jacobins were revolutionaries."},"connection":"Key political phenomenon of the 18th-century Enlightenment."},
-  {"id":"mwh-rre-090","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English monarch issued the Royal Charter establishing the Royal Society of London (1660) to promote experimental science?","options":[{"id":"A","text":"Charles II"},{"id":"B","text":"Henry VIII"},{"id":"C","text":"Elizabeth I"},{"id":"D","text":"George III"}],"correctOption":"A","explanations":{"A":"Correct. The Royal Society became a leading hub for Newton, Boyle, and Hooke.","B":"Henry VIII lived in the 16th century.","C":"Elizabeth I lived in the late 16th century.","D":"George III ruled in the late 18th century."},"connection":"Institutional milestone of the Scientific Revolution."},
-  {"id":"mwh-rre-091","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English physician discovered the circulation of blood in the human body (1628)?","options":[{"id":"A","text":"William Harvey"},{"id":"B","text":"Andreas Vesalius"},{"id":"C","text":"Edward Jenner"},{"id":"D","text":"Louis Pasteur"}],"correctOption":"A","explanations":{"A":"Correct. Harvey demonstrated that the heart acts as a pump circulating blood.","B":"Vesalius founded modern human anatomy (1543).","C":"Jenner developed the smallpox vaccine (1796).","D":"Pasteur developed germ theory in the 19th century."},"connection":"Major medical breakthrough of the Scientific Revolution."},
-  {"id":"mwh-rre-092","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who published 'De Humani Corporis Fabrica' (1543), pioneering accurate modern human anatomy through dissection?","options":[{"id":"A","text":"Andreas Vesalius"},{"id":"B","text":"William Harvey"},{"id":"C","text":"Galen"},{"id":"D","text":"Robert Hooke"}],"correctOption":"A","explanations":{"A":"Correct. Vesalius overturned ancient errors by Galen, the same year Copernicus published his astronomy book.","B":"Harvey discovered blood circulation.","C":"Galen was an ancient Roman physician.","D":"Hooke discovered cells using a microscope."},"connection":"Twin 1543 landmark alongside Copernicus."},
-  {"id":"mwh-rre-093","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Scottish Enlightenment philosopher challenged assumptions about cause-and-effect in 'A Treatise of Human Nature'?","options":[{"id":"A","text":"David Hume"},{"id":"B","text":"Adam Smith"},{"id":"C","text":"John Locke"},{"id":"D","text":"Thomas Hobbes"}],"correctOption":"A","explanations":{"A":"Correct. Hume's skepticism and empiricism famously awakened Immanuel Kant from his 'dogmatic slumber.'","B":"Smith focused on political economy.","C":"Locke was an English empiricist.","D":"Hobbes was a 17th-century political thinker."},"connection":"Leading figure of the Scottish Enlightenment."},
-  {"id":"mwh-rre-094","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English physician developed the world's first successful vaccine (against smallpox) in 1796?","options":[{"id":"A","text":"Edward Jenner"},{"id":"B","text":"Louis Pasteur"},{"id":"C","text":"Alexander Fleming"},{"id":"D","text":"William Harvey"}],"correctOption":"A","explanations":{"A":"Correct. Jenner used cowpox matter to confer immunity against smallpox.","B":"Pasteur lived in the 19th century.","C":"Fleming discovered penicillin in 1928.","D":"Harvey discovered blood circulation."},"connection":"Practical public-health triumph of the Enlightenment era."},
-  {"id":"mwh-rre-095","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which French economist and leader of the 'Physiocrats' argued that land/agriculture is the true source of national wealth and advocated laissez-faire?","options":[{"id":"A","text":"François Quesnay"},{"id":"B","text":"Adam Smith"},{"id":"C","text":"Jean-Baptiste Colbert"},{"id":"D","text":"Karl Marx"}],"correctOption":"A","explanations":{"A":"Correct. Quesnay's 'Tableau Économique' pioneered economic flow analysis and influenced Adam Smith.","B":"Smith was Scottish.","C":"Colbert was a French mercantilist.","D":"Marx was a 19th-century socialist."},"connection":"Precursor to Adam Smith's free-market economics."},
-  {"id":"mwh-rre-096","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Who wrote the monumental 18th-century historical work 'The History of the Decline and Fall of the Roman Empire'?","options":[{"id":"A","text":"Edward Gibbon"},{"id":"B","text":"Voltaire"},{"id":"C","text":"David Hume"},{"id":"D","text":"Leopold von Ranke"}],"correctOption":"A","explanations":{"A":"Correct. Gibbon's critical, secular use of primary sources exemplifies Enlightenment historiography.","B":"Voltaire wrote 'The Age of Louis XIV.'","C":"Hume wrote 'The History of England.'","D":"Ranke lived in the 19th century."},"connection":"Directly connects to Unit IX (Enlightenment Historiography)."},
-  {"id":"mwh-rre-097","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Enlightenment ruler of Prussia called himself the 'First Servant of the State' and corresponded closely with Voltaire?","options":[{"id":"A","text":"Frederick II (Frederick the Great)"},{"id":"B","text":"Louis XIV"},{"id":"C","text":"Philip II"},{"id":"D","text":"Charles V"}],"correctOption":"A","explanations":{"A":"Correct. Frederick II promoted religious toleration and legal reform while strengthening Prussia's military.","B":"Louis XIV ruled France.","C":"Philip II ruled Spain.","D":"Charles V was Holy Roman Emperor."},"connection":"Textbook example of an Enlightened Despot."},
-  {"id":"mwh-rre-098","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which English scientist coined the term 'cell' after observing cork under a microscope in 'Micrographia' (1665)?","options":[{"id":"A","text":"Robert Hooke"},{"id":"B","text":"Antonie van Leeuwenhoek"},{"id":"C","text":"Robert Boyle"},{"id":"D","text":"Isaac Newton"}],"correctOption":"A","explanations":{"A":"Correct. Hooke's microscopic drawings opened up a previously invisible world.","B":"Leeuwenhoek observed living microorganisms ('animalcules').","C":"Boyle studied gas laws.","D":"Newton studied physics and calculus."},"connection":"Key breakthrough of 17th-century experimental science."},
-  {"id":"mwh-rre-099","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Low","exams":["JKPSC","JKSSB"],"question":"Which Enlightenment principle holds that all humans are endowed with inherent rights simply by being human, independent of royal grant?","options":[{"id":"A","text":"Natural Rights"},{"id":"B","text":"Divine Right of Kings"},{"id":"C","text":"Mercantilism"},{"id":"D","text":"Ultramontanism"}],"correctOption":"A","explanations":{"A":"Correct. Natural rights directly inspired the American (1776) and French (1789) Declarations of Rights.","B":"Divine Right justified absolute monarchy.","C":"Mercantilism was economic.","D":"Ultramontanism emphasized supreme papal authority."},"connection":"Core political legacy of the Enlightenment."},
-  {"id":"mwh-rre-100","unit":"Renaissance, Reformation and Enlightenment","difficulty":"Medium","exams":["JKPSC","UPSC"],"question":"How did the Renaissance, Reformation, and Enlightenment collectively transform Europe between 1350 and 1800?","options":[{"id":"A","text":"They shifted authority away from unchallenged medieval dogma toward humanism, individual conscience, scientific reason, and constitutional government"},{"id":"B","text":"They restored feudal serfdom across Western Europe"},{"id":"C","text":"They ended global exploration and printing"},{"id":"D","text":"They abolished secular universities"}],"correctOption":"A","explanations":{"A":"Correct. Together, these three movements forged the intellectual and political foundations of the modern world.","B":"Feudalism declined.","C":"Printing and exploration expanded.","D":"Universities grew more secular and scientific."},"connection":"Synthesizes the full arc of Unit 2 (Modern Transformations)."}
+  {
+    "id": "mwh-rre-001",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "In which country did the Renaissance first originate during the 14th century?",
+    "options": [
+      {
+        "id": "A",
+        "text": "England"
+      },
+      {
+        "id": "B",
+        "text": "France"
+      },
+      {
+        "id": "C",
+        "text": "Germany"
+      },
+      {
+        "id": "D",
+        "text": "Italy"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "The English Renaissance peaked during the Tudor and Elizabethan eras.",
+      "B": "France adopted Renaissance ideas later in the late 15th and 16th centuries.",
+      "C": "The Northern Renaissance spread to Germany later than Italy.",
+      "D": "Correct. Wealthy Italian city-states like Florence, Venice, and Genoa spearheaded the revival of classical learning."
+    },
+    "connection": "Standard opening question on the origins of the Renaissance."
+  },
+  {
+    "id": "mwh-rre-002",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "The French word 'Renaissance' literally means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reform"
+      },
+      {
+        "id": "B",
+        "text": "Reason"
+      },
+      {
+        "id": "C",
+        "text": "Rebirth"
+      },
+      {
+        "id": "D",
+        "text": "Revolt"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Reform refers primarily to the religious Reformation.",
+      "B": "Reason is the hallmark of the later Enlightenment.",
+      "C": "Correct. It signifies the 'rebirth' of classical Greek and Roman art, literature, and humanist learning.",
+      "D": "Revolt implies political rebellion."
+    },
+    "connection": "Core definition of the period."
+  },
+  {
+    "id": "mwh-rre-003",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Who is widely regarded as the 'Father of Humanism' during the Italian Renaissance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Francesco Petrarch"
+      },
+      {
+        "id": "B",
+        "text": "Desiderius Erasmus"
+      },
+      {
+        "id": "C",
+        "text": "Dante Alighieri"
+      },
+      {
+        "id": "D",
+        "text": "Niccolò Machiavelli"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Petrarch championed the study of classical Latin manuscripts and human-centered scholarship.",
+      "B": "Erasmus was the leading figure of Christian Humanism in Northern Europe.",
+      "C": "Dante was a towering poet of the late medieval/early Renaissance transition.",
+      "D": "Machiavelli is known as the father of modern political science."
+    },
+    "connection": "Frequently asked in JKPSC and university history exams."
+  },
+  {
+    "id": "mwh-rre-004",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which wealthy banking family ruled Florence and became the most prominent patrons of Renaissance art and architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Bourbon family"
+      },
+      {
+        "id": "B",
+        "text": "The Borgia family"
+      },
+      {
+        "id": "C",
+        "text": "The Habsburg family"
+      },
+      {
+        "id": "D",
+        "text": "The Medici family"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "The Bourbons ruled France.",
+      "B": "The Borgias were a Spanish-Italian papal family.",
+      "C": "The Habsburgs ruled Austria and Spain.",
+      "D": "Correct. Cosimo and Lorenzo de' Medici funded artists such as Michelangelo, Donatello, and Botticelli."
+    },
+    "connection": "Explains the economic patronage behind Florentine art."
+  },
+  {
+    "id": "mwh-rre-005",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who invented the movable-type mechanical printing press in Europe around 1440–1450?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galileo Galilei"
+      },
+      {
+        "id": "B",
+        "text": "Johannes Gutenberg"
+      },
+      {
+        "id": "C",
+        "text": "William Caxton"
+      },
+      {
+        "id": "D",
+        "text": "Leonardo da Vinci"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Galileo was a 17th-century astronomer.",
+      "B": "Correct. Gutenberg's press in Mainz revolutionized the spread of Renaissance, Reformation, and Enlightenment ideas.",
+      "C": "William Caxton introduced printing to England in 1476.",
+      "D": "Da Vinci was an Italian polymath and artist."
+    },
+    "connection": "Crucial technological catalyst for all three movements."
+  },
+  {
+    "id": "mwh-rre-006",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which of the following was painted by Leonardo da Vinci?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Night Watch"
+      },
+      {
+        "id": "B",
+        "text": "The Birth of Venus"
+      },
+      {
+        "id": "C",
+        "text": "The School of Athens"
+      },
+      {
+        "id": "D",
+        "text": "The Last Supper and Mona Lisa"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "'The Night Watch' was painted by Rembrandt.",
+      "B": "'The Birth of Venus' was painted by Sandro Botticelli.",
+      "C": "'The School of Athens' was painted by Raphael.",
+      "D": "Correct. Both 'The Last Supper' and the 'Mona Lisa' are iconic masterpieces by Leonardo da Vinci."
+    },
+    "connection": "Classic Renaissance art identification."
+  },
+  {
+    "id": "mwh-rre-007",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who painted the famous frescoes on the ceiling of the Sistine Chapel in the Vatican?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Raphael"
+      },
+      {
+        "id": "B",
+        "text": "Titian"
+      },
+      {
+        "id": "C",
+        "text": "Michelangelo"
+      },
+      {
+        "id": "D",
+        "text": "Donatello"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Raphael painted the Vatican Stanze, including 'The School of Athens.'",
+      "B": "Titian was a master of the Venetian school.",
+      "C": "Correct. Michelangelo painted the Sistine Chapel ceiling (1508–1512) under Pope Julius II.",
+      "D": "Donatello was primarily a sculptor."
+    },
+    "connection": "High-yield art history fact."
+  },
+  {
+    "id": "mwh-rre-008",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who sculpted the famous marble statue of 'David' (1501–1504) standing in Florence and the 'Pietà' in Rome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bernini"
+      },
+      {
+        "id": "B",
+        "text": "Ghiberti"
+      },
+      {
+        "id": "C",
+        "text": "Brunelleschi"
+      },
+      {
+        "id": "D",
+        "text": "Michelangelo"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Bernini was a 17th-century Baroque sculptor.",
+      "B": "Ghiberti sculpted the bronze Gates of Paradise.",
+      "C": "Brunelleschi designed the dome of Florence Cathedral.",
+      "D": "Correct. Michelangelo carved both masterpieces of High Renaissance sculpture."
+    },
+    "connection": "Defines High Renaissance sculpture."
+  },
+  {
+    "id": "mwh-rre-009",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Renaissance painter created the famous Vatican fresco 'The School of Athens'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Botticelli"
+      },
+      {
+        "id": "B",
+        "text": "Raphael"
+      },
+      {
+        "id": "C",
+        "text": "Michelangelo"
+      },
+      {
+        "id": "D",
+        "text": "Caravaggio"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Botticelli painted 'Primavera' and 'The Birth of Venus.'",
+      "B": "Correct. Raphael depicted classical philosophers like Plato and Aristotle using linear perspective.",
+      "C": "Michelangelo painted the Sistine Chapel ceiling.",
+      "D": "Caravaggio was a Baroque painter."
+    },
+    "connection": "Visual symbol of classical revival during the Renaissance."
+  },
+  {
+    "id": "mwh-rre-010",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who wrote the influential political treatise 'The Prince' (1513)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giovanni Boccaccio"
+      },
+      {
+        "id": "B",
+        "text": "Baldesar Castiglione"
+      },
+      {
+        "id": "C",
+        "text": "Thomas More"
+      },
+      {
+        "id": "D",
+        "text": "Niccolò Machiavelli"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Boccaccio wrote 'The Decameron.'",
+      "B": "Castiglione wrote 'The Book of the Courtier.'",
+      "C": "Thomas More wrote 'Utopia' (1516).",
+      "D": "Correct. Machiavelli separated politics from traditional Christian morality, advising rulers to be pragmatic."
+    },
+    "connection": "Foundational text of modern political realism."
+  },
+  {
+    "id": "mwh-rre-011",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English humanist wrote 'Utopia' (1516), imagining an ideal society with communal property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Francis Bacon"
+      },
+      {
+        "id": "B",
+        "text": "John Milton"
+      },
+      {
+        "id": "C",
+        "text": "Sir Thomas More"
+      },
+      {
+        "id": "D",
+        "text": "William Shakespeare"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Francis Bacon championed the scientific method.",
+      "B": "Milton wrote 'Paradise Lost.'",
+      "C": "Correct. More's 'Utopia' critiqued early modern European social and economic injustices.",
+      "D": "Shakespeare was a playwright and poet."
+    },
+    "connection": "Major work of Northern Christian Humanism."
+  },
+  {
+    "id": "mwh-rre-012",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who wrote the satirical book 'The Praise of Folly' (1509), criticizing corruption among the clergy and Church officials?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Desiderius Erasmus"
+      },
+      {
+        "id": "B",
+        "text": "Martin Luther"
+      },
+      {
+        "id": "C",
+        "text": "John Calvin"
+      },
+      {
+        "id": "D",
+        "text": "Thomas Hobbes"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Erasmus used sharp satire to urge moral reform within the Catholic Church.",
+      "B": "Luther launched the Protestant Reformation in 1517.",
+      "C": "Calvin authored 'Institutes of the Christian Religion.'",
+      "D": "Hobbes wrote 'Leviathan.'"
+    },
+    "connection": "Bridges the Northern Renaissance and the Protestant Reformation."
+  },
+  {
+    "id": "mwh-rre-013",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who authored 'The Divine Comedy' in vernacular Italian rather than Latin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dante Alighieri"
+      },
+      {
+        "id": "B",
+        "text": "Petrarch"
+      },
+      {
+        "id": "C",
+        "text": "Geoffrey Chaucer"
+      },
+      {
+        "id": "D",
+        "text": "Ariosto"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Dante's masterpiece helped establish Tuscan Italian as a major literary language.",
+      "B": "Petrarch is famous for his sonnets to Laura.",
+      "C": "Chaucer wrote 'The Canterbury Tales' in Middle English.",
+      "D": "Ariosto wrote 'Orlando Furioso.'"
+    },
+    "connection": "Shows the rise of vernacular literature."
+  },
+  {
+    "id": "mwh-rre-014",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who wrote 'The Decameron', a collection of 100 stories set during the Black Death in Florence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dante Alighieri"
+      },
+      {
+        "id": "B",
+        "text": "Petrarch"
+      },
+      {
+        "id": "C",
+        "text": "Giovanni Boccaccio"
+      },
+      {
+        "id": "D",
+        "text": "Machiavelli"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Dante wrote 'The Divine Comedy.'",
+      "B": "Petrarch wrote lyric poetry and letters.",
+      "C": "Correct. Boccaccio captured realistic, secular human life in vernacular Italian prose.",
+      "D": "Machiavelli wrote political treatises."
+    },
+    "connection": "Early milestone of secular humanist prose."
+  },
+  {
+    "id": "mwh-rre-015",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English poet and playwright wrote 'The Canterbury Tales' in the late 14th century?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edmund Spenser"
+      },
+      {
+        "id": "B",
+        "text": "Geoffrey Chaucer"
+      },
+      {
+        "id": "C",
+        "text": "Christopher Marlowe"
+      },
+      {
+        "id": "D",
+        "text": "William Shakespeare"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Spenser wrote 'The Faerie Queene.'",
+      "B": "Correct. Chaucer is often called the 'Father of English Literature' for elevating Middle English.",
+      "C": "Marlowe was an Elizabethan dramatist.",
+      "D": "Shakespeare lived in the late 16th–early 17th centuries."
+    },
+    "connection": "Key precursor to the English Renaissance."
+  },
+  {
+    "id": "mwh-rre-016",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which architect engineered the massive dome of the Florence Cathedral (Il Duomo)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leon Battista Alberti"
+      },
+      {
+        "id": "B",
+        "text": "Filippo Brunelleschi"
+      },
+      {
+        "id": "C",
+        "text": "Donato Bramante"
+      },
+      {
+        "id": "D",
+        "text": "Andrea Palladio"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Alberti was a major Renaissance architectural theorist.",
+      "B": "Correct. Brunelleschi also formalized linear perspective in Renaissance art.",
+      "C": "Bramante designed the original plan for St. Peter's Basilica.",
+      "D": "Palladio was a renowned Venetian architect."
+    },
+    "connection": "Defines Early Renaissance architectural engineering."
+  },
+  {
+    "id": "mwh-rre-017",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What artistic technique was perfected during the Renaissance to create the illusion of three-dimensional depth on a flat surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cubism"
+      },
+      {
+        "id": "B",
+        "text": "Pointillism"
+      },
+      {
+        "id": "C",
+        "text": "Impressionism"
+      },
+      {
+        "id": "D",
+        "text": "Linear perspective"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Cubism emerged in the early 20th century.",
+      "B": "Pointillism appeared in the late 19th century.",
+      "C": "Impressionism developed in 19th-century France.",
+      "D": "Correct. Using a vanishing point and mathematical ratios gave paintings realistic depth."
+    },
+    "connection": "Distinguishes Renaissance art from flat medieval art."
+  },
+  {
+    "id": "mwh-rre-018",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Italian artist painted 'The Birth of Venus' and 'Primavera'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giotto"
+      },
+      {
+        "id": "B",
+        "text": "Sandro Botticelli"
+      },
+      {
+        "id": "C",
+        "text": "Leonardo da Vinci"
+      },
+      {
+        "id": "D",
+        "text": "Masaccio"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Giotto was an early 14th-century proto-Renaissance painter.",
+      "B": "Correct. Botticelli drew heavily on classical Greco-Roman mythology.",
+      "C": "Da Vinci painted 'Mona Lisa' and 'The Last Supper.'",
+      "D": "Masaccio pioneered perspective in fresco painting."
+    },
+    "connection": "Iconic example of mythological revival in Florence."
+  },
+  {
+    "id": "mwh-rre-019",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who wrote 'The Book of the Courtier' (1528), describing the ideal manners and education of a Renaissance gentleman?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pico della Mirandola"
+      },
+      {
+        "id": "B",
+        "text": "Niccolò Machiavelli"
+      },
+      {
+        "id": "C",
+        "text": "Baldesar Castiglione"
+      },
+      {
+        "id": "D",
+        "text": "Lorenzo Valla"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Pico della Mirandola wrote 'Oration on the Dignity of Man.'",
+      "B": "Machiavelli focused on statecraft.",
+      "C": "Correct. Castiglione's work shaped courtly etiquette across Europe.",
+      "D": "Lorenzo Valla used philology to expose the 'Donation of Constantine.'"
+    },
+    "connection": "Defines the social ideal of the 'Renaissance Man.'"
+  },
+  {
+    "id": "mwh-rre-020",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Medium",
+    "exams": [
+      "JKPSC",
+      "UPSC"
+    ],
+    "question": "Which humanist scholar proved in 1440 through philological analysis that the 'Donation of Constantine' was a medieval forgery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giovanni Pico"
+      },
+      {
+        "id": "B",
+        "text": "Lorenzo Valla"
+      },
+      {
+        "id": "C",
+        "text": "Francesco Petrarch"
+      },
+      {
+        "id": "D",
+        "text": "Erasmus"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Pico wrote on human dignity and philosophy.",
+      "B": "Correct. Valla showed the Latin used in the document belonged to the 8th century, not the 4th century.",
+      "C": "Petrarch lived in the 14th century.",
+      "D": "Erasmus edited the Greek New Testament."
+    },
+    "connection": "Classic example of Renaissance critical historical method."
+  },
+  {
+    "id": "mwh-rre-021",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Medium",
+    "exams": [
+      "JKPSC",
+      "UPSC"
+    ],
+    "question": "Who delivered the famous 'Oration on the Dignity of Man' (1486), often called the 'Manifesto of the Renaissance'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Marsilio Ficino"
+      },
+      {
+        "id": "B",
+        "text": "Thomas More"
+      },
+      {
+        "id": "C",
+        "text": "Niccolò Machiavelli"
+      },
+      {
+        "id": "D",
+        "text": "Giovanni Pico della Mirandola"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Ficino led the Platonic Academy in Florence.",
+      "B": "More wrote 'Utopia.'",
+      "C": "Machiavelli focused on political power.",
+      "D": "Correct. Pico celebrated human free will and the boundless potential for intellectual growth."
+    },
+    "connection": "Core philosophical text of Italian Humanism."
+  },
+  {
+    "id": "mwh-rre-022",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Spanish novelist wrote 'Don Quixote' (1605), often considered the first modern European novel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lope de Vega"
+      },
+      {
+        "id": "B",
+        "text": "Miguel de Cervantes"
+      },
+      {
+        "id": "C",
+        "text": "El Greco"
+      },
+      {
+        "id": "D",
+        "text": "Ignatius of Loyola"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Lope de Vega was a prolific Spanish playwright.",
+      "B": "Correct. Cervantes satirized medieval chivalry through the adventures of Don Quixote.",
+      "C": "El Greco was a painter in Spain.",
+      "D": "Ignatius of Loyola founded the Jesuits."
+    },
+    "connection": "Major literary landmark of the late Renaissance."
+  },
+  {
+    "id": "mwh-rre-023",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Flemish painter pioneered the use of oil paints and is famous for 'The Arnolfini Portrait'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hans Holbein"
+      },
+      {
+        "id": "B",
+        "text": "Jan van Eyck"
+      },
+      {
+        "id": "C",
+        "text": "Albrecht Dürer"
+      },
+      {
+        "id": "D",
+        "text": "Pieter Bruegel"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Holbein painted portraits at Henry VIII's court.",
+      "B": "Correct. Van Eyck's mastery of oil glazing transformed Northern Renaissance painting.",
+      "C": "Dürer was a German master of engravings and paintings.",
+      "D": "Bruegel depicted everyday peasant life."
+    },
+    "connection": "Hallmark of the Northern Renaissance."
+  },
+  {
+    "id": "mwh-rre-024",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which German Renaissance artist is best known for his exquisite woodcuts, engravings, and self-portraits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Albrecht Dürer"
+      },
+      {
+        "id": "B",
+        "text": "Lucas Cranach"
+      },
+      {
+        "id": "C",
+        "text": "Jan van Eyck"
+      },
+      {
+        "id": "D",
+        "text": "Matthias Grünewald"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Dürer brought Italian Renaissance proportion and perspective to Germany.",
+      "B": "Cranach was closely associated with Martin Luther.",
+      "C": "Van Eyck was Flemish.",
+      "D": "Grünewald painted the Isenheim Altarpiece."
+    },
+    "connection": "Leading figure of the German Renaissance."
+  },
+  {
+    "id": "mwh-rre-025",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which French Renaissance writer authored the satirical novels 'Gargantua and Pantagruel'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Michel de Montaigne"
+      },
+      {
+        "id": "B",
+        "text": "François Rabelais"
+      },
+      {
+        "id": "C",
+        "text": "Voltaire"
+      },
+      {
+        "id": "D",
+        "text": "Molière"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Montaigne invented the modern personal essay.",
+      "B": "Correct. Rabelais used humor and grotesque exaggeration to critique medieval scholasticism and clergy.",
+      "C": "Voltaire was an 18th-century Enlightenment writer.",
+      "D": "Molière was a 17th-century comic playwright."
+    },
+    "connection": "Key figure in the French Renaissance."
+  },
+  {
+    "id": "mwh-rre-026",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Medium",
+    "exams": [
+      "JKPSC",
+      "UPSC"
+    ],
+    "question": "Who pioneered the modern 'Essay' as a literary form in 16th-century France?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Francis Bacon"
+      },
+      {
+        "id": "B",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "id": "C",
+        "text": "Michel de Montaigne"
+      },
+      {
+        "id": "D",
+        "text": "René Descartes"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Bacon later popularized essays in English.",
+      "B": "Rousseau belonged to the Enlightenment.",
+      "C": "Correct. Montaigne published his 'Essais' in 1580, exploring skepticism and self-reflection.",
+      "D": "Descartes was a 17th-century rationalist philosopher."
+    },
+    "connection": "Major contribution to modern literary prose."
+  },
+  {
+    "id": "mwh-rre-027",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which event in 1453 accelerated the Renaissance in Italy by driving Greek scholars and classical manuscripts westward?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Defeat of the Spanish Armada"
+      },
+      {
+        "id": "B",
+        "text": "The Battle of Hastings"
+      },
+      {
+        "id": "C",
+        "text": "The Peace of Westphalia"
+      },
+      {
+        "id": "D",
+        "text": "The Fall of Constantinople"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "The Spanish Armada was defeated in 1588.",
+      "B": "The Battle of Hastings occurred in 1066.",
+      "C": "Westphalia was signed in 1648.",
+      "D": "Correct. Byzantine scholars fled to Italian cities, bringing ancient Greek texts and knowledge."
+    },
+    "connection": "Links the Fall of Constantinople to both Explorations and the Renaissance."
+  },
+  {
+    "id": "mwh-rre-028",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What core value of the Renaissance emphasized the worth, potential, and achievements of human beings in the present world?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Feudalism"
+      },
+      {
+        "id": "B",
+        "text": "Humanism (and Secularism)"
+      },
+      {
+        "id": "C",
+        "text": "Scholasticism"
+      },
+      {
+        "id": "D",
+        "text": "Monasticism"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Feudalism was the medieval social-economic order.",
+      "B": "Correct. Humanism shifted focus from purely otherworldly theology to human history, literature, and life on Earth.",
+      "C": "Scholasticism was the dominant medieval university method.",
+      "D": "Monasticism emphasized withdrawal from worldly life."
+    },
+    "connection": "Central intellectual shift of the Renaissance."
+  },
+  {
+    "id": "mwh-rre-029",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Swiss historian wrote the classic 19th-century interpretation 'The Civilization of the Renaissance in Italy' (1860)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "E. H. Carr"
+      },
+      {
+        "id": "B",
+        "text": "Fernand Braudel"
+      },
+      {
+        "id": "C",
+        "text": "Jacob Burckhardt"
+      },
+      {
+        "id": "D",
+        "text": "Leopold von Ranke"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "E. H. Carr wrote 'What Is History?'.",
+      "B": "Braudel was a leader of the Annales School.",
+      "C": "Correct. Burckhardt famously framed the Renaissance as the sharp birth of modern individualism.",
+      "D": "Ranke emphasized archival political history."
+    },
+    "connection": "High-yield historiography question for JKPSC Assistant Professor."
+  },
+  {
+    "id": "mwh-rre-030",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who sculpted the bronze doors of the Florence Baptistery, which Michelangelo dubbed the 'Gates of Paradise'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Donatello"
+      },
+      {
+        "id": "B",
+        "text": "Verrocchio"
+      },
+      {
+        "id": "C",
+        "text": "Lorenzo Ghiberti"
+      },
+      {
+        "id": "D",
+        "text": "Cellini"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Donatello sculpted the bronze 'David.'",
+      "B": "Verrocchio was Leonardo da Vinci's teacher.",
+      "C": "Correct. Ghiberti worked on the gilded bronze relief panels for over two decades.",
+      "D": "Cellini was a Mannerist goldsmith and sculptor."
+    },
+    "connection": "Landmark work of Early Renaissance sculpture."
+  },
+  {
+    "id": "mwh-rre-031",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who was the first major European painter of the early 14th century to move away from flat Byzantine style toward naturalistic emotion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Titian"
+      },
+      {
+        "id": "B",
+        "text": "Raphael"
+      },
+      {
+        "id": "C",
+        "text": "Rubens"
+      },
+      {
+        "id": "D",
+        "text": "Giotto di Bondone"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Titian was a 16th-century Venetian painter.",
+      "B": "Raphael lived in the High Renaissance.",
+      "C": "Rubens was a 17th-century Baroque painter.",
+      "D": "Correct. Giotto's frescoes in Padua gave human figures weight, volume, and natural emotion."
+    },
+    "connection": "Regarded as a forerunner of Renaissance painting."
+  },
+  {
+    "id": "mwh-rre-032",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Elizabethan playwright is regarded as the greatest dramatist of the English Renaissance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "John Donne"
+      },
+      {
+        "id": "B",
+        "text": "Ben Jonson"
+      },
+      {
+        "id": "C",
+        "text": "Alexander Pope"
+      },
+      {
+        "id": "D",
+        "text": "William Shakespeare"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "John Donne was a metaphysical poet.",
+      "B": "Ben Jonson was a prominent contemporary dramatist.",
+      "C": "Alexander Pope was an 18th-century poet.",
+      "D": "Correct. Shakespeare's plays ('Hamlet,' 'Macbeth,' 'Othello') captured the full depth of Renaissance humanism."
+    },
+    "connection": "Pinnacle of the English literary Renaissance."
+  },
+  {
+    "id": "mwh-rre-033",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What was the primary difference between the Italian Renaissance and the Northern Renaissance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Northern Renaissance placed stronger emphasis on Christian religious reform and social ethics"
+      },
+      {
+        "id": "B",
+        "text": "The Northern Renaissance occurred in the 12th century"
+      },
+      {
+        "id": "C",
+        "text": "The Italian Renaissance ignored classical art"
+      },
+      {
+        "id": "D",
+        "text": "The Northern Renaissance rejected the printing press"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Thinkers like Erasmus and Thomas More blended humanism with Christian renewal ('Christian Humanism').",
+      "B": "It occurred later, in the 15th–16th centuries.",
+      "C": "Italy heavily revived classical art.",
+      "D": "Northern Europe rapidly embraced the printing press."
+    },
+    "connection": "Common comparative exam question."
+  },
+  {
+    "id": "mwh-rre-034",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who wrote the epic poem 'The Faerie Queene' celebrating Queen Elizabeth I?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edmund Spenser"
+      },
+      {
+        "id": "B",
+        "text": "Geoffrey Chaucer"
+      },
+      {
+        "id": "C",
+        "text": "John Milton"
+      },
+      {
+        "id": "D",
+        "text": "Sir Philip Sidney"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Spenser's allegorical epic is a cornerstone of Elizabethan literature.",
+      "B": "Chaucer lived in the 14th century.",
+      "C": "Milton wrote 'Paradise Lost' in the 17th century.",
+      "D": "Sidney wrote 'Astrophel and Stella.'"
+    },
+    "connection": "Key English Renaissance literary work."
+  },
+  {
+    "id": "mwh-rre-035",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Venetian painter became famous in the High Renaissance for his rich use of color and portraits of European monarchs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cimabue"
+      },
+      {
+        "id": "B",
+        "text": "Giotto"
+      },
+      {
+        "id": "C",
+        "text": "Titian"
+      },
+      {
+        "id": "D",
+        "text": "Masaccio"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Cimabue was late 13th century.",
+      "B": "Giotto was early 14th century.",
+      "C": "Correct. Titian (Tiziano Vecellio) was the dominant master of the 16th-century Venetian school.",
+      "D": "Masaccio worked in 15th-century Florence."
+    },
+    "connection": "Completes the major Italian Renaissance artistic centers."
+  },
+  {
+    "id": "mwh-rre-036",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Which German monk initiated the Protestant Reformation in October 1517 by posting his 'Ninety-Five Theses' in Wittenberg?",
+    "options": [
+      {
+        "id": "A",
+        "text": "John Calvin"
+      },
+      {
+        "id": "B",
+        "text": "Huldrych Zwingli"
+      },
+      {
+        "id": "C",
+        "text": "Martin Luther"
+      },
+      {
+        "id": "D",
+        "text": "John Knox"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Calvin led the Reformation in Geneva.",
+      "B": "Zwingli led the Reformation in Zurich.",
+      "C": "Correct. Luther protested the sale of indulgences and called for theological debate.",
+      "D": "John Knox brought Calvinism to Scotland."
+    },
+    "connection": "Iconic starting event of the Protestant Reformation."
+  },
+  {
+    "id": "mwh-rre-037",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What controversial Catholic practice directly provoked Martin Luther to write the Ninety-Five Theses in 1517?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The abolition of monasteries"
+      },
+      {
+        "id": "B",
+        "text": "Clerical marriage"
+      },
+      {
+        "id": "C",
+        "text": "The sale of indulgences"
+      },
+      {
+        "id": "D",
+        "text": "Vernacular Bible translations"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Monasteries were dissolved later in Protestant territories.",
+      "B": "Luther later supported clerical marriage.",
+      "C": "Correct. Johann Tetzel sold indulgences—certificates claiming to reduce temporal punishment for sins—to fund St. Peter's Basilica.",
+      "D": "Luther supported translating the Bible into German."
+    },
+    "connection": "Direct trigger of the Reformation."
+  },
+  {
+    "id": "mwh-rre-038",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which of the following summarizes Martin Luther's core theological doctrine regarding salvation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Salvation solely through papal decree"
+      },
+      {
+        "id": "B",
+        "text": "Salvation through buying indulgences"
+      },
+      {
+        "id": "C",
+        "text": "Salvation through pilgrimages and relics"
+      },
+      {
+        "id": "D",
+        "text": "Justification by faith alone (Sola Fide)"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "He rejected absolute papal authority.",
+      "B": "He strongly opposed indulgences.",
+      "C": "He rejected reliance on relics and good works for salvation.",
+      "D": "Correct. Luther taught that salvation is a free gift of God received through faith alone, alongside 'Sola Scriptura' (Scripture alone)."
+    },
+    "connection": "Essential doctrinal distinction of Lutheranism."
+  },
+  {
+    "id": "mwh-rre-039",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "At which imperial assembly in 1521 did Martin Luther refuse to recant his writings before Emperor Charles V?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diet of Speyer"
+      },
+      {
+        "id": "B",
+        "text": "Council of Trent"
+      },
+      {
+        "id": "C",
+        "text": "Council of Nicaea"
+      },
+      {
+        "id": "D",
+        "text": "Diet of Worms"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "At the Diet of Speyer (1529), the term 'Protestant' originated.",
+      "B": "The Council of Trent (1545–1563) led the Counter-Reformation.",
+      "C": "Nicaea occurred in 325 CE.",
+      "D": "Correct. Declared an outlaw by the Edict of Worms, Luther was sheltered by Frederick the Wise of Saxony."
+    },
+    "connection": "Pivotal moment in early Reformation history."
+  },
+  {
+    "id": "mwh-rre-040",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English king broke away from the Roman Catholic Church in 1534 through the Act of Supremacy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "James II"
+      },
+      {
+        "id": "B",
+        "text": "Edward VI"
+      },
+      {
+        "id": "C",
+        "text": "Henry VIII"
+      },
+      {
+        "id": "D",
+        "text": "Charles I"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "James II was deposed in 1688.",
+      "B": "Edward VI pushed England toward fuller Protestantism.",
+      "C": "Correct. When Pope Clement VII refused to annul his marriage to Catherine of Aragon, Henry VIII made himself Supreme Head of the Church of England.",
+      "D": "Charles I was executed in 1649."
+    },
+    "connection": "Origin of the Anglican Reformation."
+  },
+  {
+    "id": "mwh-rre-041",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who founded Calvinism in Geneva and wrote 'Institutes of the Christian Religion' (1536)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "John Wycliffe"
+      },
+      {
+        "id": "B",
+        "text": "John Calvin"
+      },
+      {
+        "id": "C",
+        "text": "John Hus"
+      },
+      {
+        "id": "D",
+        "text": "Martin Luther"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "John Wycliffe was a 14th-century English reformer.",
+      "B": "Correct. Calvin established a strict theocratic governance model in Geneva.",
+      "C": "John Hus was a 15th-century Bohemian reformer.",
+      "D": "Luther founded Lutheranism in Germany."
+    },
+    "connection": "Second major branch of the Protestant Reformation."
+  },
+  {
+    "id": "mwh-rre-042",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which central doctrine of John Calvin teaches that God has already decided who will be saved and who will be damned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Papal Infallibility"
+      },
+      {
+        "id": "B",
+        "text": "Transubstantiation"
+      },
+      {
+        "id": "C",
+        "text": "Purgatory"
+      },
+      {
+        "id": "D",
+        "text": "Predestination"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Papal infallibility is a Catholic doctrine.",
+      "B": "Transubstantiation is a Catholic Eucharistic doctrine.",
+      "C": "Protestants rejected Purgatory.",
+      "D": "Correct. Predestination shaped Calvinist discipline and later influenced Max Weber's thesis on the 'Protestant Ethic.'"
+    },
+    "connection": "Key theological concept tested in JKPSC and sociology/history exams."
+  },
+  {
+    "id": "mwh-rre-043",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which 1555 settlement allowed German princes to choose either Catholicism or Lutheranism for their own territories ('Cuius regio, eius religio')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peace of Augsburg"
+      },
+      {
+        "id": "B",
+        "text": "Treaty of Tordesillas"
+      },
+      {
+        "id": "C",
+        "text": "Peace of Westphalia"
+      },
+      {
+        "id": "D",
+        "text": "Edict of Nantes"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Peace of Augsburg legally recognized Lutheranism in the Holy Roman Empire, though it excluded Calvinism.",
+      "B": "Tordesillas (1494) divided colonial territories.",
+      "C": "Westphalia (1648) ended the Thirty Years' War and included Calvinism.",
+      "D": "The Edict of Nantes (1598) granted toleration to French Huguenots."
+    },
+    "connection": "Major political outcome of the German Reformation."
+  },
+  {
+    "id": "mwh-rre-044",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Catholic Church assembly (1545–1563) spearheaded the Counter-Reformation by reforming clerical abuses while reaffirming core Catholic doctrines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Council of Trent"
+      },
+      {
+        "id": "B",
+        "text": "Council of Constance"
+      },
+      {
+        "id": "C",
+        "text": "Synod of Dort"
+      },
+      {
+        "id": "D",
+        "text": "Diet of Worms"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Council of Trent banned the sale of indulgences, improved seminaries, and upheld salvation by both faith and good works.",
+      "B": "Constance (1414–1418) ended the Western Schism.",
+      "C": "Dort (1618–1619) was a Calvinist synod.",
+      "D": "Worms condemned Luther in 1521."
+    },
+    "connection": "Cornerstone of the Catholic Counter-Reformation."
+  },
+  {
+    "id": "mwh-rre-045",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who founded the Society of Jesus (the Jesuits) in 1540 to defend Catholicism and spread it through education and missions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Francis Xavier"
+      },
+      {
+        "id": "B",
+        "text": "Pope Paul III"
+      },
+      {
+        "id": "C",
+        "text": "St. Francis of Assisi"
+      },
+      {
+        "id": "D",
+        "text": "Ignatius of Loyola"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Francis Xavier was a famous Jesuit missionary who traveled to India and Japan.",
+      "B": "Pope Paul III officially approved the order in 1540.",
+      "C": "St. Francis founded the Franciscans in the 13th century.",
+      "D": "Correct. Ignatius of Loyola organized the Jesuits with strict military-like discipline."
+    },
+    "connection": "Vital instrument of the Counter-Reformation."
+  },
+  {
+    "id": "mwh-rre-046",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which 14th-century English theologian translated the Bible into English and is called the 'Morning Star of the Reformation'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William Tyndale"
+      },
+      {
+        "id": "B",
+        "text": "John Hus"
+      },
+      {
+        "id": "C",
+        "text": "Thomas Cranmer"
+      },
+      {
+        "id": "D",
+        "text": "John Wycliffe"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Tyndale translated the New Testament into English in the 1520s.",
+      "B": "Hus followed Wycliffe's ideas in Bohemia.",
+      "C": "Cranmer was Henry VIII's Archbishop of Canterbury.",
+      "D": "Correct. Wycliffe attacked Church wealth and papal authority over a century before Luther."
+    },
+    "connection": "Major forerunner of the Protestant Reformation."
+  },
+  {
+    "id": "mwh-rre-047",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Bohemian reformer was burned at the stake for heresy in 1415 at the Council of Constance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jan Hus (John Hus)"
+      },
+      {
+        "id": "B",
+        "text": "Martin Luther"
+      },
+      {
+        "id": "C",
+        "text": "Girolamo Savonarola"
+      },
+      {
+        "id": "D",
+        "text": "Ulrich Zwingli"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Jan Hus inspired the Hussite movement in Bohemia prior to the German Reformation.",
+      "B": "Luther lived safely under Saxon protection.",
+      "C": "Savonarola was burned in Florence in 1498.",
+      "D": "Zwingli died in battle in 1531."
+    },
+    "connection": "Key pre-Reformation figure."
+  },
+  {
+    "id": "mwh-rre-048",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Swiss reformer led the Protestant Reformation in Zurich concurrently with Martin Luther?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Huldrych (Ulrich) Zwingli"
+      },
+      {
+        "id": "B",
+        "text": "John Calvin"
+      },
+      {
+        "id": "C",
+        "text": "Menno Simons"
+      },
+      {
+        "id": "D",
+        "text": "John Knox"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Zwingli disagreed with Luther over the nature of the Eucharist at the Marburg Colloquy (1529).",
+      "B": "Calvin led Geneva.",
+      "C": "Menno Simons led the Mennonites (Anabaptists).",
+      "D": "Knox led Scotland."
+    },
+    "connection": "Shows the diversity of early Protestantism."
+  },
+  {
+    "id": "mwh-rre-049",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which radical Reformation group rejected infant baptism and advocated adult baptism and separation of church and state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lutherans"
+      },
+      {
+        "id": "B",
+        "text": "Anabaptists"
+      },
+      {
+        "id": "C",
+        "text": "Anglicans"
+      },
+      {
+        "id": "D",
+        "text": "Jesuits"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Lutherans retained infant baptism.",
+      "B": "Correct. Anabaptists were persecuted by both Catholics and mainstream Protestants.",
+      "C": "Anglicans retained infant baptism.",
+      "D": "Jesuits were a Catholic religious order."
+    },
+    "connection": "Defines the Radical Reformation."
+  },
+  {
+    "id": "mwh-rre-050",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who led the Calvinist Reformation in Scotland and founded the Scottish Presbyterian Church?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thomas More"
+      },
+      {
+        "id": "B",
+        "text": "John Calvin"
+      },
+      {
+        "id": "C",
+        "text": "Hugh Latimer"
+      },
+      {
+        "id": "D",
+        "text": "John Knox"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "More remained Catholic.",
+      "B": "Calvin stayed in Geneva.",
+      "C": "Latimer was an English Protestant martyr.",
+      "D": "Correct. Knox returned from Geneva to establish Presbyterianism in Scotland in 1560."
+    },
+    "connection": "Expansion of Calvinism into Britain."
+  },
+  {
+    "id": "mwh-rre-051",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What were French Calvinists called during the 16th-century French Wars of Religion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jacobins"
+      },
+      {
+        "id": "B",
+        "text": "Puritans"
+      },
+      {
+        "id": "C",
+        "text": "Lollards"
+      },
+      {
+        "id": "D",
+        "text": "Huguenots"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Jacobins were French Revolution radicals.",
+      "B": "Puritans were English Calvinists.",
+      "C": "Lollards followed John Wycliffe in England.",
+      "D": "Correct. Huguenots fought bitter civil wars against Catholic factions in France."
+    },
+    "connection": "Essential terminology for European religious wars."
+  },
+  {
+    "id": "mwh-rre-052",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which royal decree issued by King Henry IV in 1598 granted substantial religious toleration to French Huguenots?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peace of Augsburg"
+      },
+      {
+        "id": "B",
+        "text": "Edict of Worms"
+      },
+      {
+        "id": "C",
+        "text": "Edict of Nantes"
+      },
+      {
+        "id": "D",
+        "text": "Treaty of Utrecht"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Augsburg (1555) applied to Germany.",
+      "B": "Worms (1521) condemned Luther.",
+      "C": "Correct. The Edict of Nantes ended the French Wars of Religion until Louis XIV revoked it in 1685.",
+      "D": "Utrecht (1713) ended the War of the Spanish Succession."
+    },
+    "connection": "Milestone in early modern religious toleration."
+  },
+  {
+    "id": "mwh-rre-053",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which devastating European conflict (1618–1648) began as a religious war in Bohemia and ended with the Peace of Westphalia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Thirty Years' War"
+      },
+      {
+        "id": "B",
+        "text": "The Seven Years' War"
+      },
+      {
+        "id": "C",
+        "text": "The Hundred Years' War"
+      },
+      {
+        "id": "D",
+        "text": "The Crimean War"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. The Peace of Westphalia (1648) established the modern principle of state sovereignty.",
+      "B": "The Seven Years' War was 1756–1763.",
+      "C": "The Hundred Years' War was 1337–1453.",
+      "D": "The Crimean War was 1853–1856."
+    },
+    "connection": "Major political climax of the Reformation era."
+  },
+  {
+    "id": "mwh-rre-054",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Medium",
+    "exams": [
+      "JKPSC",
+      "UPSC"
+    ],
+    "question": "Which modern international relations principle was formalized by the Peace of Westphalia (1648)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free trade without tariffs"
+      },
+      {
+        "id": "B",
+        "text": "State sovereignty and non-interference in domestic affairs"
+      },
+      {
+        "id": "C",
+        "text": "Collective security under the League of Nations"
+      },
+      {
+        "id": "D",
+        "text": "Universal papal monarchy"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Incorrect option.",
+      "B": "Correct. The 'Westphalian system' recognized independent sovereign states free from external religious control.",
+      "C": "The League of Nations came in 1919.",
+      "D": "It weakened papal and imperial authority."
+    },
+    "connection": "High-yield question bridging History and International Relations."
+  },
+  {
+    "id": "mwh-rre-055",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which term describes the Protestant groups in England who sought to 'purify' the Church of England of remaining Catholic practices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hussites"
+      },
+      {
+        "id": "B",
+        "text": "Puritans"
+      },
+      {
+        "id": "C",
+        "text": "Jesuits"
+      },
+      {
+        "id": "D",
+        "text": "Guelphs"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Hussites were Bohemian.",
+      "B": "Correct. Puritans played a key role in the English Civil War and settled early New England.",
+      "C": "Jesuits were Catholic.",
+      "D": "Guelphs were medieval Italian supporters of the Pope."
+    },
+    "connection": "Links the Reformation to English and American history."
+  },
+  {
+    "id": "mwh-rre-056",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Catholic queen of England (1553–1558) earned the nickname 'Bloody Mary' for persecuting Protestants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elizabeth I"
+      },
+      {
+        "id": "B",
+        "text": "Anne Boleyn"
+      },
+      {
+        "id": "C",
+        "text": "Mary I"
+      },
+      {
+        "id": "D",
+        "text": "Mary, Queen of Scots"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Elizabeth I established the moderate Protestant Elizabethan Settlement.",
+      "B": "Anne Boleyn was Henry VIII's second wife.",
+      "C": "Correct. Mary I briefly restored Catholicism in England after Henry VIII and Edward VI.",
+      "D": "Mary, Queen of Scots was executed in 1587."
+    },
+    "connection": "Part of the Tudor religious oscillations."
+  },
+  {
+    "id": "mwh-rre-057",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which sociologist famously argued in 'The Protestant Ethic and the Spirit of Capitalism' that Calvinism aided the rise of modern capitalism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Karl Marx"
+      },
+      {
+        "id": "B",
+        "text": "Émile Durkheim"
+      },
+      {
+        "id": "C",
+        "text": "Max Weber"
+      },
+      {
+        "id": "D",
+        "text": "Adam Smith"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Marx emphasized material economic modes of production.",
+      "B": "Durkheim studied social solidarity.",
+      "C": "Correct. Weber linked Calvinist thrift, hard work, and calling to capital accumulation.",
+      "D": "Smith wrote 'The Wealth of Nations.'"
+    },
+    "connection": "Classic historiography/sociology question on the Reformation's impact."
+  },
+  {
+    "id": "mwh-rre-058",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which 1524–1525 uprising in Germany was harshly condemned by Martin Luther in his pamphlet 'Against the Murderous, Thieving Hordes of Peasants'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Fronde"
+      },
+      {
+        "id": "B",
+        "text": "The Jacquerie"
+      },
+      {
+        "id": "C",
+        "text": "The German Peasants' War"
+      },
+      {
+        "id": "D",
+        "text": "The Peasants' Revolt of 1381"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "The Fronde was a 17th-century French revolt.",
+      "B": "The Jacquerie occurred in France in 1358.",
+      "C": "Correct. Luther sided with German princes to preserve social order.",
+      "D": "The 1381 revolt occurred in England."
+    },
+    "connection": "Shows the conservative political side of Lutheranism."
+  },
+  {
+    "id": "mwh-rre-059",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "At which 1529 assembly did Lutheran princes formally protest against the ban on reforming churches, giving rise to the term 'Protestant'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Council of Trent"
+      },
+      {
+        "id": "B",
+        "text": "Diet of Worms"
+      },
+      {
+        "id": "C",
+        "text": "Diet of Speyer"
+      },
+      {
+        "id": "D",
+        "text": "Diet of Augsburg"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Trent began in 1545.",
+      "B": "Worms was in 1521.",
+      "C": "Correct. The 'Protestatio' at Speyer coined the name Protestant.",
+      "D": "The Augsburg Confession was presented in 1530."
+    },
+    "connection": "Origin of the word 'Protestant.'"
+  },
+  {
+    "id": "mwh-rre-060",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which key document written by Philip Melanchthon in 1530 became the primary statement of Lutheran beliefs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Book of Common Prayer"
+      },
+      {
+        "id": "B",
+        "text": "The Institutes"
+      },
+      {
+        "id": "C",
+        "text": "The Augsburg Confession"
+      },
+      {
+        "id": "D",
+        "text": "The Ninety-Five Theses"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Cranmer compiled 'The Book of Common Prayer.'",
+      "B": "Calvin wrote 'The Institutes.'",
+      "C": "Correct. Presented to Charles V at Augsburg, it defined orthodox Lutheranism.",
+      "D": "Luther wrote the Ninety-Five Theses in 1517."
+    },
+    "connection": "Foundational Lutheran confession."
+  },
+  {
+    "id": "mwh-rre-061",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which institution of the Counter-Reformation compiled the 'Index of Prohibited Books' (Index Librorum Prohibitorum) to censor heretical writings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The Royal Society of London"
+      },
+      {
+        "id": "B",
+        "text": "The Sorbonne"
+      },
+      {
+        "id": "C",
+        "text": "The Protestant Union"
+      },
+      {
+        "id": "D",
+        "text": "The Roman Catholic Church (Roman Inquisition / Papacy)"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "The Royal Society promoted science.",
+      "B": "Incorrect option.",
+      "C": "Incorrect option.",
+      "D": "Correct. Issued under Pope Paul IV in 1559, the Index aimed to stop the spread of Protestant and forbidden scientific texts."
+    },
+    "connection": "Shows the censorship arm of the Counter-Reformation."
+  },
+  {
+    "id": "mwh-rre-062",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who compiled the first 'Book of Common Prayer' (1549) for the Church of England?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cardinal Wolsey"
+      },
+      {
+        "id": "B",
+        "text": "Thomas Cromwell"
+      },
+      {
+        "id": "C",
+        "text": "John Knox"
+      },
+      {
+        "id": "D",
+        "text": "Thomas Cranmer"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Wolsey failed to secure Henry VIII's annulment.",
+      "B": "Cromwell oversaw the dissolution of monasteries.",
+      "C": "Knox led Scotland.",
+      "D": "Correct. Archbishop Cranmer shaped Anglican liturgy in English."
+    },
+    "connection": "Defines English Reformation liturgy."
+  },
+  {
+    "id": "mwh-rre-063",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which French monarch revoked the Edict of Nantes in 1685 with the Edict of Fontainebleau, forcing hundreds of thousands of Huguenots to flee?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Louis XIV"
+      },
+      {
+        "id": "B",
+        "text": "Louis XVI"
+      },
+      {
+        "id": "C",
+        "text": "Henry IV"
+      },
+      {
+        "id": "D",
+        "text": "Francis I"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Louis XIV pursued 'One king, one law, one faith.'",
+      "B": "Louis XVI ruled during the French Revolution.",
+      "C": "Henry IV issued the Edict of Nantes in 1598.",
+      "D": "Francis I ruled in the 16th century."
+    },
+    "connection": "Major setback for religious toleration in France."
+  },
+  {
+    "id": "mwh-rre-064",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which 1572 massacre in Paris saw thousands of French Huguenots murdered on the eve of a royal wedding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "St. Bartholomew's Day Massacre"
+      },
+      {
+        "id": "B",
+        "text": "Peterloo Massacre"
+      },
+      {
+        "id": "C",
+        "text": "Boston Massacre"
+      },
+      {
+        "id": "D",
+        "text": "September Massacres"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. It drastically intensified the French Wars of Religion.",
+      "B": "Peterloo occurred in Britain in 1819.",
+      "C": "Boston Massacre occurred in 1770.",
+      "D": "September Massacres occurred in 1792."
+    },
+    "connection": "Most infamous atrocity of the French religious wars."
+  },
+  {
+    "id": "mwh-rre-065",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which famous Jesuit missionary brought Catholicism to Goa and parts of South India in the 1540s?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ignatius of Loyola"
+      },
+      {
+        "id": "B",
+        "text": "Martin Luther"
+      },
+      {
+        "id": "C",
+        "text": "St. Francis Xavier"
+      },
+      {
+        "id": "D",
+        "text": "Erasmus"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Loyola stayed in Europe leading the order.",
+      "B": "Luther was Protestant.",
+      "C": "Correct. Francis Xavier arrived in Goa in 1542 and worked across India, Malacca, and Japan.",
+      "D": "Erasmus was a humanist."
+    },
+    "connection": "Direct India link to the Counter-Reformation."
+  },
+  {
+    "id": "mwh-rre-066",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What was the major impact of the Reformation on literacy and education across Europe?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It eliminated schools in northern Europe"
+      },
+      {
+        "id": "B",
+        "text": "It closed down all printing presses"
+      },
+      {
+        "id": "C",
+        "text": "It banned vernacular languages"
+      },
+      {
+        "id": "D",
+        "text": "It significantly boosted literacy by encouraging people to read the Bible in their own vernacular languages"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Schools expanded rapidly.",
+      "B": "Printing exploded during the Reformation.",
+      "C": "It championed vernaculars.",
+      "D": "Correct. Both Protestants and Jesuits founded schools to educate followers in scripture and doctrine."
+    },
+    "connection": "Key social impact of the Reformation."
+  },
+  {
+    "id": "mwh-rre-067",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Pope excommunicated Martin Luther in 1521 with the papal bull 'Decet Romanum Pontificem'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pope Leo X"
+      },
+      {
+        "id": "B",
+        "text": "Pope Julius II"
+      },
+      {
+        "id": "C",
+        "text": "Pope Paul III"
+      },
+      {
+        "id": "D",
+        "text": "Pope Alexander VI"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Leo X (a Medici pope) had also authorized the indulgences that sparked Luther's protest.",
+      "B": "Julius II commissioned the Sistine Chapel ceiling.",
+      "C": "Paul III launched the Council of Trent.",
+      "D": "Alexander VI issued 'Inter Caetera' (1493)."
+    },
+    "connection": "Direct papal response to Luther."
+  },
+  {
+    "id": "mwh-rre-068",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English monarch established the 'Elizabethan Settlement' (1559), balancing Protestant doctrine with some traditional Catholic ceremonies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Henry VIII"
+      },
+      {
+        "id": "B",
+        "text": "Mary I"
+      },
+      {
+        "id": "C",
+        "text": "Charles II"
+      },
+      {
+        "id": "D",
+        "text": "Elizabeth I"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Henry VIII kept much Catholic doctrine despite breaking with Rome.",
+      "B": "Mary I restored Catholicism.",
+      "C": "Charles II ruled after the Civil War.",
+      "D": "Correct. Elizabeth I forged a durable 'via media' (middle way) for the Church of England."
+    },
+    "connection": "Stabilized England's religious settlement."
+  },
+  {
+    "id": "mwh-rre-069",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which phrase describes the Catholic reform movement's effort to revitalize the Church and halt Protestant expansion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scholasticism"
+      },
+      {
+        "id": "B",
+        "text": "Enlightenment"
+      },
+      {
+        "id": "C",
+        "text": "Counter-Reformation (Catholic Reformation)"
+      },
+      {
+        "id": "D",
+        "text": "Mercantilism"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Scholasticism was medieval.",
+      "B": "The Enlightenment occurred in the 18th century.",
+      "C": "Correct. It combined internal moral reform with renewed missionary and intellectual vigor.",
+      "D": "Mercantilism was an economic policy."
+    },
+    "connection": "Standard terminology check."
+  },
+  {
+    "id": "mwh-rre-070",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Habsburg ruler of Spain fought fiercely to defend Catholicism against Protestant England and the Dutch Revolt?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frederick the Great"
+      },
+      {
+        "id": "B",
+        "text": "King Henry VIII"
+      },
+      {
+        "id": "C",
+        "text": "King Louis XIV"
+      },
+      {
+        "id": "D",
+        "text": "King Philip II"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Frederick the Great ruled Prussia.",
+      "B": "Henry VIII ruled England.",
+      "C": "Louis XIV ruled France.",
+      "D": "Correct. Philip II sent the Spanish Armada against Protestant England in 1588."
+    },
+    "connection": "Links the Reformation to 16th-century European geopolitics."
+  },
+  {
+    "id": "mwh-rre-071",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Who proposed the heliocentric theory (1543) placing the Sun rather than the Earth at the center of the solar system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Claudius Ptolemy"
+      },
+      {
+        "id": "B",
+        "text": "Aristotle"
+      },
+      {
+        "id": "C",
+        "text": "Johannes Kepler"
+      },
+      {
+        "id": "D",
+        "text": "Nicolaus Copernicus"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Ptolemy defended the geocentric (Earth-centered) model.",
+      "B": "Aristotle supported geocentrism.",
+      "C": "Kepler later proved planetary orbits are elliptical.",
+      "D": "Correct. Copernicus published 'De Revolutionibus Orbium Coelestium' in 1543, initiating the Scientific Revolution."
+    },
+    "connection": "Opening breakthrough of the Scientific Revolution."
+  },
+  {
+    "id": "mwh-rre-072",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Italian scientist used an improved telescope to observe Jupiter's moons and defend Copernicus's heliocentric model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galileo Galilei"
+      },
+      {
+        "id": "B",
+        "text": "Francis Bacon"
+      },
+      {
+        "id": "C",
+        "text": "Tycho Brahe"
+      },
+      {
+        "id": "D",
+        "text": "Isaac Newton"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Galileo's support for heliocentrism brought him into conflict with the Roman Inquisition in 1633.",
+      "B": "Bacon promoted empiricism.",
+      "C": "Brahe gathered detailed astronomical data.",
+      "D": "Newton formulated universal gravitation."
+    },
+    "connection": "Iconic clash between early modern science and Church authority."
+  },
+  {
+    "id": "mwh-rre-073",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which German astronomer formulated the three laws of planetary motion, showing that planets move in elliptical orbits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Robert Boyle"
+      },
+      {
+        "id": "B",
+        "text": "Galileo Galilei"
+      },
+      {
+        "id": "C",
+        "text": "Nicolaus Copernicus"
+      },
+      {
+        "id": "D",
+        "text": "Johannes Kepler"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Boyle pioneered modern chemistry.",
+      "B": "Galileo used the telescope.",
+      "C": "Copernicus assumed circular orbits.",
+      "D": "Correct. Kepler mathematically refined Copernicus's system using Tycho Brahe's observations."
+    },
+    "connection": "Bridge between Copernicus and Newton."
+  },
+  {
+    "id": "mwh-rre-074",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who published 'Principia Mathematica' (1687), formulating the laws of motion and universal gravitation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Galileo Galilei"
+      },
+      {
+        "id": "B",
+        "text": "Sir Isaac Newton"
+      },
+      {
+        "id": "C",
+        "text": "Albert Einstein"
+      },
+      {
+        "id": "D",
+        "text": "René Descartes"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Galileo studied kinematics and astronomy.",
+      "B": "Correct. Newton's mechanistic view of the universe heavily inspired Enlightenment faith in natural laws.",
+      "C": "Einstein developed relativity in the 20th century.",
+      "D": "Descartes pioneered rationalism and analytic geometry."
+    },
+    "connection": "Culmination of the 17th-century Scientific Revolution."
+  },
+  {
+    "id": "mwh-rre-075",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which French philosopher and mathematician is famous for the rationalist statement 'Cogito, ergo sum' ('I think, therefore I am')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "David Hume"
+      },
+      {
+        "id": "B",
+        "text": "René Descartes"
+      },
+      {
+        "id": "C",
+        "text": "John Locke"
+      },
+      {
+        "id": "D",
+        "text": "Voltaire"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Hume was a Scottish empiricist.",
+      "B": "Correct. Descartes championed deductive reasoning and systematic doubt in 'Discourse on the Method' (1637).",
+      "C": "Locke was an English empiricist.",
+      "D": "Voltaire was a French philosophe."
+    },
+    "connection": "Foundational figure of modern rationalism."
+  },
+  {
+    "id": "mwh-rre-076",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who is regarded as the father of modern empiricism and the inductive scientific method ('Novum Organum', 1620)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Francis Bacon"
+      },
+      {
+        "id": "B",
+        "text": "Thomas Hobbes"
+      },
+      {
+        "id": "C",
+        "text": "René Descartes"
+      },
+      {
+        "id": "D",
+        "text": "Adam Smith"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Bacon argued knowledge should be grounded in careful observation and experimentation.",
+      "B": "Hobbes wrote political philosophy.",
+      "C": "Descartes emphasized rational deduction.",
+      "D": "Smith wrote economics."
+    },
+    "connection": "Paired with Descartes as architects of the scientific method."
+  },
+  {
+    "id": "mwh-rre-077",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Which English Enlightenment philosopher argued that people possess natural rights to 'life, liberty, and property' and that governments rest on a social contract?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Montesquieu"
+      },
+      {
+        "id": "B",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "id": "C",
+        "text": "Thomas Hobbes"
+      },
+      {
+        "id": "D",
+        "text": "John Locke"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Montesquieu advocated separation of powers.",
+      "B": "Rousseau championed the 'general will.'",
+      "C": "Hobbes favored absolute monarchy in 'Leviathan.'",
+      "D": "Correct. Locke's 'Two Treatises of Government' (1689) deeply influenced the American Declaration of Independence."
+    },
+    "connection": "Cornerstone of liberal political theory."
+  },
+  {
+    "id": "mwh-rre-078",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which 17th-century English philosopher wrote 'Leviathan' (1651), arguing that life in a state of nature is 'solitary, poor, nasty, brutish, and short'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thomas Hobbes"
+      },
+      {
+        "id": "B",
+        "text": "Edmund Burke"
+      },
+      {
+        "id": "C",
+        "text": "Voltaire"
+      },
+      {
+        "id": "D",
+        "text": "John Locke"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Hobbes argued people surrender freedom to an absolute sovereign for security and order.",
+      "B": "Burke was a conservative critic of the French Revolution.",
+      "C": "Voltaire championed civil liberties.",
+      "D": "Locke believed in limited, constitutional government."
+    },
+    "connection": "Classic contrast with John Locke."
+  },
+  {
+    "id": "mwh-rre-079",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Who wrote 'The Spirit of the Laws' (1748), proposing the separation of powers into legislative, executive, and judicial branches?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "id": "B",
+        "text": "Baron de Montesquieu"
+      },
+      {
+        "id": "C",
+        "text": "Denis Diderot"
+      },
+      {
+        "id": "D",
+        "text": "Voltaire"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Rousseau wrote 'The Social Contract.'",
+      "B": "Correct. Montesquieu's theory of checks and balances became a pillar of modern democratic constitutions.",
+      "C": "Diderot edited the 'Encyclopédie.'",
+      "D": "Voltaire focused on freedom of speech and religious toleration."
+    },
+    "connection": "Directly shapes modern constitutionalism."
+  },
+  {
+    "id": "mwh-rre-080",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Which Enlightenment thinker wrote 'The Social Contract' (1762), opening with 'Man is born free, and everywhere he is in chains'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voltaire"
+      },
+      {
+        "id": "B",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "id": "C",
+        "text": "John Locke"
+      },
+      {
+        "id": "D",
+        "text": "Immanuel Kant"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Voltaire wrote 'Candide.'",
+      "B": "Correct. Rousseau emphasized popular sovereignty and the 'general will.'",
+      "C": "Locke wrote 'Two Treatises of Government.'",
+      "D": "Kant wrote 'Critique of Pure Reason.'"
+    },
+    "connection": "Major intellectual inspiration for the French Revolution."
+  },
+  {
+    "id": "mwh-rre-081",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which French 'philosophe' championed freedom of speech and religious toleration and wrote the satirical novella 'Candide' (1759)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rousseau"
+      },
+      {
+        "id": "B",
+        "text": "Montesquieu"
+      },
+      {
+        "id": "C",
+        "text": "Diderot"
+      },
+      {
+        "id": "D",
+        "text": "Voltaire"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Rousseau focused on education and the general will.",
+      "B": "Montesquieu analyzed constitutional systems.",
+      "C": "Diderot edited the 'Encyclopédie.'",
+      "D": "Correct. Voltaire relentlessly attacked religious fanaticism and arbitrary royal censorship."
+    },
+    "connection": "Most famous voice of the French Enlightenment."
+  },
+  {
+    "id": "mwh-rre-082",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who served as the chief editor of the massive 18th-century French 'Encyclopédie', designed to compile and spread Enlightenment knowledge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adam Smith"
+      },
+      {
+        "id": "B",
+        "text": "Jean-Jacques Rousseau"
+      },
+      {
+        "id": "C",
+        "text": "Voltaire"
+      },
+      {
+        "id": "D",
+        "text": "Denis Diderot"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Smith was a Scottish economist.",
+      "B": "Rousseau contributed music articles.",
+      "C": "Voltaire contributed articles but was not chief editor.",
+      "D": "Correct. Diderot (with Jean le Rond d'Alembert) challenged traditional dogma by spreading scientific and secular knowledge."
+    },
+    "connection": "Flagship collaborative project of the Enlightenment."
+  },
+  {
+    "id": "mwh-rre-083",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB",
+      "UPSC"
+    ],
+    "question": "Who wrote 'The Wealth of Nations' (1776), advocating 'laissez-faire' free-market capitalism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "David Ricardo"
+      },
+      {
+        "id": "B",
+        "text": "John Maynard Keynes"
+      },
+      {
+        "id": "C",
+        "text": "Karl Marx"
+      },
+      {
+        "id": "D",
+        "text": "Adam Smith"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Ricardo wrote later on comparative advantage.",
+      "B": "Keynes advocated state intervention in the 20th century.",
+      "C": "Marx wrote 'Das Kapital.'",
+      "D": "Correct. Smith argued that self-interest guided by the 'invisible hand' of market competition promotes prosperity."
+    },
+    "connection": "Foundational text of classical economics."
+  },
+  {
+    "id": "mwh-rre-084",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which German philosopher wrote the famous 1784 essay 'What Is Enlightenment?', summarizing its motto as 'Sapere aude!' ('Dare to know!')?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Immanuel Kant"
+      },
+      {
+        "id": "B",
+        "text": "Georg Hegel"
+      },
+      {
+        "id": "C",
+        "text": "Karl Marx"
+      },
+      {
+        "id": "D",
+        "text": "Friedrich Nietzsche"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Kant urged individuals to have the courage to use their own reason without external tutelage.",
+      "B": "Hegel was a 19th-century idealist philosopher.",
+      "C": "Marx lived in the 19th century.",
+      "D": "Nietzsche lived in the late 19th century."
+    },
+    "connection": "Classic definition of the Enlightenment."
+  },
+  {
+    "id": "mwh-rre-085",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which early feminist Enlightenment writer authored 'A Vindication of the Rights of Woman' (1792)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Madame de Staël"
+      },
+      {
+        "id": "B",
+        "text": "Mary Wollstonecraft"
+      },
+      {
+        "id": "C",
+        "text": "Olympe de Gouges"
+      },
+      {
+        "id": "D",
+        "text": "Emilie du Châtelet"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Madame de Staël was a prominent salonnière and writer.",
+      "B": "Correct. Wollstonecraft argued that women are not naturally inferior to men and deserve equal education and rights.",
+      "C": "Olympe de Gouges wrote the 'Declaration of the Rights of Woman' (1791) in France.",
+      "D": "Du Châtelet was a physicist and mathematician."
+    },
+    "connection": "Connects the Enlightenment to modern feminism (Unit VIII)."
+  },
+  {
+    "id": "mwh-rre-086",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which religious philosophy, popular among Enlightenment thinkers like Voltaire and Thomas Jefferson, viewed God as a 'watchmaker' who created the universe and let it run by natural laws?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pantheism"
+      },
+      {
+        "id": "B",
+        "text": "Calvinism"
+      },
+      {
+        "id": "C",
+        "text": "Atheism"
+      },
+      {
+        "id": "D",
+        "text": "Deism"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Pantheism equates God with the universe.",
+      "B": "Calvinism emphasized predestination and scripture.",
+      "C": "Atheism denies any creator.",
+      "D": "Correct. Deism accepted a rational creator while rejecting miracles and organized church dogma."
+    },
+    "connection": "Defines the dominant religious outlook of the Enlightenment."
+  },
+  {
+    "id": "mwh-rre-087",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "What social gatherings hosted primarily by wealthy French women served as the major meeting places for Enlightenment philosophes to debate ideas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Salons"
+      },
+      {
+        "id": "B",
+        "text": "Guilds"
+      },
+      {
+        "id": "C",
+        "text": "Monasteries"
+      },
+      {
+        "id": "D",
+        "text": "Estates-General"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. Parisian salons (like Madame Geoffrin's) spread Enlightenment ideas alongside coffeehouses.",
+      "B": "Guilds were craft associations.",
+      "C": "Monasteries were religious communities.",
+      "D": "The Estates-General was a political assembly."
+    },
+    "connection": "Explains the social infrastructure of the Enlightenment."
+  },
+  {
+    "id": "mwh-rre-088",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Italian Enlightenment jurist wrote 'On Crimes and Punishments' (1764), arguing against torture and the death penalty?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Niccolò Machiavelli"
+      },
+      {
+        "id": "B",
+        "text": "Galileo Galilei"
+      },
+      {
+        "id": "C",
+        "text": "Cesare Beccaria"
+      },
+      {
+        "id": "D",
+        "text": "Giambattista Vico"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Machiavelli lived during the Renaissance.",
+      "B": "Galileo was an astronomer.",
+      "C": "Correct. Beccaria pioneered modern criminal justice reform and legal proportionality.",
+      "D": "Vico was a philosopher of history."
+    },
+    "connection": "Major Enlightenment reform in law and justice."
+  },
+  {
+    "id": "mwh-rre-089",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which term refers to 18th-century absolute monarchs—such as Frederick the Great of Prussia and Catherine the Great of Russia—who adopted some Enlightenment reforms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enlightened Despots"
+      },
+      {
+        "id": "B",
+        "text": "Constitutional Presidents"
+      },
+      {
+        "id": "C",
+        "text": "Radical Jacobins"
+      },
+      {
+        "id": "D",
+        "text": "Feudal Barons"
+      }
+    ],
+    "correctOption": "A",
+    "explanations": {
+      "A": "Correct. They promoted education, legal codification, and religious toleration while keeping absolute power.",
+      "B": "Incorrect term.",
+      "C": "Jacobins were revolutionaries.",
+      "D": "Incorrect term."
+    },
+    "connection": "Key political phenomenon of the 18th-century Enlightenment."
+  },
+  {
+    "id": "mwh-rre-090",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English monarch issued the Royal Charter establishing the Royal Society of London (1660) to promote experimental science?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elizabeth I"
+      },
+      {
+        "id": "B",
+        "text": "George III"
+      },
+      {
+        "id": "C",
+        "text": "Charles II"
+      },
+      {
+        "id": "D",
+        "text": "Henry VIII"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Elizabeth I lived in the late 16th century.",
+      "B": "George III ruled in the late 18th century.",
+      "C": "Correct. The Royal Society became a leading hub for Newton, Boyle, and Hooke.",
+      "D": "Henry VIII lived in the 16th century."
+    },
+    "connection": "Institutional milestone of the Scientific Revolution."
+  },
+  {
+    "id": "mwh-rre-091",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English physician discovered the circulation of blood in the human body (1628)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Andreas Vesalius"
+      },
+      {
+        "id": "B",
+        "text": "Louis Pasteur"
+      },
+      {
+        "id": "C",
+        "text": "William Harvey"
+      },
+      {
+        "id": "D",
+        "text": "Edward Jenner"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Vesalius founded modern human anatomy (1543).",
+      "B": "Pasteur developed germ theory in the 19th century.",
+      "C": "Correct. Harvey demonstrated that the heart acts as a pump circulating blood.",
+      "D": "Jenner developed the smallpox vaccine (1796)."
+    },
+    "connection": "Major medical breakthrough of the Scientific Revolution."
+  },
+  {
+    "id": "mwh-rre-092",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who published 'De Humani Corporis Fabrica' (1543), pioneering accurate modern human anatomy through dissection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Robert Hooke"
+      },
+      {
+        "id": "B",
+        "text": "Andreas Vesalius"
+      },
+      {
+        "id": "C",
+        "text": "Galen"
+      },
+      {
+        "id": "D",
+        "text": "William Harvey"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Hooke discovered cells using a microscope.",
+      "B": "Correct. Vesalius overturned ancient errors by Galen, the same year Copernicus published his astronomy book.",
+      "C": "Galen was an ancient Roman physician.",
+      "D": "Harvey discovered blood circulation."
+    },
+    "connection": "Twin 1543 landmark alongside Copernicus."
+  },
+  {
+    "id": "mwh-rre-093",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Scottish Enlightenment philosopher challenged assumptions about cause-and-effect in 'A Treatise of Human Nature'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thomas Hobbes"
+      },
+      {
+        "id": "B",
+        "text": "David Hume"
+      },
+      {
+        "id": "C",
+        "text": "Adam Smith"
+      },
+      {
+        "id": "D",
+        "text": "John Locke"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Hobbes was a 17th-century political thinker.",
+      "B": "Correct. Hume's skepticism and empiricism famously awakened Immanuel Kant from his 'dogmatic slumber.'",
+      "C": "Smith focused on political economy.",
+      "D": "Locke was an English empiricist."
+    },
+    "connection": "Leading figure of the Scottish Enlightenment."
+  },
+  {
+    "id": "mwh-rre-094",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English physician developed the world's first successful vaccine (against smallpox) in 1796?",
+    "options": [
+      {
+        "id": "A",
+        "text": "William Harvey"
+      },
+      {
+        "id": "B",
+        "text": "Louis Pasteur"
+      },
+      {
+        "id": "C",
+        "text": "Edward Jenner"
+      },
+      {
+        "id": "D",
+        "text": "Alexander Fleming"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Harvey discovered blood circulation.",
+      "B": "Pasteur lived in the 19th century.",
+      "C": "Correct. Jenner used cowpox matter to confer immunity against smallpox.",
+      "D": "Fleming discovered penicillin in 1928."
+    },
+    "connection": "Practical public-health triumph of the Enlightenment era."
+  },
+  {
+    "id": "mwh-rre-095",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which French economist and leader of the 'Physiocrats' argued that land/agriculture is the true source of national wealth and advocated laissez-faire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jean-Baptiste Colbert"
+      },
+      {
+        "id": "B",
+        "text": "François Quesnay"
+      },
+      {
+        "id": "C",
+        "text": "Karl Marx"
+      },
+      {
+        "id": "D",
+        "text": "Adam Smith"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Colbert was a French mercantilist.",
+      "B": "Correct. Quesnay's 'Tableau Économique' pioneered economic flow analysis and influenced Adam Smith.",
+      "C": "Marx was a 19th-century socialist.",
+      "D": "Smith was Scottish."
+    },
+    "connection": "Precursor to Adam Smith's free-market economics."
+  },
+  {
+    "id": "mwh-rre-096",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Who wrote the monumental 18th-century historical work 'The History of the Decline and Fall of the Roman Empire'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Leopold von Ranke"
+      },
+      {
+        "id": "B",
+        "text": "Voltaire"
+      },
+      {
+        "id": "C",
+        "text": "David Hume"
+      },
+      {
+        "id": "D",
+        "text": "Edward Gibbon"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Ranke lived in the 19th century.",
+      "B": "Voltaire wrote 'The Age of Louis XIV.'",
+      "C": "Hume wrote 'The History of England.'",
+      "D": "Correct. Gibbon's critical, secular use of primary sources exemplifies Enlightenment historiography."
+    },
+    "connection": "Directly connects to Unit IX (Enlightenment Historiography)."
+  },
+  {
+    "id": "mwh-rre-097",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Enlightenment ruler of Prussia called himself the 'First Servant of the State' and corresponded closely with Voltaire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Philip II"
+      },
+      {
+        "id": "B",
+        "text": "Louis XIV"
+      },
+      {
+        "id": "C",
+        "text": "Charles V"
+      },
+      {
+        "id": "D",
+        "text": "Frederick II (Frederick the Great)"
+      }
+    ],
+    "correctOption": "D",
+    "explanations": {
+      "A": "Philip II ruled Spain.",
+      "B": "Louis XIV ruled France.",
+      "C": "Charles V was Holy Roman Emperor.",
+      "D": "Correct. Frederick II promoted religious toleration and legal reform while strengthening Prussia's military."
+    },
+    "connection": "Textbook example of an Enlightened Despot."
+  },
+  {
+    "id": "mwh-rre-098",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which English scientist coined the term 'cell' after observing cork under a microscope in 'Micrographia' (1665)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Robert Boyle"
+      },
+      {
+        "id": "B",
+        "text": "Robert Hooke"
+      },
+      {
+        "id": "C",
+        "text": "Isaac Newton"
+      },
+      {
+        "id": "D",
+        "text": "Antonie van Leeuwenhoek"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Boyle studied gas laws.",
+      "B": "Correct. Hooke's microscopic drawings opened up a previously invisible world.",
+      "C": "Newton studied physics and calculus.",
+      "D": "Leeuwenhoek observed living microorganisms ('animalcules')."
+    },
+    "connection": "Key breakthrough of 17th-century experimental science."
+  },
+  {
+    "id": "mwh-rre-099",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Low",
+    "exams": [
+      "JKPSC",
+      "JKSSB"
+    ],
+    "question": "Which Enlightenment principle holds that all humans are endowed with inherent rights simply by being human, independent of royal grant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mercantilism"
+      },
+      {
+        "id": "B",
+        "text": "Divine Right of Kings"
+      },
+      {
+        "id": "C",
+        "text": "Natural Rights"
+      },
+      {
+        "id": "D",
+        "text": "Ultramontanism"
+      }
+    ],
+    "correctOption": "C",
+    "explanations": {
+      "A": "Mercantilism was economic.",
+      "B": "Divine Right justified absolute monarchy.",
+      "C": "Correct. Natural rights directly inspired the American (1776) and French (1789) Declarations of Rights.",
+      "D": "Ultramontanism emphasized supreme papal authority."
+    },
+    "connection": "Core political legacy of the Enlightenment."
+  },
+  {
+    "id": "mwh-rre-100",
+    "unit": "Renaissance, Reformation and Enlightenment",
+    "difficulty": "Medium",
+    "exams": [
+      "JKPSC",
+      "UPSC"
+    ],
+    "question": "How did the Renaissance, Reformation, and Enlightenment collectively transform Europe between 1350 and 1800?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They abolished secular universities"
+      },
+      {
+        "id": "B",
+        "text": "They shifted authority away from unchallenged medieval dogma toward humanism, individual conscience, scientific reason, and constitutional government"
+      },
+      {
+        "id": "C",
+        "text": "They restored feudal serfdom across Western Europe"
+      },
+      {
+        "id": "D",
+        "text": "They ended global exploration and printing"
+      }
+    ],
+    "correctOption": "B",
+    "explanations": {
+      "A": "Universities grew more secular and scientific.",
+      "B": "Correct. Together, these three movements forged the intellectual and political foundations of the modern world.",
+      "C": "Feudalism declined.",
+      "D": "Printing and exploration expanded."
+    },
+    "connection": "Synthesizes the full arc of Unit 2 (Modern Transformations)."
+  }
 ]

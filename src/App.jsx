@@ -419,7 +419,7 @@ const sampleQuestions = [
    ...frExtraMcqs,
    ...geExtraMcqs,
    ...irExtraMcqs, 
-   ...irExtraMcqs,
+   ...ww1ExtraMcqs,
   {
     
     id: 'q4',

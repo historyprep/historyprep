@@ -449,6 +449,7 @@ export default function App() {
   const [saved, setSaved] = useState([]);
   const [unitTab, setUnitTab] = useState('notes');
   const [quoteIdx, setQuoteIdx] = useState(0);
+const [difficultyFilter, setDifficultyFilter] = useState('all');
 
   // Exam Simulator state
   const [simPattern, setSimPattern] = useState('upsc');

@@ -58,6 +58,21 @@ const geExtraMcqs = geExtraRaw.map((q) => ({
   correctAnswer: q.correctOption,
   historicalConnection: q.connection,
 }));
+import irExtraRaw from './data/industrial_revolution_extra.json';
+
+const irExtraMcqs = irExtraRaw.map((q) => ({
+  id: q.id,
+  unitId: 'industrial-revolution',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 import { useState, useEffect } from 'react';
 import './App.css';
@@ -388,6 +403,7 @@ const sampleQuestions = [
    ...arMcqs,
    ...frExtraMcqs,
    ...geExtraMcqs,
+   ...irExtraMcqs, 
   {
     
     id: 'q4',

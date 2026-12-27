@@ -555,11 +555,18 @@ const sampleQuestions = [
    ...rrMcqs,
    ...fnMcqs,
 ...ww2UnoMcqs.exams.map((q) => ({
-  ...q,
+  id: q.id,
   unitId: 'unit-9',
-  exams: ['UGC NET', 'UPSC', 'JKPSC'],
-  options: [q.options.A, q.options.B, q.options.C, q.options.D],
-  answer: ['A', 'B', 'C', 'D'].indexOf(q.correctOption),
+  difficulty: (q.difficulty || 'low').toLowerCase(),
+  exams: q.exams || ['UGC NET', 'UPSC', 'JKPSC'],
+  question: q.question,
+  options: ['A', 'B', 'C', 'D'].map((key) => ({
+    id: key,
+    text: q.options[key],
+    explanation: q.explanations?.[key] || '',
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection || '',
 })),
 
 

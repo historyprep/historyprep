@@ -554,7 +554,14 @@ const sampleQuestions = [
    ...ww1ExtraMcqs,
    ...rrMcqs,
    ...fnMcqs,
-  ...ww2UnoMcqs,
+...ww2UnoMcqs.exams.map((q) => ({
+  ...q,
+  unitId: 'unit-9',
+  exams: ['UGC NET', 'UPSC', 'JKPSC'],
+  options: [q.options.A, q.options.B, q.options.C, q.options.D],
+  answer: ['A', 'B', 'C', 'D'].indexOf(q.correctOption),
+})),
+
 
 
   {

@@ -1,4 +1,5 @@
 import rreMcqsRaw from './data/renaissance_reformation_enlightenment.json';
+import ww2UnoMcqs from "./data/ww2_uno.json";
 
 const rreMcqs = rreMcqsRaw.map((q) => ({
   id: q.id,
@@ -491,7 +492,51 @@ const modernWorldUnits = [
       'August 1939 — Molotov–Ribbentrop Pact cleared Hitler’s eastern flank before WWII.',
     ],
   },
-
+{
+  id: "unit-9",
+  title: "World War II & Formation and Role of UNO",
+  description: "Causes, major theaters, turning points, wartime diplomacy, and the origin, organs, and peacekeeping role of the United Nations.",
+  exams: ww2UnoMcqs,
+  notes: [
+    {
+      heading: "1. Outbreak & Early Phase (1939–1941)",
+      content: "Triggered by Germany's invasion of Poland on September 1, 1939, following the failure of Anglo-French appeasement at Munich (1938) and the Molotov-Ribbentrop Pact (August 1939). Key developments include Blitzkrieg warfare, the Fall of France (June 1940), Operation Dynamo (Dunkirk evacuation), the Battle of Britain (1940), Operation Barbarossa against the USSR (June 22, 1941), and Japan's attack on Pearl Harbor (December 7, 1941), which brought the United States into the war. Professor's Note: In historiography, A.J.P. Taylor ('The Origins of the Second World War', 1961) challenged the 'intentionalist' consensus by arguing Hitler acted as an opportunist exploiting Allied diplomatic miscalculations rather than following a rigid pre-war timetable."
+    },
+    {
+      heading: "2. Turning Points & Allied Victory (1942–1945)",
+      content: "While the Allies prioritized a 'Germany First' strategy, decisive military shifts occurred at the Battle of Midway (June 1942) in the Pacific, Second El Alamein (October 1942) in North Africa, and Stalingrad (February 1943) and Kursk (July 1943) on the Eastern Front. The Allied invasion of Normandy (Operation Overlord, June 6, 1944) and the Soviet Operation Bagration crushed Nazi Germany (V-E Day: May 8, 1945), while U.S. island-hopping and the atomic bombings of Hiroshima (August 6) and Nagasaki (August 9) forced Japan's formal surrender on September 2, 1945."
+    },
+    {
+      heading: "3. Wartime Diplomacy & Post-War Blueprint",
+      content: "Allied summits shaped the post-war order: the Atlantic Charter (August 1941) affirmed self-determination; the Declaration by United Nations (January 1942) united 26 nations; Casablanca (January 1943) demanded unconditional surrender; Tehran (November 1943) coordinated the second front; Dumbarton Oaks and Bretton Woods (1944) drafted the UN structure and created the IMF and World Bank; Yalta (February 1945) settled Germany's four occupation zones and the UN Security Council veto formula; and Potsdam (July–August 1945) issued the surrender ultimatum to Japan."
+    },
+    {
+      heading: "4. Formation & Principal Organs of the UNO",
+      content: "Drafted at the San Francisco Conference (April–June 1945) and signed on June 26, 1945, the UN Charter entered into force on October 24, 1945 with 51 original founding members. Its six principal organs are the General Assembly (universal deliberation), Security Council (15 members: P5 with veto power plus 10 non-permanent members), ECOSOC (54 members coordinating socio-economic agencies), Trusteeship Council (suspended in 1994 after Palau's independence), International Court of Justice (15 judges at The Hague), and the Secretariat (headed by the Secretary-General, first held by Trygve Lie)."
+    },
+    {
+      heading: "5. Role, Peacekeeping & Evolution of the UNO",
+      content: "The UN expanded global norms through the Universal Declaration of Human Rights (December 10, 1948), the 'Uniting for Peace' Resolution 377 A (1950), its first armed peacekeeping force UNEF I during the 1956 Suez Crisis, and Decolonization Resolution 1514 (1960). Decolonization transformed the General Assembly into a Global South forum, while Resolution 2758 (1971) seated the PRC in place of Taiwan. Post-Cold War frameworks such as 'An Agenda for Peace' (1992), Responsibility to Protect (R2P, 2005), and the SDGs (2015) broadened UN mandates, though P5 veto deadlocks (prompting G4 reform bids) and the 1990s tragedies in Rwanda and Srebrenica exposed ongoing structural limits."
+    }
+  ],
+  oneLiners: [
+    "Sept 1, 1939: Germany invades Poland; Sept 3, 1939: Britain and France declare war.",
+    "Operation Dynamo (1940): Evacuation of 338,000+ Allied troops from Dunkirk.",
+    "Operation Barbarossa (June 22, 1941): Axis invasion of the Soviet Union.",
+    "Pearl Harbor (Dec 7, 1941): Japan attacks U.S. Pacific Fleet, bringing U.S. into WWII.",
+    "Battle of Midway (June 1942): Decisive U.S. naval victory turning the Pacific War.",
+    "Battle of Stalingrad (1942–1943): Decisive Eastern Front turning point against Nazi Germany.",
+    "Operation Overlord (June 6, 1944): D-Day Allied amphibious invasion of Normandy.",
+    "Atlantic Charter (Aug 1941): Roosevelt-Churchill joint statement founding UN principles.",
+    "October 24, 1945: UN Charter enters into force (United Nations Day).",
+    "Trygve Lie (Norway): First elected UN Secretary-General (1946–1952).",
+    "Vijaya Lakshmi Pandit: First female President of the UN General Assembly (1953).",
+    "December 10, 1948: Adoption of the Universal Declaration of Human Rights (UDHR).",
+    "Resolution 377 A (1950): 'Uniting for Peace' allowing General Assembly action during veto deadlock.",
+    "Resolution 1514 (1960): Landmark UN Declaration on Decolonization.",
+    "Resolution 2758 (1971): People's Republic of China replaces ROC on UN Security Council."
+  ]
+}
 
 ];
 

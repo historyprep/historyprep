@@ -103,6 +103,21 @@ const rrMcqs = rrRaw.map((q) => ({
   correctAnswer: q.correctOption,
   historicalConnection: q.connection,
 }));
+import fnRaw from './data/fascism_nazism.json';
+
+const fnMcqs = fnRaw.map((q) => ({
+  id: q.id,
+  unitId: 'fascism-nazism',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 import { useState, useEffect } from 'react';
 import './App.css';
@@ -449,6 +464,33 @@ const modernWorldUnits = [
       '1933 — FDR launched the New Deal; Keynes later formalized demand-side recovery in 1936.',
     ],
   },
+  {
+    id: 'fascism-nazism',
+    title: 'Unit 8: Rise of Fascism and Nazism',
+    description: 'Mussolini, Hitler, Weimar Republic collapse, totalitarianism, appeasement, and road to WWII.',
+    exams: ['UGC NET', 'UPSC', 'JKPSC'],
+    notes: [
+      {
+        heading: 'Comparing Italian Fascism and German Nazism',
+        content:
+          'Both movements emerged from post-WWI grievances, fear of communism, and economic crisis to build totalitarian dictatorships glorifying the leader and the nation. While Italian Fascism centered on the all-encompassing state and corporate syndicates, German Nazism placed biological racial antisemitism and territorial expansion (Lebensraum) at its core from the very beginning.',
+      },
+      {
+        heading: 'Collapse of Collective Security (1935–1939)',
+        content:
+          'The League of Nations crumbled as Italy invaded Ethiopia (1935), Germany remilitarized the Rhineland (1936), and the Axis intervened in the Spanish Civil War (1936–1939). Allied appeasement peaked at the Munich Agreement (September 1938) before Germany occupied the rest of Czechoslovakia (March 1939) and signed the Nazi–Soviet Pact (August 1939).',
+      },
+    ],
+    oneLiners: [
+      'October 1922 — March on Rome brought Benito Mussolini to power in Italy.',
+      'February 1929 — Lateran Treaty resolved the Roman Question between Fascist Italy and the Papacy.',
+      'January 1933 — Adolf Hitler appointed Chancellor of Germany; Enabling Act followed in March.',
+      'September 1935 — Nuremberg Laws stripped German Jews of citizenship.',
+      'March 1938 — Anschluss annexed Austria into Nazi Germany.',
+      'September 1938 — Munich Agreement ceded the Sudetenland to Germany.',
+      'August 1939 — Molotov–Ribbentrop Pact cleared Hitler’s eastern flank before WWII.',
+    ],
+  },
 
 
 ];
@@ -465,6 +507,7 @@ const sampleQuestions = [
    ...irExtraMcqs, 
    ...ww1ExtraMcqs,
    ...rrMcqs,
+   ...fnMcqs,
   {
     
     id: 'q4',

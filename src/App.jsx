@@ -88,6 +88,21 @@ const ww1ExtraMcqs = ww1ExtraRaw.map((q) => ({
   correctAnswer: q.correctOption,
   historicalConnection: q.connection,
 }));
+import rrRaw from './data/russian_rev_depression.json';
+
+const rrMcqs = rrRaw.map((q) => ({
+  id: q.id,
+  unitId: 'russian-rev-depression',
+  difficulty: q.difficulty.toLowerCase(),
+  exams: q.exams,
+  question: q.question,
+  options: q.options.map((opt) => ({
+    ...opt,
+    explanation: q.explanations[opt.id],
+  })),
+  correctAnswer: q.correctOption,
+  historicalConnection: q.connection,
+}));
 
 import { useState, useEffect } from 'react';
 import './App.css';
@@ -407,6 +422,19 @@ const modernWorldUnits = [
       '10 August 1920 — Treaty of Sèvres: settlement with the Ottoman Empire (later revised by Lausanne).',
     ],
   },
+    {
+    id: 'russian-rev-depression',
+    title: 'Unit 7: Russian Revolution (1917) & Economic Depression of 1929',
+    description: '1917 revolutions, Lenin, Stalin, Five-Year Plans, Wall Street Crash, New Deal, and Keynesianism.',
+    oneLiners: [
+      '1917: February Revolution ended Romanov rule; October Revolution brought Lenin and the Bolsheviks to power.',
+      'March 1918: Treaty of Brest-Litovsk took Soviet Russia out of World War I.',
+      '1921: Lenin replaced War Communism with the New Economic Policy (NEP).',
+      'October 29, 1929: Black Tuesday Wall Street Crash triggered the global Great Depression.',
+      '1933: FDR launched the New Deal; Keynes advocated counter-cyclical deficit spending.',
+    ],
+  },
+
 ];
 
 const sampleQuestions = [
@@ -420,6 +448,7 @@ const sampleQuestions = [
    ...geExtraMcqs,
    ...irExtraMcqs, 
    ...ww1ExtraMcqs,
+   ...rrMcqs,
   {
     
     id: 'q4',

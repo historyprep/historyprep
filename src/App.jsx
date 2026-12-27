@@ -554,7 +554,7 @@ const sampleQuestions = [
    ...ww1ExtraMcqs,
    ...rrMcqs,
    ...fnMcqs,
-  ...ww2UnoMcqs.exams.map((q) => ({ ...q, unitId: 'unit-9' })),
+  ...ww2UnoMcqs,
 
 
   {

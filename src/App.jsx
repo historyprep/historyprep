@@ -494,9 +494,9 @@ const modernWorldUnits = [
   },
 {
   id: "unit-9",
-  title: "World War II & Formation and Role of UNO",
+  title: "Unit 9: World War II & Formation and Role of UNO",
   description: "Causes, major theaters, turning points, wartime diplomacy, and the origin, organs, and peacekeeping role of the United Nations.",
-  exams: ww2UnoMcqs,
+exams: ww2UnoMcqs.exams,
   notes: [
     {
       heading: "1. Outbreak & Early Phase (1939–1941)",

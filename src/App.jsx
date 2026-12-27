@@ -422,18 +422,34 @@ const modernWorldUnits = [
       '10 August 1920 — Treaty of Sèvres: settlement with the Ottoman Empire (later revised by Lausanne).',
     ],
   },
-    {
+      {
     id: 'russian-rev-depression',
     title: 'Unit 7: Russian Revolution (1917) & Economic Depression of 1929',
     description: '1917 revolutions, Lenin, Stalin, Five-Year Plans, Wall Street Crash, New Deal, and Keynesianism.',
+    exams: ['UGC NET', 'UPSC', 'JKPSC'],
+    notes: [
+      {
+        heading: 'From Tsarist Collapse to the Soviet State (1917–1928)',
+        content:
+          'The February Revolution ended 300 years of Romanov rule and created "Dual Power" between the Provisional Government and the Petrograd Soviet. Under Lenin\'s slogan "Peace, Land, and Bread," the Bolsheviks seized power in October 1917, exited WWI via the Treaty of Brest-Litovsk (1918), survived the Civil War under War Communism, and stabilized the economy with the New Economic Policy (NEP, 1921).',
+      },
+      {
+        heading: 'The Great Depression of 1929 & Policy Responses',
+        content:
+          'Triggered by the October 1929 Wall Street Crash, the crisis spread globally through recalled U.S. loans, the Smoot-Hawley Tariff (1930), and the rigid Gold Standard. While liberal democracies turned toward Keynesian deficit spending and FDR\'s New Deal (1933), economic collapse destroyed Weimar democracy in Germany and fueled authoritarian expansion in Europe and Japan.',
+      },
+    ],
     oneLiners: [
-      '1917: February Revolution ended Romanov rule; October Revolution brought Lenin and the Bolsheviks to power.',
-      'March 1918: Treaty of Brest-Litovsk took Soviet Russia out of World War I.',
-      '1921: Lenin replaced War Communism with the New Economic Policy (NEP).',
-      'October 29, 1929: Black Tuesday Wall Street Crash triggered the global Great Depression.',
-      '1933: FDR launched the New Deal; Keynes advocated counter-cyclical deficit spending.',
+      'February 1917 — Abdication of Tsar Nicholas II ended the Romanov dynasty.',
+      'October 1917 — Bolshevik Revolution brought Lenin and the Soviets to power.',
+      'March 1918 — Treaty of Brest-Litovsk took Soviet Russia out of World War I.',
+      '1921 — Lenin replaced War Communism with the New Economic Policy (NEP).',
+      'December 1922 — Union of Soviet Socialist Republics (USSR) formally established.',
+      '29 October 1929 — Black Tuesday Wall Street Crash triggered the global Great Depression.',
+      '1933 — FDR launched the New Deal; Keynes later formalized demand-side recovery in 1936.',
     ],
   },
+
 
 ];
 

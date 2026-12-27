@@ -496,7 +496,8 @@ const modernWorldUnits = [
   id: "unit-9",
   title: "Unit 9: World War II & Formation and Role of UNO",
   description: "Causes, major theaters, turning points, wartime diplomacy, and the origin, organs, and peacekeeping role of the United Nations.",
-exams: ww2UnoMcqs.exams,
+exams: ['UGC NET', 'UPSC', 'JKPSC'],
+
   notes: [
     {
       heading: "1. Outbreak & Early Phase (1939–1941)",
@@ -553,7 +554,8 @@ const sampleQuestions = [
    ...ww1ExtraMcqs,
    ...rrMcqs,
    ...fnMcqs,
-   ...ww2UnoMcqs.exams,
+  ...ww2UnoMcqs.exams.map((q) => ({ ...q, unitId: 'unit-9' })),
+
 
   {
     
